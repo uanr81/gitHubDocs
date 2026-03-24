@@ -1,0 +1,357 @@
+Инициализация нового репозитория
+@example
+$ git -c init.defaultBranch=master init
+Инициализирован пустой репозиторий Git в /media/al/UbData/myProect_new/gitHub_docs/.git/
+$ tree .git
+.git
+├── branches
+├── config
+├── description
+├── HEAD
+├── hooks
+│   ├── applypatch-msg.sample
+│   ├── commit-msg.sample
+│   ├── fsmonitor-watchman.sample
+│   ├── post-update.sample
+│   ├── pre-applypatch.sample
+│   ├── pre-commit.sample
+│   ├── pre-merge-commit.sample
+│   ├── prepare-commit-msg.sample
+│   ├── pre-push.sample
+│   ├── pre-rebase.sample
+│   ├── pre-receive.sample
+│   ├── push-to-checkout.sample
+│   ├── sendemail-validate.sample
+│   └── update.sample
+├── info
+│   └── exclude
+├── objects
+│   ├── info
+│   └── pack
+└── refs
+    ├── heads
+    └── tags
+
+10 directories, 18 files
+
+@end example
+Получение объектов последнего коммита ветки main
+@example
+$ git fetch --depth 1 --filter=blob:none https://github.com/github/docs.git main
+remote: Enumerating objects: 1416, done.
+remote: Counting objects: 100% (1416/1416), done.
+remote: Compressing objects: 100% (1262/1262), done.
+remote: Total 1416 (delta 2), reused 840 (delta 0), pack-reused 0 (from 0)
+Получение объектов: 100% (1416/1416), 473.37 КиБ | 2.85 МиБ/с, готово.
+Определение изменений: 100% (2/2), готово.
+Из https://github.com/github/docs
+ * branch            main       -> FETCH_HEAD
+@end example
+
+# создание коммита ветки ORIG_SNAPSHOTS
+git update-ref refs/heads/ORIG_SNAPSHOTS $(echo "Snapshot Engine base" | git commit-tree $(git ls-tree -r $(cut -f1 .git/FETCH_HEAD) | grep -v "content/" | git mktree))
+
+read-tree (база среды)
+update-index (инъекция конфига)
+read-tree --prefix=content/ (инъекция перевода)
+write-tree -> commit-tree.
+
+export GIT_INDEX_FILE=.git/temp_index
+NEW_TREE_SHA=$(git write-tree)
+
+# Создаем блоб и получаем хэш
+FILE_SHA=$(git hash-object -w custom_config.js)
+
+# Добавляем его в индекс по нужному пути
+git update-index --add --cacheinfo 100644,$FILE_SHA,custom_config.js
+
+# 1. Готовим чистый сборочный цех
+export GIT_INDEX_FILE=.git/temp_index
+rm -f $GIT_INDEX_FILE
+
+# 2. Наслаиваем Среду (Engine)
+git read-tree $ENGINE_TREE_SHA
+
+# 3. Втыкаем Перевод в нужный префикс
+git read-tree --prefix=content/ $CONTENT_TREE_SHA
+
+# 4. Впрыскиваем Бинарник (Хирургически)
+# Мы берем хеш блоба и прописываем его в bin/node
+git update-index --add --cacheinfo 100755,$NODE_BLOB_SHA,bin/node
+
+# 5. Выгружаем результат на диск
+git checkout-index -a --prefix=./deploy/
+
+mkdir -p ./bin && git archive --remote=ssh://host/repo.git BINS node-linux | tar -x --strip-components=1 -C ./bin/
+
+План вроде бы выресовался! Игра с деревьями потребуется при создании восходящих веток. Затем будем использовать git archive для разворота среды и стандартный git clone для ветки перевода.
+
+Итоговая архитектура твоего «Конструктора»:
+
+    Стадия «Создателя» (Подготовка на хосте):
+        Используешь git mktree и git commit-tree, чтобы собрать чистые, «разряженные» ветки-снапшоты (ORIG_SNAPSHOTS — скелет без мусора, BINS — плоский склад бинарников).
+        Это делается один раз или при обновлении версии движка.
+    Стадия «Развертывания» (Огонь):
+        git archive --remote: Мгновенно выплескиваешь скелет среды в рабочую папку. Никаких .git в корне, никакой «тупой работы» по вычищению мусора.
+        Второй git archive: Хирургически впрыскиваешь нужный бинарник node в папку bin/.
+    Стадия «Переводчика» (Работа):
+        git clone -b content_ru: Внутри папки content/ создаешь единственный «живой» репозиторий.
+        Цикл: Перевел в content/ → Собрал в корне → Проверил → git push из content/.
+
+Почему это победа:
+
+    Изоляция: Твой рабочий Git видит только твои .md файлы. Мусор движка физически отрезан от истории.
+    Скорость: git archive по сети быстрее, чем clone, так как не передает метаданные и историю.
+    Маневр: Ты можешь менять «движки» вокруг своей папки content/ как перчатки, просто перезапуская archive.
+
+Твой последний штрих:
+Поскольку ты не любишь «тупую работу», не забудь в своем Bash-скрипте развертывания добавить chmod +x bin/node, так как tar может сбросить бит исполняемости при распаковке.
+
+
+guix shell coreutils -- /bin/sh <<-'CONT_'
+  # Смотрим на первый уровень вложенности
+  du -h --max-depth=1 .
+CONT_
+
+Твой план по ампутации «бреда»:
+
+    ./include (65МБ) — В ТОПКУ. Это нужно только тем, кто компилирует модули из исходников. Твой «чудо-сервер» использует готовые бинарники.
+    ./lib (17МБ) — В ТОПКУ (если ты запускаешь сервер напрямую через node, а не через npm/npx).
+    ./share (80КБ) — Мелочь, но тоже не нужна (там мануалы и лицензии).
+
+Итого:
+Твой «минимальный набор» — это только папка ./bin (117МБ). В ней сидит сам файл node (~105МБ) и пара симлинков.
+
+Как правильно «наслаивать» версии в ветке Node_Versions:
+Когда выйдет новая версия Node, тебе не нужно делать orphan. Ты просто обновляешь содержимое:
+bash
+
+# 1. Переключаемся на существующую ветку версий
+git checkout Node_Versions
+
+# 2. Чистим рабочее дерево (но не .git!)
+git rm -rf .
+
+# 3. Распаковываем новую версию (например, v25) в корень
+cp -r /path/to/node-v25/bin/* .
+
+# 4. Добавляем и фиксируем
+git add .
+git commit -m "Update to Node v25.0.0"
+
+Use code with caution.
+Твой «Маневр Развертывания»:
+В твоем манифесте (Meta) ты теперь можешь указывать либо хэш конкретного коммита из этой ветки, либо тег.
+bash
+
+# Достаем Node v24 по тегу или хэшу из общей истории инструментов
+git archive --remote=storage v24.14.0 | tar -x -C bin/
+
+# 2. Добавляем ВСЁ (untracked файлы) в этот новый индекс
+git add .
+
+# 3. Проверь, что индекс наполнился (теперь он не пустой)
+git ls-files --stage | head -n 5
+
+# 1. Записываем дерево из текущего индекса
+TREE_SHA=$(git write-tree)
+
+# 2. Делаем коммит (создаем объект в базе)
+COMMIT_SHA=$(echo "Node v24.14.0" | git commit-tree $TREE_SHA)
+
+# 3. Создаем ветку Node (теперь она появится в git branch)
+git update-ref refs/heads/Node $COMMIT_SHA
+
+# Граф задумки
+guix shell xdot graphviz git -- xdot - <<-'CONT_'
+digraph G {
+  graph [ fontname="Cantarell", rankdir=LR, compound=true, nodesep=0.5 ]
+  node  [ fontname="Cantarell", shape=box, style=filled, fillcolor="#f9f9f9" ]
+  edge  [ fontname="Cantarell" ]
+
+  # БАЗА ОБЪЕКТОВ (ХОСТ)
+  subgraph cluster_storage {
+    label = "STORAGE (Bare Repo / Host)";
+    style = dashed; color = blue;
+    meta_ref [label="Branch: Meta", fillcolor="#e1f5fe"]
+    node_ref [label="Branch: Node", fillcolor="#e1f5fe"]
+    eng_ref  [label="Branch: BldEnvr", fillcolor="#e1f5fe"]
+    doc_ref  [label="Branch: Doc", fillcolor="#e1f5fe"]
+  }
+
+  # КОРЕНЬ ПРОЕКТА
+  subgraph cluster_root {
+    label = "PROJECT ROOT";
+    color = "black"; style=bold;
+    
+    makefile [label="Makefile", shape=note, fillcolor="#fff9c4"]
+
+    # СРЕДА СБОРКИ (Оболочка для всего остального)
+    subgraph cluster_bldenv {
+      label = "BUILD ENVIRONMENT (BldEnvr)";
+      color = "#1976d2"; style=filled; fillcolor="#e3f2fd";
+      
+      engine_logic [label="Engine Logic (src/, package.json)", fillcolor="#ffffff"]
+
+      # ВЛОЖЕННЫЙ ИНСТРУМЕНТ (Часть среды)
+      subgraph cluster_bin {
+        label = "bin/";
+        color = "#388e3c"; style=dashed;
+        node_bin [label="node (binary)", shape=diamond, fillcolor="#c8e6c9"]
+      }
+
+      # ВЛОЖЕННЫЙ КОНТЕНТ (Часть среды)
+      subgraph cluster_content {
+        label = "content/";
+        color = "#ef6c00"; style=bold; fillcolor="#fff3e0";
+        inner_git [label=".git/", shape=component, fillcolor="#ffe0b2"]
+        md_files  [label="Source (*.md)", fillcolor="#fffde7"]
+      }
+    }
+  }
+
+  # РАСПРЕДЕЛЕНИЕ ОБЪЕКТОВ С КОМАНДАМИ
+  meta_ref -> makefile [label="git archive Meta", color=black]
+  
+  eng_ref  -> engine_logic [color=blue, lhead=cluster_bldenv, label="git archive BldEnvr"]
+  
+  node_ref -> node_bin [color=green, lhead=cluster_bin, label="git archive Node"]
+  
+  # Желтое ребро (Клонирование живого репозитория)
+  doc_ref  -> inner_git [color="#ffd600", penwidth=2.0, lhead=cluster_content, label="git clone -b Doc"]
+}
+CONT_
+
+makefile
+
+# Правило-шлюз
+_get_var:
+	@echo "$($(VAR))"
+
+
+bash
+
+# Получаем хэш Node
+NODE_SHA=$(make -s -f Makefile _get_var VAR=SHA_Node)
+
+# Получаем хэш движка
+ENG_SHA=$(make -s -f Makefile _get_var VAR=SHA_BldEnvr)
+
+bash
+
+# Суперпроект обходит твои 100+ руководств
+for project in projects/*; do
+  echo "Обработка $project..."
+  
+  # Запускаем изолятор
+  (
+    # 1. Всасываем переменные конкретного проекта
+    eval $(make -s -C "$project" dump-env)
+    
+    # 2. Теперь SHA_Node, SHA_Doc и т.д. доступны ТОЛЬКО ТУТ
+    echo "Собираю контент из коммита: $SHA_Doc"
+    git archive --remote=host "$SHA_Doc" | tar -x -C "$project/site"
+    
+    # 3. Твои команды сборки
+    make -C "$project" build
+  )
+  # Вышли из скобок — всё, SHA_Doc и прочие стерты из памяти!
+done
+
+makefile
+
+# Правило для дампа всех SHA переменных в формате Bash
+dump-env:
+	$(foreach v, $(filter SHA_%,$(.VARIABLES)), $(info export $(v)='$($(v))'))
+	@true
+bash
+
+eval $(make -s dump-env)
+# Теперь в твоем Bash-сеансе ЕСТЬ переменные SHA_Node, SHA_Doc и т.д.
+echo $SHA_Node
+
+# 1. Создаем структуру (включая вложенную папку для контента)
+mkdir -p ./docs/content ./docs/.node_v24
+
+# 2. Основная ветка (BldEnvr) в корень docs/
+git archive --remote=ssh://host/repo.git BldEnvr | tar -x -C ./docs/
+
+# 3. Ветка Node (только содержимое папки) в .node_v24
+git archive --remote=ssh://host/repo.git Node node-v24.14.0-linux-x64 | \
+tar -x --strip-components=1 -C ./docs/.node_v24/
+
+# 4. Ветка Doc (все содержимое) в docs/content
+git archive --remote=ssh://host/repo.git Doc | tar -x -C ./docs/content/
+
+GIT_SSH_COMMAND="ssh -F config" git archive --remote=khnSrv $(SHA_Doc) | tar -x -C ./docs/content/
+
+# Запуск сервера @var{node} из каталога @file{docs/}
+@example
+$ guix shell --container --network --nesting --emulate-fhs --preserve='^TERM$' \
+  gcc-toolchain pkg-config nss-certs git coreutils node sed grep python-wrapper xz curl tar bash \
+  -- /bin/sh <<-'CONT_'
+
+# 1. Подключаем уже скачанный тобой Node v24
+export PATH=$(pwd)/.node_v24/bin:$PATH
+
+# 2. Настройки окружения (минимально необходимые)
+export NODE_ENV=development
+export NODE_OPTIONS="--max-old-space-size=8192"
+export NEXT_TELEMETRY_DISABLED=1
+export ENABLED_LANGUAGES=en,ru
+
+# 3. ЗАПУСК СЕРВЕРА (Оригинальная точка входа)
+echo "Запускаю сервер GitHub Docs на порту 4000..."
+echo "-------------------------------------------------------"
+
+npx tsx src/frame/server.ts
+CONT_
+
+и пробный с сокращённой средой
+@example
+$ guix shell --container --network --nesting --emulate-fhs --preserve='^TERM$' gcc-toolchain nss-certs coreutils -- /bin/sh <<-'CONT_'
+# 1. Подключаем уже скачанный тобой Node v24
+export PATH=$(pwd)/.node_v24/bin:$PATH
+
+# 2. Настройки окружения (минимально необходимые)
+export NODE_ENV=development
+export NODE_OPTIONS="--max-old-space-size=8192"
+export NEXT_TELEMETRY_DISABLED=1
+export ENABLED_LANGUAGES=en
+
+# 3. ЗАПУСК СЕРВЕРА (Оригинальная точка входа)
+echo "Запускаю сервер GitHub Docs на порту 4000..."
+echo "-------------------------------------------------------"
+
+npx tsx src/frame/server.ts
+CONT_
+@end example
+
+Просмотреть файлы индекса (в файле @file{temp_index_node}
+@example
+$ guix shell git -- /bin/sh <<-'CONT_'
+export GIT_INDEX_FILE=.git/temp_index
+git ls-files --stage
+CONT_
+@end example
+
+Задача создать сиротскую ветку, с коммитом из временного индекса
+Добавление файлов в индекс через @command{git add}
+@example
+$ guix shell git -- /bin/sh <<-'CONT_'
+### Изменение файла индекса по умолчанию через переменную среды
+# Определение пути файла @file{index}
+export GIT_INDEX_FILE=.git/temp_index
+# Удаление файла индекса (на всякий случай если существовал)
+rm -f $GIT_INDEX_FILE
+# Интерактивное добавление файлов в индекс
+git add -i
+# Создание объекта дерева из файла индекса
+NEW_TREE=$(git write-tree)
+# Создание объекта коммита из объекта дерева (по хешу объекта дерева)
+NEW_COMMIT=$(echo "Метаданные проекта" | git commit-tree $(git write-tree))
+# Создание сиротской ветки с объектом коммита (по хешу объекта коммита)
+### Создание сиротской ветки Meta с коммитом дерева из индекса одной командой
+#git update-ref refs/heads/Meta $(echo "Метаданные проекта" | git commit-tree $(git write-tree))
+
+@end example

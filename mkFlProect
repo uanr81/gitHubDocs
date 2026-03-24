@@ -1,0 +1,13 @@
+### Получение хешей текущих веток
+# git branch --format="SHA_%(refname:short) := %(objectname)"
+SHA_BldEnvr := 3e583dd382781c5ac9d4688c44f5e26504958109
+SHA_Doc := 2234247a8744644567ac952ae201fb90bdf15fd2
+SHA_Node := ace3b9cce0b980a43a256bee7b51d84b337cd32d
+
+# Правило для дампа всех SHA переменных в формате Bash
+#dump-env:
+#	$(foreach v, $(filter SHA_%,$(.VARIABLES)), $(info export $(v)='$($(v))'))
+#	@true
+# использование в bash, в данном случае просто вывод
+#(eval $(make -f mkFlProect -s dump-env); echo $SHA_Node)
+# make -rsf mkFlProect --eval='_:; @$(info $(SHA_BldEnvr))' _;

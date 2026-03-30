@@ -11,6 +11,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 871b9440e6a28084a8c9783a5feea12922e9a185 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Experience less rate limiting and reduce the mental load of choosing a model by letting {% data variables.copilot.copilot_auto_model_selection %} choose the best available model on your behalf.

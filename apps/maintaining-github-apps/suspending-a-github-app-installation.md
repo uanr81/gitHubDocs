@@ -14,6 +14,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: 787c1c9604b2ed44c62dd524ebb398aba989b32e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > If you want to suspend a {% data variables.product.prodname_github_app %} that you use but do not own, see [AUTOTITLE](/apps/using-github-apps/reviewing-and-modifying-installed-github-apps#blocking-access) instead.
 

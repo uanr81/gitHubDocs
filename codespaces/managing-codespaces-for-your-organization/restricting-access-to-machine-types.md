@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: b47c3077a562ea7f4191be48477279af561b644f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Typically, when you create a codespace you are offered a choice of specifications for the machine that will run your codespace. You can choose the machine type that best suits your needs. For more information, see [AUTOTITLE](/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository#creating-a-codespace-for-a-repository).

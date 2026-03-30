@@ -13,6 +13,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 43bf1c410278055f47e7f474a740186381c46472 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About role management
 
 You can choose to join an organization owned by your enterprise as a member or as an organization owner, change your role within the organization, or leave the organization. Your organization role determines your level of access to organization resources as follows:

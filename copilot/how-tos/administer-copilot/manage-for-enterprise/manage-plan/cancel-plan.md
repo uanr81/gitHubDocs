@@ -19,4 +19,8 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 60a9917aacff5d59c3f276a7d01c93d77c71060a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To cancel your {% data variables.product.prodname_copilot %} plan for your enterprise account, you need to disable {% data variables.product.prodname_copilot %} for all organizations in your enterprise. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-access/disable-for-organizations).

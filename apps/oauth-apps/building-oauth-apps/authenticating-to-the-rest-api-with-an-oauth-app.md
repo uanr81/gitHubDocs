@@ -15,6 +15,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: cd88a06f8c5c7552a01a95a121a298d7fddd8d8d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 In this section, we're going to focus on the basics of authentication. Specifically,
 we're going to create a Ruby server (using [Sinatra](http://www.sinatrarb.com/)) that implements

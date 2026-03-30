@@ -12,6 +12,10 @@ versions:
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 6653f6a8ce3fcbdbca1b02be4eb34a3ca4ba1a52 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you [create a milestone](/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests), you can [associate it with issues and pull requests](/issues/using-labels-and-milestones-to-track-work/associating-milestones-with-issues-and-pull-requests).
 
 To better manage your project, you can [view details about your milestone](/issues/using-labels-and-milestones-to-track-work/viewing-your-milestones-progress). From the milestone page, you can see:

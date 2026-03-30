@@ -19,6 +19,10 @@ category:
   - Understand GitHub Apps
 ---
 
+<!-- English Revision: 9f20b652cf54acd17913c1907872f89192f39650 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_apps %}
 
 A {% data variables.product.prodname_github_app %} is a type of integration that you can build to interact with and extend the functionality of {% data variables.product.company_short %}. You can build a {% data variables.product.prodname_github_app %} to provide flexibility and reduce friction in your processes, without needing to sign in a user or create a service account.

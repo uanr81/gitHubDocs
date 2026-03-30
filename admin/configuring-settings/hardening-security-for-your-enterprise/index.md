@@ -20,3 +20,7 @@ redirect_from:
   - /admin/configuration/hardening-security-for-your-enterprise
 ---
 
+<!-- English Revision: 1e237872da2b8f742833eef3b0d69001bd3d86fc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

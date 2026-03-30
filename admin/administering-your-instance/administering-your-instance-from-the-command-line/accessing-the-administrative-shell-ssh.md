@@ -21,6 +21,10 @@ contentType: how-tos
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: b88824d7ed8e63f376c3a5c87739e0a7b69b0a02 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About administrative shell access
 
 If you have SSH access to the administrative shell, you can run {% data variables.product.prodname_ghe_server %}'s command line utilities. SSH access is also useful for troubleshooting, running backups, and configuring replication. Administrative SSH access is managed separately from Git SSH access and is accessible only via port 122.

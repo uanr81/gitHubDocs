@@ -10,3 +10,7 @@ children:
   - /navigating-your-sponsors-dashboard
 shortTitle: Getting started
 ---
+
+<!-- English Revision: b005a8d2e06e1709c1325e07750687105e07af8b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

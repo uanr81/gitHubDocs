@@ -11,6 +11,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 2cb2e078124f024bac5774b417789a7fc38fbf15 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-teams %}
 
 ## Next steps

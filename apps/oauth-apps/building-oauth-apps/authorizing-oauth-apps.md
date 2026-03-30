@@ -18,6 +18,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: caf691b24407d1abd9445278f39c80ca26f3fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Consider building a {% data variables.product.prodname_github_app %} instead of an {% data variables.product.prodname_oauth_app %}.
 >
@@ -85,6 +89,10 @@ This endpoint takes the following input parameters.
 
 Parameter name | Type | Required?| Description
 -----|------|---------|-----
+
+<!-- English Revision: caf691b24407d1abd9445278f39c80ca26f3fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `client_id` | `string` | Required | The client ID you received from {% data variables.product.github %} for your {% data variables.product.prodname_oauth_app %}.
 `client_secret` | `string` | Required | The client secret you received from {% data variables.product.github %} for your {% data variables.product.prodname_oauth_app %}.
 `code` | `string` | Required | The code you received as a response to Step 1.
@@ -156,6 +164,10 @@ The endpoint takes the following input parameters.
 
 Parameter name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: caf691b24407d1abd9445278f39c80ca26f3fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `client_id` | `string` | **Required.** The client ID you received from {% data variables.product.github %} for your app.
 `scope` | `string` | A space-delimited list of the scopes that your app is requesting access to. For more information, see [AUTOTITLE](/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps).
 
@@ -167,6 +179,10 @@ device_code=3584d83530557fdd1f46af8289938c8ef79f9dc5&expires_in=900&interval=5&u
 
 Parameter name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: caf691b24407d1abd9445278f39c80ca26f3fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `device_code` | `string` | The device verification code is 40 characters and used to verify the device.
 `user_code` | `string` | The user verification code is displayed on the device so the user can enter the code in a browser. This code is 8 characters with a hyphen in the middle.
 `verification_uri` | `string` | The verification URL where users need to enter the `user_code`: {% data variables.product.device_authorization_url %}.
@@ -215,6 +231,10 @@ The endpoint takes the following input parameters.
 
 Parameter name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: caf691b24407d1abd9445278f39c80ca26f3fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `client_id` | `string` | **Required.** The client ID you received from {% data variables.product.github %} for your {% data variables.product.prodname_oauth_app %}.
 `device_code` | `string` | **Required.** The `device_code` you received from the `POST {% data variables.product.oauth_host_code %}/login/device/code` request.
 `grant_type` | `string` | **Required.** The grant type must be `urn:ietf:params:oauth:grant-type:device_code`.

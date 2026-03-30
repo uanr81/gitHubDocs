@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 16a26f88b5c0656d659e57f995069dcf843f5a99 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 {% data reusables.actions.custom-deployment-protection-rules-beta-note %}

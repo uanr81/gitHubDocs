@@ -12,6 +12,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 5207c7cf72745045f7220bba5c17676c36551818 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data reusables.apps.checks-availability %}
 

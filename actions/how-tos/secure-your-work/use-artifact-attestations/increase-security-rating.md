@@ -14,6 +14,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 4252a00c6f4e735a5c929c600c499a60b7873ec8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before starting this guide, you should be familiar with:

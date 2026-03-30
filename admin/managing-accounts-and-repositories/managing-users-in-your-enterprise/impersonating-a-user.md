@@ -12,6 +12,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 4433c29c67b90971387709191ece1fa1f4fabbc2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user impersonation
 
 If you need to temporarily take over a user account, for example when troubleshooting a user problem, or when the user is unavailable and urgent action is required, you can start an impersonation session to act on their behalf.

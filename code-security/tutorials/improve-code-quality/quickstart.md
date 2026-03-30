@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/code-quality/get-started
 ---
 
+<!-- English Revision: 7e36f8e8c8551adf91ae30642c3b7bdec8187d21 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_code_quality %} ({% data variables.release-phases.public_preview %}) helps keep your code reliable and maintainable by surfacing code quality findings in pull requests and on your default branch.

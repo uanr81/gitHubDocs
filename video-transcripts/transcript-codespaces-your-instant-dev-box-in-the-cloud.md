@@ -9,6 +9,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 7c74612b76ecf5db8a35b71070f9ebf26a34a941 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 [A developer wearing a blue t-shirt sits at home, behind a mic and a pop shield decorated with GitHub's Octocat logo. The developer shares their screen while still showing on webcam in the upper-right corner. On their screen, they are looking at a GitHub repository called "js-project".]
 
 Developer: So, today we're gonna run my JavaScript project in GitHub Codespaces.

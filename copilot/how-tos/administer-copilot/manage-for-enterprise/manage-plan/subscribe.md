@@ -20,6 +20,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 53dd1aaf700f4b804ceb16f2b61f97b79badabec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE]
 > {% data reusables.copilot.signup-procedure-enterprise-msft-ea %}
 >

@@ -14,6 +14,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: f1d6c28c6f609f5c8adef42164a29b35a71fb611 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository statistics
 
 You can use the REST API to fetch the data that {% data variables.product.github %} uses for visualizing different types of repository activity.

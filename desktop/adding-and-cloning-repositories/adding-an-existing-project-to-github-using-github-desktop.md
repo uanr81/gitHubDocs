@@ -14,6 +14,10 @@ category:
   - Add and clone repositories
 ---
 
+<!-- English Revision: 768ffc590dc0e373da0a685e7b6f4de5e6e55e86 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.git.remove-git-remote %}
 1. [Add the repository to GitHub Desktop](/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktop).
 {% data reusables.desktop.publish-repository %}

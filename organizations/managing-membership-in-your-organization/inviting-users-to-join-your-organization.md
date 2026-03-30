@@ -14,6 +14,10 @@ category:
   - Manage members
 ---
 
+<!-- English Revision: 09bef9bd4d6cdf7d62061a6f48f03f1781393381 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] This article does not apply to {% data variables.product.prodname_emus %}. {% data variables.enterprise.prodname_managed_users_caps %} are provisioned using SCIM, not invited.
 
 ## About organization invitations

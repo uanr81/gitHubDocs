@@ -29,3 +29,7 @@ children:
 shortTitle: Understand enterprise IAM
 ---
 
+<!-- English Revision: c28c402a7d810adcc7ddf56fe36c7ff78213ccca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

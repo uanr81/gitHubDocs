@@ -11,6 +11,10 @@ shortTitle: Open source contributors
 contentType: concepts
 ---
 
+<!-- English Revision: e8067844190f964fb03e699c20a2c1669c555115 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Joining {% data variables.product.prodname_sponsors %}
 
 {% data reusables.sponsors.you-can-be-a-sponsored-developer %} For more information, see [AUTOTITLE](/sponsors/receiving-sponsorships-through-github-sponsors/setting-up-github-sponsors-for-your-personal-account).

@@ -7,6 +7,10 @@ shortTitle: 'Linked artifacts'
 contentType: concepts
 ---
 
+<!-- English Revision: 09fbbe494939bdfb1c5d4f5cf6d8c922d3ee9c94 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.virtual_registry %} provides a unified view of software artifacts that your organization builds with {% data variables.product.prodname_actions %}, such as container images, packages, or builds of your production code.
 
 The page shows you how an artifact was built, where it is stored or running, and which compliance and security metadata is associated with the artifact.

@@ -10,6 +10,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3d4c7ede551a24396394661d3e3f9ea8c01dd88d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsorship updates
 
 Your sponsors can choose whether they receive email updates about your work. For more information, see [AUTOTITLE](/sponsors/sponsoring-open-source-contributors/managing-your-sponsorship).

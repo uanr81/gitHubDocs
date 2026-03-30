@@ -10,3 +10,7 @@ versions:
   ghes: '>=3.16'
 ---
 
+<!-- English Revision: 8fca29744b7bc3ffd7cfdab47f1f389d12c09d54 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

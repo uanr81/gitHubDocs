@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: c96034981c0e7b86d88e0b3480cabf220038ec96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.beta-larger-runners-support %}
 
 {% ifversion ghec %}

@@ -11,6 +11,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: 21158771861b012e7f2dc6bf11a95756f1a0ea28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About writing mathematical expressions
 
 To enable clear communication of mathematical expressions, {% data variables.product.github %} supports LaTeX formatted math within Markdown. For more information, see [LaTeX/Mathematics](http://en.wikibooks.org/wiki/LaTeX/Mathematics) in Wikibooks.

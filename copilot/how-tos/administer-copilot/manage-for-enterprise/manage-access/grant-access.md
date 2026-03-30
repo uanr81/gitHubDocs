@@ -19,6 +19,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 126e858764f70deaccbbe9cc747d9f0a85824213 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.enterprise-licensing %}
 
 ## Assigning licenses to users or teams

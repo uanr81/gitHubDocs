@@ -16,6 +16,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 47cbe3c590c06ac39b9cc410d2d2a2595692119f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About log forwarding
 
 Forwarding logs to an external receiver allows your organization to centralize log management and retention, providing the data needed for monitoring system activity, detecting anomalies, and integrating with existing security and analytics tools.

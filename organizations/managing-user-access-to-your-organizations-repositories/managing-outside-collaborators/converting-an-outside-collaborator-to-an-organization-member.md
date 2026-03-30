@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 34327c4499a3c3c457345f0ec345457de93b4798 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 {% ifversion fpt or ghec %}

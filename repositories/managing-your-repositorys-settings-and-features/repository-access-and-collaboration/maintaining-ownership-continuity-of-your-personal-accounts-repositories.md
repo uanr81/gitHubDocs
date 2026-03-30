@@ -16,6 +16,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 466fe9a0f133631500ee91009c4726c257e2dbdf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Inviting a successor
 
 The person you invite to be your successor must have a {% data variables.product.company_short %} account.

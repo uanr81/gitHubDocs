@@ -20,3 +20,7 @@ children:
   - /common-validation-errors-when-creating-issue-forms
 ---
 
+<!-- English Revision: 0144b2bf70fd88c2efbb1666a22ab219381063c1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

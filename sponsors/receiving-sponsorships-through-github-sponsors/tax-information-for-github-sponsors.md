@@ -11,6 +11,10 @@ shortTitle: Tax information
 contentType: concepts
 ---
 
+<!-- English Revision: 1599a4cd77ff41f042ade904936c7c0e1d95d67b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## W-9/W-8 tax forms
 
 By law, {% data variables.product.prodname_dotcom %} is required by the U.S. Internal Revenue Service (IRS) to collect tax information from all U.S. and non-U.S. maintainers. These forms are held by Stripe and are not required to be submitted to the IRS.

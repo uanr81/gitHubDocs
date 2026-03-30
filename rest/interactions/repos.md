@@ -16,6 +16,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: a24a9d3f6470b617ee540f97839cc72058ef9262 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository interactions
 
 People with owner or admin access can use the REST API to temporarily restrict which type of user can comment, open issues, or create pull requests in a public repository. {% data reusables.interactions.interactions-detail %} Here's more about the types of {% data variables.product.github %} users:

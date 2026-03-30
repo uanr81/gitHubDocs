@@ -11,6 +11,10 @@ category:
   - Learn about Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 68d7f4115041e1aa0ad8b09b1b8e1d436d2a5288 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Every time you use {% data variables.copilot.copilot_cli_short %}, a complete set of data about your session—including your prompts, {% data variables.product.prodname_copilot_short %}'s responses, the tools that were used, and details of files that were modified—is recorded on your local machine. Over time, this builds up a rich history of what you've worked on, how you've worked, and what {% data variables.product.prodname_copilot_short %} has done for you.

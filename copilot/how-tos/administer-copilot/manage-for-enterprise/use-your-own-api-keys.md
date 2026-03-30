@@ -11,6 +11,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: fd1a5127c679a0b429623f0d6aac55facbe68650 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.byok-intro %}
 
 ## Why bring your own API keys?

@@ -14,6 +14,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: e94bc8eb1240c4ebfc7fec9c9bfd28a92980085e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can create an iteration field to associate items with specific repeating blocks of time. Iterations can be set to any length of time, can include breaks, and can be individually edited to modify name and date range. With projects, you can group by iteration to visualize the balance of upcoming work, use filters to focus on a single iteration, and sort by iteration.
 
 You can filter for iterations by specifying the iteration name or `@current` for the current iteration, `@previous` for the previous iteration, or `@next` for the next iteration. You can also use operators such as `>`, `>=`, `<`, `<=`, and `..`. For example, `iteration:>"Iteration 4"` and `iteration:<@current`. For more information, see [AUTOTITLE](/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/filtering-projects).

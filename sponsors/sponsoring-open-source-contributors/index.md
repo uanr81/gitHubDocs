@@ -18,3 +18,7 @@ children:
   - /unlinking-your-patreon-account-from-github
 shortTitle: Sponsor contributors
 ---
+
+<!-- English Revision: 11d6a8b2e2085ded443a3aead4730c6b848e5889 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

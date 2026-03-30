@@ -13,6 +13,10 @@ redirect_from:
 shortTitle: Triage a notification
 contentType: how-tos
 ---
+
+<!-- English Revision: 367c6915e49ca38200c2b5d460c1da717ffad3eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Saving a single notification
 
 To save a single notification to review later, to the right of the notification, click {% octicon "bookmark" aria-label="Save" %}. You can only save one notification at a time.

@@ -10,6 +10,10 @@ category:
   - Secure your workflows
 ---
 
+<!-- English Revision: b865c36b60cbe8f3e21132774127e83b8ac8569f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 OpenID Connect (OIDC) allows your {% data variables.product.prodname_actions %} workflows to authenticate with [Octopus Deploy](https://octopus.com/) to push packages, create releases or trigger deployments without storing Octopus Deploy passwords or API keys as long-lived {% data variables.product.prodname_dotcom %} secrets.

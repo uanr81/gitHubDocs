@@ -9,6 +9,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6d3e5dc88c987c7dfe46150fdd5c45da1ac81a0e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can schedule reminders for pending pull request reviews in Microsoft Teams channels or in the {% data variables.product.github %} personal app. Reminders are available for organizations, not personal accounts.
 
 ## Scheduling reminders in a channel

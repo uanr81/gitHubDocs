@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 955b1f725d13d8d4f1c90fefb35a4183f2a28917 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 ## About outside collaborators

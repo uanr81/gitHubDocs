@@ -13,6 +13,10 @@ shortTitle: Set up for personal account
 contentType: how-tos
 ---
 
+<!-- English Revision: c3ad50e94b0e14297321704dc23827a1c1db883c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Joining {% data variables.product.prodname_sponsors %}
 
 {% data reusables.sponsors.you-can-be-a-sponsored-developer %} {% data reusables.sponsors.stripe-supported-regions %}

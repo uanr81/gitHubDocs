@@ -7,6 +7,10 @@ shortTitle: Identify role requirements
 contentType: how-tos
 ---
 
+<!-- English Revision: ac7361841ab04894c8fd17e89a57de61d02a81c7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.identify-role-requirements %}
 
 ## Next steps

@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: c68d896a07ae081836f43c84cf03f10cd0ca6826 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article contains recommendations and advice to help you configure {% data variables.product.prodname_dependabot %} to access your private registry, along with:
 
 * Detailed snippets of the `dependabot.yml` configuration file for each package manager

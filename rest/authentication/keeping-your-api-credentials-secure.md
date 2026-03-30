@@ -12,6 +12,10 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: a13cb7f6913556fd5259ddbeeffa3d1029000b88 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Choose an appropriate authentication method
 
 You should choose an authentication method that is appropriate for the task you want to accomplish.

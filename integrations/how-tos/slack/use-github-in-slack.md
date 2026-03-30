@@ -11,6 +11,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: f863ff213ac094838f7b0c4ddaa1c077ffb38361 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.github %} integration for Slack allows you to connect your {% data variables.product.github %} account to the {% data variables.product.github %} app in Slack. Once connected, you can use slash commands to interact with {% data variables.product.github %}, receive notifications about repository activity, and collaborate with your team directly within Slack.
 
 ## Connecting your {% data variables.product.github %} account to the {% data variables.product.github %} app in Slack

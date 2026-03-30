@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 7456e7413f779890e2edbaa8cd608f4e65ef92c1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Git SSH key administration
 
 {% data reusables.user-settings.user-api %}

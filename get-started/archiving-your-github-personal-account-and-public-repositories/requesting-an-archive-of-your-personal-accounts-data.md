@@ -14,6 +14,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 37a99973b5be20d3d7aedd715f539cc834bf3a13 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.github %} stores repository and profile metadata from your personal account's activity. You can export your personal account's data through your account settings on {% data variables.product.prodname_dotcom %} or with the User Migration API.
 
 For more information about the data {% data variables.product.github %} stores that is available for exporting, see [AUTOTITLE](/rest/migrations#download-a-user-migration-archive).

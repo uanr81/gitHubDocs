@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#hate-speech-and-discrimination
 ---
 
+<!-- English Revision: 6773be0d9286adbc030984cd0cfb6f176d1f6e29 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 GitHub does not tolerate speech that attacks or promotes hate toward an individual or group of people on the basis of who they are, including age, body size, ability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, sexual identity, or sexual orientation. This includes:
 
 * Mocking, attacking, or excluding a person or group based on their beliefs or the characteristics listed above

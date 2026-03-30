@@ -9,6 +9,10 @@ versions:
 layout: inline
 ---
 
+<!-- English Revision: 6826bc920fb7b002d2c7e439be7596b701751062 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About webhook delivery failures
 
 A webhook delivery can fail for multiple reasons. For example, if your server is down or takes longer than {% ifversion fpt or ghec %}10{% else %}30{% endif %} seconds to respond, {% data variables.product.company_short %} will record the delivery as a failure.

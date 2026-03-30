@@ -13,6 +13,10 @@ versions:
 category:
   - Learn about authentication
 ---
+
+<!-- English Revision: de4bc7e928bab01e4f759217398feaaa054fa3b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 To host your images, {% data variables.product.github %} uses the [open-source project Camo](https://github.com/atmos/camo). Camo generates an anonymous URL proxy for each file which hides your browser details and related information from other users. On {% data variables.product.prodname_dotcom_the_website %}, the URL starts `https://<subdomain>.githubusercontent.com/`, with different subdomains depending on how you uploaded the image.
 
 Videos also get anonymized URLs with the same format as image URLs, but are not processed through Camo. This is because {% data variables.product.prodname_dotcom %} does not support externally hosted videos, so the anonymized URL is a link to the uploaded video hosted by {% data variables.product.prodname_dotcom %}.

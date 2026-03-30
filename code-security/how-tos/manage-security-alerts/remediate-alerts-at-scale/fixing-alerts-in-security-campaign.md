@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/code-scanning/managing-code-scanning-alerts/fixing-alerts-in-security-campaign
 ---
 
+<!-- English Revision: 67a1697bc8473a23a894d255f0c7912865a06825 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing alerts in a security campaign
 
 When a campaign targets security alerts in a repository that you have write access to, you can navigate to the list of repository alerts in the campaign.

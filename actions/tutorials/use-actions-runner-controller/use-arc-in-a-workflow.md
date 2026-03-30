@@ -16,6 +16,10 @@ category:
   - Use and manage runners
 ---
 
+<!-- English Revision: 4c3fec03ee9f30935a3a4c864c05ea5144ce5d55 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using ARC runners in a workflow file
 
 To assign jobs to run on a runner scale set, you can specify the name of the scale set as the value for the `runs-on` key in your {% data variables.product.prodname_actions %} workflow file.

@@ -11,6 +11,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: a08a4277e6bdc5089e05a6eac9775caf8263e8db $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Locking a repository
 
 {% data reusables.enterprise_site_admin_settings.access-settings %}

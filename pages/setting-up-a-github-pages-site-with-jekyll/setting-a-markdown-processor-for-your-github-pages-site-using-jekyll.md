@@ -16,6 +16,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: 96c9d69d51c140fa47a8b6cef80d0e228d2e3fa4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.actions-is-preferred %}
 
 People with write permissions for a repository can set the Markdown processor for a {% data variables.product.prodname_pages %} site.

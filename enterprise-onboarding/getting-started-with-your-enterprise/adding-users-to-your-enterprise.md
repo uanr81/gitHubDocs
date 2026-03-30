@@ -9,6 +9,10 @@ redirect_from:
   - /enterprise-onboarding/getting-started-with-your-enterprise/securing-your-enterprise-with-managed-users
 ---
 
+<!-- English Revision: aa43f2c2df1ab907a4f4953dca7d63bf19feceb3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The method of adding users to your enterprise and controlling authentication varies depending on the enterprise type that you chose.
 
 ## Personal accounts

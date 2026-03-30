@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/dependabot/dependabot-alerts/enable-delegated-alert-dismissal
 ---
 
+<!-- English Revision: b249322fe3cd9ed82356f776f00c47ed787d044c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security.delegated-alert-dismissal-capacity %}
 
 ## Configuring delegated dismissal for a repository

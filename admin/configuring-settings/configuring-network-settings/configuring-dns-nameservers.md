@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: dcbb08b32cd7b00a20fca2a4ff9692db09e22ec0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The nameservers you specify must resolve {% data variables.location.product_location %}'s hostname.
 
 {% data reusables.enterprise_installation.changing-hostname-not-supported %}

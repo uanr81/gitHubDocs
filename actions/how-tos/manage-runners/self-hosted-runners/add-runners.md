@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1948dee80f2115de2a725d2c9f805db3cbcbacab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > {% data reusables.actions.self-hosted-runner-security %}
 >

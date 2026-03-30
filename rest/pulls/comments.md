@@ -12,6 +12,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: ae58ae109e084a307d3b53f6689fa1c925b1aa35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pull request review comments
 
 Pull request review comments are comments made on a portion of the unified diff during a pull request review. These are different from commit comments and issue comments in a pull request. For more information, see [AUTOTITLE](/rest/commits/comments) and [AUTOTITLE](/rest/issues/comments).

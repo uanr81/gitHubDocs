@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: d6ccf1e44d8c47b425b8d7624d684be1b3dcd381 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Configuring backups from a cluster node
 
 For clustering, you can designate a node as your backup server. To minimize latency, {% data variables.product.github %} recommends picking a data node (for example, a `mysql-server` node or a `git-server` node) instead of a frontend node.

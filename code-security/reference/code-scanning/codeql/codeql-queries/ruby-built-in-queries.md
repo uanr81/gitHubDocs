@@ -14,6 +14,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: e9e3d4ca939b27d79f73a1f6f5579106607d9e89 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_codeql %} includes many queries for analyzing Ruby code. {% data reusables.code-scanning.codeql-query-tables.query-suite-behavior %}
 
 ## Built-in queries for Ruby analysis

@@ -16,3 +16,7 @@ children:
   - /troubleshooting-commits
 shortTitle: Commit changes to your project
 ---
+
+<!-- English Revision: 5670a0f729fe9e99037dba7a6a2659999218c954 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

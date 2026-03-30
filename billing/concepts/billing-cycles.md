@@ -17,6 +17,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: 444bb70d441d45dd8767a0be0673681e074b0723 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Your billing experience depends on whether your products are metered, volume-based, or a combination of both. Some products, like {% data variables.product.prodname_enterprise %} and {% data variables.product.prodname_GHAS %}, can be either volume-based or metered, depending on when and how your account was created.
 
 * **Metered**: Pay monthly for the number of licenses you use

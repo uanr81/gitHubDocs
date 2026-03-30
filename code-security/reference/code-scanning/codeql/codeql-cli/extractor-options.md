@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/codeql-cli/using-the-advanced-functionality-of-the-codeql-cli/extractor-options
 contentType: reference
 ---
+
+<!-- English Revision: cd3212bd3ab19aec5df8a68e1ed5d8cf7fa68671 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--The CodeQL CLI man pages include a link to this article. If you rename this article,
 make sure that you also update the MS short link: https://aka.ms/codeql-cli-docs/extractor-options.-->
 

@@ -17,6 +17,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 2899d268d2015ccc7c59c4a1dee5b9a838970b4a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dormant users
 
 {% data reusables.enterprise-accounts.dormant-user-activity %}

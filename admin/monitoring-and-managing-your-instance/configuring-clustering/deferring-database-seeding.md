@@ -11,6 +11,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: e31606c998e1f65978e5b641ab18625461d7778e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deferring database seeding of a MySQL replica node
 
 >[!NOTE]

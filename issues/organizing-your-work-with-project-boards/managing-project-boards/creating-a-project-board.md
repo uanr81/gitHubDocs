@@ -13,6 +13,10 @@ contentType: how-tos
 category:
   - Use project boards (classic)
 ---
+
+<!-- English Revision: 265e5eb6e965d4e2a69a60e87b84fce3330d5879 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.projects.project_boards_old %}
 
 {% data reusables.project-management.use-automated-template %}

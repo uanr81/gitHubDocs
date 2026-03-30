@@ -14,6 +14,10 @@ category:
   - Customize your experience
 ---
 
+<!-- English Revision: bc52e1306f9a0c924c539f201d691de38333e467 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_mobile %}
 
 {% data reusables.mobile.about-mobile %}

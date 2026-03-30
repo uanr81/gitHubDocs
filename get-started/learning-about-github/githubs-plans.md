@@ -15,6 +15,10 @@ versions:
 category:
   - Explore GitHub plans and features
 ---
+
+<!-- English Revision: c40b14e59fb4a796668095fa628f591f7cbccea1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About {% data variables.product.prodname_dotcom %}'s plans
 
 {% data variables.product.prodname_dotcom %} offers free and paid plans for storing and collaborating on code. Some plans are available only to personal accounts, while other plans are available only to organization and enterprise accounts. For more information about accounts, see [AUTOTITLE](/get-started/learning-about-github/types-of-github-accounts).

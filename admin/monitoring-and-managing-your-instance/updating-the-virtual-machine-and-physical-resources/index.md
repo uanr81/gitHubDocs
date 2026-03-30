@@ -17,3 +17,7 @@ children:
   - /changing-your-platform
 shortTitle: Update VM & resources
 ---
+
+<!-- English Revision: 30d0fe8a5c604f546c96aa9af2d66ee407c57ac6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -19,6 +19,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: f8a7cebf1ab6037ad58a330f9f1b55a70d9a8fca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_app %} managers
 
 {% data reusables.apps.github-app-managers %}

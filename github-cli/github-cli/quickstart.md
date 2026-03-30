@@ -10,6 +10,10 @@ shortTitle: Quickstart
 contentType: concepts
 ---
 
+<!-- English Revision: a4bb4af3436aa115b107a316b344d49bc7e2ea86 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_cli %}
 
 {% data reusables.cli.about-cli %}

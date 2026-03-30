@@ -15,6 +15,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 7a2156191b4c74a703790dc4699daa26ff6ff7b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About customizing {% data variables.copilot.copilot_coding_agent %}'s development environment
 
 While working on a task, {% data variables.product.prodname_copilot_short %} has access to its own ephemeral development environment, powered by {% data variables.product.prodname_actions %}, where it can explore your code, make changes, execute automated tests and linters and more.

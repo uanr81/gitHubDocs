@@ -11,6 +11,10 @@ category:
   - Build with Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 1ff12a17bb421917c1ddbc39c7f4fef6b6d80d4b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_cli_short %} stores the data from your CLI sessions locally on your machine. This session data allows you to:
 
 * Resume previous sessions and pick up right where you left off.

@@ -16,6 +16,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 4829b4cf3bd6c25a1fda8f301a4efc1cccbc7d92 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_spaces %} let you organize the context that {% data variables.product.prodname_copilot_short %} uses to answer your questions. Sharing {% data variables.copilot.copilot_spaces %} helps others:
 
 * Avoid repeated explanations and handoffs.

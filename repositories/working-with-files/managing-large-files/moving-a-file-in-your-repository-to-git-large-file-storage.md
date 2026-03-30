@@ -13,6 +13,10 @@ shortTitle: Move a file to Git LFS
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: 99465d9af14a59a355230cefafcc4eaca2629674 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 After installing {% data variables.large_files.product_name_short %} and configuring {% data variables.large_files.product_name_short %} tracking, you can move files from Git's regular tracking to {% data variables.large_files.product_name_short %}. For more information, see [AUTOTITLE](/repositories/working-with-files/managing-large-files/installing-git-large-file-storage) and [AUTOTITLE](/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage).
 
 {% data reusables.large_files.resolving-upload-failures %}

@@ -18,6 +18,10 @@ redirect_from:
   - /code-security/codeql-cli/getting-started-with-the-codeql-cli/preparing-your-code-for-codeql-analysis
 contentType: tutorials
 ---
+
+<!-- English Revision: 9d0acc11978e5e68b85424e1b2baa2d9102225b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--The CodeQL CLI man pages include a link to a section in this article. If you rename this article,
 make sure that you also update the MS short link: https://aka.ms/codeql-docs/indirect-tracing.-->
 

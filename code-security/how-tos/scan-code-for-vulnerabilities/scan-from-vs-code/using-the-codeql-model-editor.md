@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 84578700baced0072172bc8df0e50c226838a23e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.beta-model-packs %}
 
 ## About the {% data variables.product.prodname_codeql %} model editor

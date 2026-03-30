@@ -14,6 +14,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 132075d203c954ab3810d28eacecfb4c290a9719 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workflow jobs in {% data variables.product.prodname_actions %}
 
 You can use the REST API to view logs and workflow jobs in {% data variables.product.prodname_actions %}. {% data reusables.actions.about-workflow-jobs %} For more information, see [AUTOTITLE](/actions/using-workflows/workflow-syntax-for-github-actions).

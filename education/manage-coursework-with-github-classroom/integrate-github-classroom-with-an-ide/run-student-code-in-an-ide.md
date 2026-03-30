@@ -12,6 +12,10 @@ category:
   - Track assignment progress
 ---
 
+<!-- English Revision: 3f31e3d2a58f87e0a2ae06d71f6829c9a4efa45d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About student code and IDEs
 
 If you configure an integrated development environment (IDE) for an assignment, you can run the code within the IDE. You don't need to clone the assignment repository to your computer.

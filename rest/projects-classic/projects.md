@@ -15,4 +15,8 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: 34352a1b0020deb4ba163f137ee8be4de7472a25 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

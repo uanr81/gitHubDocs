@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 540b3cd81f2aad0fd96d23a484a0a92cf4bdd77a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before creating your {% data variables.product.prodname_actions %} workflow, you will first need to complete the following setup steps for Amazon ECR and ECS:

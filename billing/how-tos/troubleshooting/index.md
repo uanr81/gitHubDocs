@@ -13,3 +13,7 @@ children:
   - /enterprise-license-usage
 contentType: how-tos
 ---
+
+<!-- English Revision: 5f0594cc373b21d3a236da0cc5228e13d4128f87 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

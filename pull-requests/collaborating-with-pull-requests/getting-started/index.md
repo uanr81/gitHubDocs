@@ -15,3 +15,7 @@ children:
   - /helping-others-review-your-changes
   - /managing-and-standardizing-pull-requests
 ---
+
+<!-- English Revision: 7597f96c0950a6d1bd157e877ebc96d8c7ebf194 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

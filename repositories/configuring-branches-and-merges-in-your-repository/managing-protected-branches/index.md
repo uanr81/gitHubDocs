@@ -17,3 +17,7 @@ children:
   - /managing-a-branch-protection-rule
 shortTitle: Manage protected branches
 ---
+
+<!-- English Revision: 06dd2889ba79e061cb87221bc75e4b3c668f0fd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

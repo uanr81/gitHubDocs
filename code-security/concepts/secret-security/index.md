@@ -25,3 +25,7 @@ children:
 redirect_from:
   - /code-security/secret-scanning/introduction
 ---
+
+<!-- English Revision: 47eaa0d36925a0c2e76a4e29ba4a990a4c25df64 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -10,3 +10,7 @@ children:
   - /configuring-custom-footers
 
 ---
+
+<!-- English Revision: 645f20ff6fa0b4a18652f6d09effc0dcce3941f9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

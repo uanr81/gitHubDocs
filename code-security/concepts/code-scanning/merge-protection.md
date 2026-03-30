@@ -11,6 +11,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: cfba9c2ba21db3e227c3f4cf680f7bef64b00444 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Rulesets for {% data variables.product.prodname_code_scanning %} merge protection
 
 A ruleset is a named list of rules that control how people can interact with branches and tags in your repositories. You can add {% data variables.product.prodname_code_scanning %} rules to rulesets to prevent pull requests from being merged when any of the following conditions are met:

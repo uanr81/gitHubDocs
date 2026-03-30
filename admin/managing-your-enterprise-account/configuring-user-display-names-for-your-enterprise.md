@@ -11,6 +11,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 1798fbd7a73d44857edc7142f25a5d53888a7616 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user display names for enterprises
 
 A user display name controls how enterprise members are shown across {% data variables.product.prodname_enterprise %}. When the feature is enabled, a member’s profile name (first and last name) appears alongside their username in places like repositories, issues, pull requests, and {% data variables.product.prodname_discussions %}. The setting applies to public, private, and internal repositories within your enterprise's organizations.

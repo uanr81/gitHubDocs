@@ -12,6 +12,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: a584ee5d08961f481a7158259c038bddc0983c35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About issue and pull request comments
 
 You can use the REST API to create and manage comments on issues and pull requests. {% data reusables.pull_requests.issues-pr-shared-api %} To manage pull request review comments, see [AUTOTITLE](/rest/pulls/comments).

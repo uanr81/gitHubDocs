@@ -6,6 +6,10 @@ versions:
 shortTitle: Cannot find my organization on GitHub for Nonprofits portal
 ---
 
+<!-- English Revision: d78a54519b5da85e880e0c5c638e235e1cb09347 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you cannot find your organization in the GitHub for Nonprofits portal, ensure that you are logged into GitHub for Nonprofits with an organization rather than an individual account. If you are running into trouble validating your organization as a nonprofit, please try the following steps.
 
 ## OAuth apps authorization

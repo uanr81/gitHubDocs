@@ -19,6 +19,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: c67c53889d8b8fa34ec98d69335511c6416b4c6f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling public sites for {% data variables.product.prodname_pages %}
 
 If private mode is enabled on your enterprise, the public cannot access {% data variables.product.prodname_pages %} sites hosted by your enterprise unless you enable public sites.

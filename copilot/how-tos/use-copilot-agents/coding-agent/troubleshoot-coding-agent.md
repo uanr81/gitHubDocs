@@ -18,6 +18,10 @@ category:
   - Troubleshooting Copilot
 ---
 
+<!-- English Revision: 23b03f5581b5b08bae208d9184cc0aa060d0693a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_copilot_short %} is not available in the "Assignees" list on my issue
 
 You can only assign issues to {% data variables.product.prodname_copilot_short %} if you have access to {% data variables.product.prodname_copilot_short %} through either the **{% data variables.copilot.copilot_pro %}** plan, **{% data variables.copilot.copilot_pro_plus %}** plan, the **{% data variables.copilot.copilot_for_business %}**  plan, or the **{% data variables.copilot.copilot_enterprise %}** plan.

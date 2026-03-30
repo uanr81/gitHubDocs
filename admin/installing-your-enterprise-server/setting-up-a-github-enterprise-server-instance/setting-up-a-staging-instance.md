@@ -13,6 +13,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: b2b6cd6846995f2eb17c8c49660b2349f7cbc9be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About staging instances
 
 {% data variables.product.company_short %} recommends that you set up a separate environment to test backups, updates, or changes to the configuration for {% data variables.location.product_location %}. This environment, which you should isolate from your production systems, is called a staging environment.

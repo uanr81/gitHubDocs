@@ -15,6 +15,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: 459262d02c038a75f89ff3383a36acf9f9640b5d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_code-review %}
 
 {% data variables.copilot.copilot_code-review %} is an AI-powered feature that reviews code and provides feedback.

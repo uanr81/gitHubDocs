@@ -10,6 +10,10 @@ category:
   - Troubleshoot authentication issues
 ---
 
+<!-- English Revision: 47ce318096644370de78c4529486981d3c191240 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you are receiving a "Two-factor authentication failed" error when authenticating with two-factor authentication (2FA), the authentication code you are entering is incorrect. You can try troubleshooting your configured authentication methods before attempting account recovery.
 
 ## Troubleshooting authentication using a TOTP app

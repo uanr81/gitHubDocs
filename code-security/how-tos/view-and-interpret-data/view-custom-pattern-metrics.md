@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/how-tos/view-and-interpret-data/metrics-for-custom-patterns
 ---
 
+<!-- English Revision: bf2985b39ad03a28b5497f12e3c94492b7dd77df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] Metrics for custom patterns are in {% data variables.release-phases.public_preview %} and subject to change.
 
 Activity overviews for custom patterns are available at the repository, organization, and enterprise levels. Each overview displays alerts generated and push protection blocks over the last 30 days.

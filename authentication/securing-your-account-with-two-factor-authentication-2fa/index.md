@@ -24,6 +24,10 @@ children:
 shortTitle: Secure your account with 2FA
 ---
 
+<!-- English Revision: 9ee9f735b1df3c0b20eef2654991b26f0ceff8a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion mandatory-2fa-dotcom-contributors %}
 {% data reusables.two_fa.mandatory-2fa-contributors-2023 %}
 {% endif %}

@@ -15,6 +15,10 @@ shortTitle: Third-party applications
 category:
   - Install and authorize apps
 ---
+
+<!-- English Revision: 65c39478a0dbba32c5749656062422da02978a3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When a third-party application wants to identify you by your {% data variables.product.github %} login, you'll see a page with the developer contact information and a list of the specific data that's being requested.
 
 ## Contacting the application developer

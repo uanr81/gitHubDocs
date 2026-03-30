@@ -20,4 +20,8 @@ redirect_from:
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 163c47fb7e4bb9ee2f643884239495a8eff8e371 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}

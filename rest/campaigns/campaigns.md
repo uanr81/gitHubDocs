@@ -11,6 +11,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: ff63243493c4f473f01d3cbc4bf38a1ee343b7b5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > These endpoints only interact with published campaigns. Draft campaigns cannot currently be viewed or managed through the API.
 

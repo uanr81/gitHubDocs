@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 390c128d399adaa6e2c600bd33c05b5b00557e05 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_dotcom %}'s content design principles
 
 We create product documentation that helps, teaches, and engages everyone who uses {% data variables.product.prodname_dotcom %}. One step of this work is designing the content that we write. We follow these principles when designing and planning content.

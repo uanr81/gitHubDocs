@@ -15,3 +15,7 @@ versions:
   ghes: '>=3.20'
 ---
 
+<!-- English Revision: 654fdbf6a8fcd69ec5018bd248d1bf54865fe75e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

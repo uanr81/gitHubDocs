@@ -13,6 +13,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 82e6a1be5e85c655bb1241d3457c4441d1cd5b3d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The ability to create a branch for an issue is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

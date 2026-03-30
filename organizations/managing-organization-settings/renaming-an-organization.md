@@ -13,6 +13,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: a3eb96553e6e3f8803c6398f3a6b08719e130c52 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Only organization owners can rename an organization. {% data reusables.organizations.new-org-permissions-more-info %}
 

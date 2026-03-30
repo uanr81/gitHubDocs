@@ -20,3 +20,7 @@ redirect_from:
   - /admin/managing-code-security/securing-your-enterprise
   - /code-security/securing-your-organization/introduction-to-securing-your-organization-at-scale
 ---
+
+<!-- English Revision: 011f6c549a317358b59c36e13ce37cdd1618a588 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

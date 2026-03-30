@@ -17,6 +17,10 @@ category:
   - Deploy to environments
 ---
 
+<!-- English Revision: 9f01109ce90e9087a01da07baffa5249454c6e2a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 You should be familiar with the syntax for {% data variables.product.prodname_actions %}. For more information, see [AUTOTITLE](/actions/learn-github-actions).

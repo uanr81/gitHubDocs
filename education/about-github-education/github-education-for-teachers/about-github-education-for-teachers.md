@@ -16,6 +16,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: 4a4fbad5dfac282b2b8daf5a8419b332cefc8223 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.education.about-github-education-link %}
 
 As a faculty member at an accredited educational institution, you can apply for {% data variables.product.prodname_global_campus %}, which includes {% data variables.product.prodname_education %} benefits and resources. For more information, see [AUTOTITLE](/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-teachers/apply-to-github-global-campus-as-a-teacher).

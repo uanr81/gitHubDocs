@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/tutorials/secure-your-dependencies/configuring-multi-ecosystem-updates
 ---
 
+<!-- English Revision: c5ba6f80e9766ea41678ee93dc8e8b147868e123 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Multi-ecosystem updates allow you to consolidate {% data variables.product.prodname_dependabot %} pull requests across different package ecosystems into a single PR per group. See [AUTOTITLE](/code-security/concepts/supply-chain-security/multi-ecosystem-updates).
 
 ## Prerequisites

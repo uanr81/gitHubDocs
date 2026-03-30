@@ -11,6 +11,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 44699b18f15af21876fa94777a9aa5f72d4276f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Editing an issue title
 
 You can edit an issue's title. The change to the title is added to the issue's timeline.

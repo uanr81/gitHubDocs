@@ -15,6 +15,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: fc95d12b781183f7e7922f2d8baed8c04ec0a09d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > This feature is in {% data variables.release-phases.public_preview %} and subject to change.
 

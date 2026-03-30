@@ -13,6 +13,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: reference
 ---
 
+<!-- English Revision: 86d61be08f3ed7ee79fd6eb46208c7eb3d26ac4e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Your organization is billed according to its compute and storage usage for {% data variables.product.prodname_github_codespaces %}. This article explains the ways in which you, as an organization owner, can manage these costs.

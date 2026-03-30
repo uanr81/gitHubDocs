@@ -12,6 +12,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: 4797af8e436c9bffd5cf35727343f90c2781054a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE] If you use {% data variables.product.prodname_emus %}, you add members to organizations directly, rather than sending invitations. The operations for managing organization invitations will not work in your enterprise. However, the operations for viewing or managing membership directly will work as expected.

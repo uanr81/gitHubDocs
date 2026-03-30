@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: d551994f099e5bd7d09553a5d6f117086535afa4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About this guide
 
 This guide describes the highest impact changes you can make to improve the security of your build systems. Each section outlines a change you can make to your processes to improve security. The highest impact changes are listed first.

@@ -10,6 +10,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 9595023372e9034e4294d6d0e1e89a73b3e60285 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Passkeys are enabled by default.
 
 {% data reusables.enterprise_site_admin_settings.access-settings %}

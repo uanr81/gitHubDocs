@@ -17,6 +17,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: c5e620a8179480a4d8f30602c5076db4a0f88316 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SAML access to your enterprise account
 
 When you enable SAML single sign-on for your enterprise account, each enterprise member can link their external identity on your identity provider (IdP) to their existing account on {% data variables.location.product_location %}. {% data reusables.saml.about-saml-access-enterprise-account %}

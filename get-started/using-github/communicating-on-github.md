@@ -15,6 +15,10 @@ versions:
 category:
   - Explore and contribute
 ---
+
+<!-- English Revision: a6c486c2efe9969085a14fd7f9a33847c624ed32 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Introduction
 
 {% data variables.product.github %} provides built-in collaborative communication tools allowing you to interact closely with your community. This quickstart guide will show you how to pick the right tool for your needs.

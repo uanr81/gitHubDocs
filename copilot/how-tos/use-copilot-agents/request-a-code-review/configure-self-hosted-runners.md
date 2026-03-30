@@ -10,6 +10,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 53c1ee12fdefeebc78e024811e64b256e5adfdc8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_actions %} usage for code review tools
 
 {% data reusables.copilot.code-review.code-review-actions-usage %} Organizations in this situation can use self-hosted runners.

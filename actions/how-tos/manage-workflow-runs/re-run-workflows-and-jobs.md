@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: a75c4110c60526ce3ec53e5e0bf04f18806de772 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Re-run workflows use the privileges of the actor who initially triggered the workflow, not the privileges of the actor who initiated the re-run. The workflow will also use the same `GITHUB_SHA` (commit SHA) and `GITHUB_REF` (git ref) of the original event that triggered the workflow run.
 

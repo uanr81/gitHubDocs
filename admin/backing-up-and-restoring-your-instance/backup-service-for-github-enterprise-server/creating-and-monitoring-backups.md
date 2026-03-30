@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 62de156e059942d566c81e91c0aa906046ff5898 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About backup types
 
 {% data variables.product.prodname_enterprise_backup_service %} supports two types of backups:

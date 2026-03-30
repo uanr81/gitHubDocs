@@ -13,6 +13,10 @@ shortTitle: Troubleshoot search queries
 category:
   - Get started with search
 ---
+
+<!-- English Revision: d9e32ad0f4fcf3260c0bd398b8c2430449b454d1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Potential timeouts
 
 Some queries are computationally expensive for our search infrastructure to execute. To keep search fast for everyone, we limit how long any individual query can run. In rare situations when a query exceeds the time limit, search returns all matches that were found prior to the timeout and informs you that a timeout occurred.

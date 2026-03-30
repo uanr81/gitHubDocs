@@ -10,6 +10,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 8edcc19559050b8cbe1be68222e6d793087af203 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About push protection from the REST API
 
 Push protection prevents you from accidentally committing secrets to a repository by blocking pushes containing supported secrets.

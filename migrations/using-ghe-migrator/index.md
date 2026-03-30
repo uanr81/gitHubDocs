@@ -18,3 +18,7 @@ children:
   - /migrating-data-to-github-enterprise-server
 shortTitle: ghe-migrator
 ---
+
+<!-- English Revision: b73263f8410ca08138be3f7245ac3b45b28e9534 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

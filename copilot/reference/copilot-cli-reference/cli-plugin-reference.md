@@ -12,6 +12,10 @@ redirect_from:
   - /copilot/reference/cli-plugin-reference
 ---
 
+<!-- English Revision: 0c7aa646287baaf489d92702791bb793828b7aef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.copilot-cli.cli-help-note %}
 
 ## CLI commands

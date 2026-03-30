@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 7874bc592eca28468b67fbc52e378bf7e2c57b6e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Removing a runner from a repository

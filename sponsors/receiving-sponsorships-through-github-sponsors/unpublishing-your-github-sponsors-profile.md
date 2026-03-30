@@ -8,6 +8,10 @@ shortTitle: Unpublish your profile
 contentType: how-tos
 ---
 
+<!-- English Revision: bd743427b4c289f4e1129975e100c3d88faf2786 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you have sponsors, you'll need to contact GitHub Support to help you unpublish your {% data variables.product.prodname_sponsors %} account.
 
 After your {% data variables.product.prodname_sponsors %} account is unpublished:

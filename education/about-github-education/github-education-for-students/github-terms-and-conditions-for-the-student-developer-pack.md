@@ -8,6 +8,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: 0ab5f2142aeb5a4aec204a01474ed86c2e5edb59 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 
@@ -16,6 +20,10 @@ GitHub Education Benefits include access to the Student Developer Pack (the Pack
 By being a member of GitHub Education and accessing the Student Developer Pack, you may also be entitled to access products from other companies represented in the Pack. Each of those products may have different terms and conditions from the companies offering those products. These terms may be different from the terms established by GitHub for its products. If you use a third-party company’s products, your agreement for the use of those products is between you and them – and not you and GitHub. GitHub will have no obligation, responsibility, or liability for the use of those products—and you are responsible for complying with any terms associated with those third-party products.
 
 ---
+
+<!-- English Revision: 0ab5f2142aeb5a4aec204a01474ed86c2e5edb59 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## GitHub Education Terms and Conditions
 

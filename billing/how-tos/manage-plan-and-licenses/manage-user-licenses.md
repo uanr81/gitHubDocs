@@ -19,6 +19,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: dc1a26607867a48318f584098d5ec7a76a12450e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Organizations on {% data variables.product.prodname_team %}
 
 If you're the **owner** or **billing manager** of an organization on a {% data variables.product.prodname_team %} plan, you can add or remove user licenses to your plan through the "Licensing" page.

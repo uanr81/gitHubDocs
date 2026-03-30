@@ -14,6 +14,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 6c9f4cd0e922f0143226ead6ab31c162a30a55d7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About OAuth authorizations
 
 You can use the REST API to manage the access {% data variables.product.prodname_oauth_apps %} have to your account. You can only access these endpoints via basic authentication using your username and password, not tokens.

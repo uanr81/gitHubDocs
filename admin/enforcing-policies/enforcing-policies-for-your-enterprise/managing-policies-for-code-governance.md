@@ -10,6 +10,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 7122f487309f37da6b21cc9259660ab0d9cd9a7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 After creating a ruleset at the enterprise level, you can make changes to the ruleset to alter how people can interact with the targeted repositories. For example, you can:
 
 * Add rules to better protect the branches or tags in those repositories

@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: f24618ba19acff16298b85b9110a722abac82562 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Before configuring the backup service, ensure you have:
 
 * A {% data variables.product.prodname_ghe_server %} instance running version 3.17 or later.

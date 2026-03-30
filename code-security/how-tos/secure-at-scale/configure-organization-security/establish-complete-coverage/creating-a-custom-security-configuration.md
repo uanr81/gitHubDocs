@@ -15,6 +15,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: c7c34b17f25391cd4e9e7d5dc94173dba8a3720d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_custom_security_configurations %}
 
 With {% data variables.product.prodname_custom_security_configurations %}, you can create collections of enablement settings for {% data variables.product.company_short %}'s security products to meet the specific security needs of your organization. For example, you can create a different {% data variables.product.prodname_custom_security_configuration %} for each organization or group of organizations to reflect their unique security requirements and compliance obligations.

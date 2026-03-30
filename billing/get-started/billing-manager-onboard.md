@@ -12,6 +12,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: 9a41f4a9ed13f27e9299822145bf3837e7bf2154 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--
 Task: Understand my role and options available in GitHub for controlling costs, so I have enough context to make decisions. -->
 

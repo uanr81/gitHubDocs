@@ -17,6 +17,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: 10f99f0aff9daf32a400a1c3149bedea5d766cb7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 If you require additional software packages on {% data variables.product.prodname_dotcom %}-hosted runners, you can create a job that installs the packages as part of your workflow.

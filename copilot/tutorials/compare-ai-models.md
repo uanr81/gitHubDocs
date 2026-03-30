@@ -14,6 +14,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 9165873a889a67cace2177c096e724e0f9e70d84 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Each AI model supported in {% data variables.copilot.copilot_chat_short %} has different strengths. To help you decide which model to use, this article provides real-world examples of common developer tasks along with sample prompts, responses, and guidance on why a particular model is a good fit.

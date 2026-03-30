@@ -8,6 +8,10 @@ versions:
 shortTitle: Use GraphQL for Discussions
 ---
 
+<!-- English Revision: 825b188e8278b85fa739eed83364d6cc0cde9bdd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.prodname_discussions %} GraphQL API allows you to get, create, edit, and delete discussion posts. For more information about {% data variables.product.prodname_discussions %}, see [AUTOTITLE](/discussions/collaborating-with-your-community-using-discussions/about-discussions).
 
 This API is available for authenticated users, {% data variables.product.prodname_oauth_apps %}, and GitHub Apps. Access tokens require the `repo` scope for private repositories and the `public_repo` scope for public repositories. For more information, see [AUTOTITLE](/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps).

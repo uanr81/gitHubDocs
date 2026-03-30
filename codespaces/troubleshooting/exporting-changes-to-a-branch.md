@@ -8,6 +8,10 @@ shortTitle: Exporting changes
 contentType: reference
 ---
 
+<!-- English Revision: 9f68f0c729144451f258e38e2ff3953b810a3c38 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About exporting changes
 
 While using {% data variables.product.prodname_github_codespaces %}, you may want to export your changes to a branch without launching your codespace. This can be useful when you have hit a [spending limit](/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/managing-the-spending-limit-for-github-codespaces) or have a general issue accessing your codespace.

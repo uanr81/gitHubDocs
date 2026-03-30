@@ -10,6 +10,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: f0e9a5b1698a3f32926261b8e6f00d2b47461496 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting configuring private networking for {% data variables.product.company_short %}-hosted runners in your organization
 
 {% data reusables.actions.azure-vnet-hosted-compute-troubleshooting %}

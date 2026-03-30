@@ -26,3 +26,7 @@ redirect_from:
   - /code-security/dependabot/maintain-dependencies
   - /code-security/dependabot/dependabot-security-updates
 ---
+
+<!-- English Revision: abe80408e5f5b9b75391a1b99fadd5f607855daf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

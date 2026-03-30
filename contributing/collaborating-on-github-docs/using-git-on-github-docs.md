@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: ce987d00af70b8774c41f2d80e6f70fb30a877bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article describes the process of creating a topic branch for the documentation repository, committing changes, and pushing your changes back up to the remote repository.
 
 The article assumes you have already cloned the documentation repository locally and you will be making changes on your local computer rather than on {% data variables.product.prodname_dotcom %} or in a codespace. For more information, see [AUTOTITLE](/repositories/creating-and-managing-repositories/cloning-a-repository?tool=webui).

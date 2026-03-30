@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-queries/java-queries
 ---
 
+<!-- English Revision: 14f3b95e0231b2be9b0ceee2031b46bf7b7ff03e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_code_quality_short %} uses the following {% data variables.product.prodname_codeql %} queries to analyze Java code and detect code quality issues on:
 
 * Your **default branch**, with results shown on the repository's "{% data variables.code-quality.all_findings %}" dashboard

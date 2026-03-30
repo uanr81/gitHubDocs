@@ -9,6 +9,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 795dc761d1594fdf3897313ea6762a968cb456fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Before you can roll out a tool like {% data variables.product.prodname_copilot %} in your company, you will likely need signoff from legal, compliance, and cybersecurity teams.
 
 Your company's requirements depend on your industry and location, but common queries include:

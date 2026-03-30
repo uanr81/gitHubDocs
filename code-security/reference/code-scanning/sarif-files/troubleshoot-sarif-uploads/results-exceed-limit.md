@@ -14,6 +14,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 369cc89804790de4e872d68c582267b5b93e3351 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_code_scanning %} limits on SARIF results
 
 ```text

@@ -14,6 +14,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 5eba854eae3df2964856f5166837edafddc06402 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 ## About alerts from {% data variables.product.prodname_code_scanning %}

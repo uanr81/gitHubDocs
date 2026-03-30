@@ -10,6 +10,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 07f0417c6edeb6af45577d86c6d39640ebd72ac5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## 503 codespace service unavailable
 
 Codespaces are set to stop after 30 minutes without any activity. If you try to interact with a codespace after it has stopped, you may see a `503 service unavailable` error.

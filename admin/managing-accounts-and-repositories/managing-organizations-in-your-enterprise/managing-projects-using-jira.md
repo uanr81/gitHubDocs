@@ -16,6 +16,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: bf9b4615020ef264c8649767d6a468ecd967530c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Connecting Jira to a {% data variables.product.prodname_enterprise %} organization
 
 {% data reusables.organizations.navigate-to-org %}

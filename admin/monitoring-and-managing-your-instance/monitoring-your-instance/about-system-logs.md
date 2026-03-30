@@ -12,6 +12,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: dcef16b9fbd3baa99cebe43d41035ffbeb744b9d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About system logs for {% data variables.product.prodname_ghe_server %}
 
 To trace, review, and troubleshoot activity and exceptions on {% data variables.location.product_location %}, you can review system logs. Your instance stores the following two types of system logs.

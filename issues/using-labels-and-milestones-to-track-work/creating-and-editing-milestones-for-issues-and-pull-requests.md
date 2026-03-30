@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 3ef6bf7fd06204f233f1de23a3460cffb5c50dbe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-issue-pr %}
 {% data reusables.project-management.milestones %}

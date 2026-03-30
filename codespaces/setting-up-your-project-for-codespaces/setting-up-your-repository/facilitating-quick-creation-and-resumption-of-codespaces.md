@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 006da3e95f5bdd30f39eccea2f30065a3efe3de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 You can make it easy for people to work on your repository in a codespace by providing a link to the codespace creation page. One place you might want to do this is in the README file for your repository. For example, you can add the link to an "Open in {% data variables.product.prodname_github_codespaces %}" badge.

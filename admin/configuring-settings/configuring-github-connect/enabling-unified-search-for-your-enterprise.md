@@ -20,6 +20,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 947c7b48dc96c84835f6159af9c32333a88c63e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.enterprise.prodname_unified_search %}
 
 When you enable unified search, users can view search results from content on {% data variables.product.prodname_dotcom_the_website %} or {% data variables.enterprise.data_residency_site %} when searching from {% data variables.location.product_location %}.

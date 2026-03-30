@@ -11,6 +11,10 @@ shortTitle: Pull requests
 category:
   - Track assignment progress
 ---
+
+<!-- English Revision: 9727ef31ae278102140332a5d12d87c565bfed0e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About feedback pull requests for assignments
 
 {% data reusables.classroom.you-can-create-a-pull-request-for-feedback %}

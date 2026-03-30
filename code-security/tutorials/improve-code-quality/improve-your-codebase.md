@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/code-quality/tutorials/improve-your-codebase
 ---
 
+<!-- English Revision: ff92cb52f0ce7adf9ef83a1d18b8cf6dc41c018b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Introduction

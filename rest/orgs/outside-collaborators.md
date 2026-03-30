@@ -12,6 +12,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: 68f52de4a39557ed5b18b1bd3089800922ae6fae $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 <!-- Content after this section is automatically generated -->

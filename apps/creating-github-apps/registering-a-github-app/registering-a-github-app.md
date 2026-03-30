@@ -19,6 +19,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: 97d274f772f7383aa8323db8b024dc4fd8ff6460 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About registering {% data variables.product.prodname_github_apps %}
 
 You can register a {% data variables.product.prodname_github_app %} in a few different ways.

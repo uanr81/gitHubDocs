@@ -21,3 +21,7 @@ children:
 shortTitle: Set up an instance
 ---
 
+<!-- English Revision: aab7183a1ac01696d04194bf5e946a1350054867 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

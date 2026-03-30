@@ -11,6 +11,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 186c3a08336bd5d0c55329c9e4defceffa89fdd7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Issue dependencies let you define issues that are blocked by, or blocking, other work.
 
 ## Marking an issue as blocked by, or blocking, another issue

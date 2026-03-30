@@ -13,6 +13,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: ae9e35c466281135c7a48d2282f200f61dc22830 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sudo mode
 
 To maintain the security of your account when you perform a potentially sensitive action on {% data variables.location.product_location %}, you must authenticate even though you're already signed in. For example, {% data variables.product.company_short %} considers the following actions sensitive because each action could allow a new person or system to access your account.

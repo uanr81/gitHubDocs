@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 845d5a024d6b981ca9ca1b55aa5a18d0891fdcc9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 ## About conversion of organization members to outside collaborators

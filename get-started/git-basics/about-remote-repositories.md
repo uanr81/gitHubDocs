@@ -19,6 +19,10 @@ versions:
 category:
   - Work with Git
 ---
+
+<!-- English Revision: 97b9da717d499ef54945ac9e8495bc0f9647f79c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About remote repositories
 
 A remote URL is Git's fancy way of saying "the place where your code is stored." That URL could be your repository on GitHub, or another user's fork, or even on a completely different server.

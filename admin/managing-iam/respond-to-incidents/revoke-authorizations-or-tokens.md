@@ -11,6 +11,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 33a68f3f162bc5c726864f7d83bed07b0e3ec003 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When your enterprise is affected by a major security incident, you can respond by preventing programmatic access to your enterprise or its organizations.
 
 In the  "Authentication security" section of your enterprise settings, you can review counts for user tokens and keys that are authorized for single sign-on (SSO). Then, if needed, you can use one of the following bulk actions in the "Danger zone":

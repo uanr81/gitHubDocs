@@ -16,6 +16,10 @@ category:
   - Administer GitHub Actions
 ---
 
+<!-- English Revision: 0e12d74f2b420c9b647b317f6a64596d695efd28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can [contact {% data variables.contact.github_support %}](/support/contacting-github-support) for assistance with {% data variables.product.prodname_actions %}.
 
 ## Providing diagnostic and troubleshooting information

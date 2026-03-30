@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: 2a89ce76187f7a53311c42ca5c575927d2de2b3a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About JSON Web Tokens (JWTs)
 
 In order to authenticate as an app or generate an installation access token, you must generate a JSON Web Token (JWT). If a REST API endpoint requires a JWT, the documentation for that endpoint will indicate that you must use a JWT to access the endpoint.

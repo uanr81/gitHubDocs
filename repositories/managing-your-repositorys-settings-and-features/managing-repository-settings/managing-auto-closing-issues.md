@@ -12,6 +12,10 @@ category:
   - Customize and configure a repository
 ---
 
+<!-- English Revision: aef388185fdb585b8c87ece6c514420b94ae0048 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About auto-closing issues
 
 By default, merging a linked pull request automatically closes the associated issue. You can override the default behavior by disabling auto-closing.

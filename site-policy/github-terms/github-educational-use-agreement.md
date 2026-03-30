@@ -4,6 +4,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: e2f296e23a7e327b8f4ffcb761957a8a6447a062 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The below Educational Use Agreement is related to the GitHub Campus Program Partner Schools, also found [here](https://education.github.com/schools/terms), and is considered the program terms and conditions.<!-- markdownlint-disable-line no-generic-link-text -->
 

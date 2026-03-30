@@ -8,6 +8,10 @@ versions:
 contentType: get-started
 ---
 
+<!-- English Revision: c393fb4cd63ab646ddcd28031208e7714781ff86 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.github %}'s security features
 
 {% data variables.product.github %}'s security features help keep your code and secrets secure in repositories and across organizations.

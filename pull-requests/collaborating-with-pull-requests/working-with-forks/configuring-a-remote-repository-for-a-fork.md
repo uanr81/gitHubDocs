@@ -15,6 +15,10 @@ shortTitle: Configure a remote repository
 category:
   - Work with forks
 ---
+
+<!-- English Revision: 37eb7b5395baccf7f1975e07512e358d934b8f76 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.command_line.open_the_multi_os_terminal %}
 1. List the current configured remote repository for your fork.
 

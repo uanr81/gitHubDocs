@@ -22,6 +22,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 8430e7c20d02bced037abf22b47905a532ad42f3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 > [!IMPORTANT]

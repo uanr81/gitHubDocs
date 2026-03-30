@@ -38,4 +38,8 @@ children:
   - /working-with-a-github-packages-registry
   - /managing-github-packages-using-github-actions-workflows
 ---
+
+<!-- English Revision: 1d364c104fdc3267354ba424bac9f69bd3311955 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--This section is needed to determine the order of the left sidebar for now-->

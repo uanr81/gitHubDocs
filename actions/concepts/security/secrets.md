@@ -13,6 +13,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 87a7e7302a4af098181fb62762d6d6d57e6e65f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About secrets
 
 Secrets allow you to store sensitive information in your organization, repository, or repository environments. Secrets are variables that you create to use in {% data variables.product.prodname_actions %} workflows in an organization, repository, or repository environment.

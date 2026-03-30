@@ -20,6 +20,10 @@ category:
   - Change or close your account
 ---
 
+<!-- English Revision: fb329f5ea57b1d117d80242beaaf4c0d4e279f27 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!TIP]

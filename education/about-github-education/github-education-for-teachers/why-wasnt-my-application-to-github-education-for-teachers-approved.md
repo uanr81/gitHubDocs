@@ -18,6 +18,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: 29a4d715fc6884e309853299d8f7befde7da2e4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Unclear proof of affiliation documents
 
 If the image you uploaded doesn't clearly identify your current employment with a school or university, you must reapply and upload another image of your faculty ID or employment verification letter with clear information.

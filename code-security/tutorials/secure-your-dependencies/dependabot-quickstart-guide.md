@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/getting-started/dependabot-quickstart-guide
 ---
 
+<!-- English Revision: 8ba3c5fdacef2793acb54a73a7625e0e52da5735 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_dependabot %}
 
 This quickstart guide walks you through setting up and enabling {% data variables.product.prodname_dependabot %}, viewing {% data variables.product.prodname_dependabot_alerts %}, and updating your repository to use a secure version of the dependency.

@@ -14,6 +14,10 @@ category:
   - Learn about authentication
 ---
 
+<!-- English Revision: 7166e100684a133bafdb4d575a13f1a1529551db $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion mandatory-2fa-dotcom-contributors %}
 {% data reusables.two_fa.mandatory-2fa-contributors-2023 %}
 {% endif %}

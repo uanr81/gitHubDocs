@@ -15,6 +15,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: aeaaff179cae29f8d18b75c5048a49f357529f41 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About management of security and analysis settings
 
 {% data variables.product.prodname_dotcom %} can help you to secure the repositories in your organization. You can manage the security and analysis features for all existing or new repositories that members create in your organization. If you have a license for {% data variables.product.prodname_GH_cs_or_sp %} then you can also manage access to these features. {% data reusables.advanced-security.more-info-ghas %}

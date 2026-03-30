@@ -15,3 +15,7 @@ children:
   - /launching-github-desktop-from-the-command-line
 ---
 
+<!-- English Revision: 0464f2a00f549703efccb2ee1dccc2c805870056 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

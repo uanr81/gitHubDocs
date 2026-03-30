@@ -11,6 +11,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: ea575ee10d5397edcea5c99b83a162bd9169b916 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About access control for {% data variables.product.prodname_pages %} sites
 
 With access control for {% data variables.product.prodname_pages %}, you can restrict access to your project site by publishing the site privately. A privately published site can only be accessed by people with read access to the repository the site is published from. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise.

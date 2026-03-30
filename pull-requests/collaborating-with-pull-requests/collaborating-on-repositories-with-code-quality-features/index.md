@@ -16,3 +16,7 @@ children:
   - /working-with-pre-receive-hooks
 shortTitle: Code quality features
 ---
+
+<!-- English Revision: 858faff8bb41416508b1b4b99282d0c70dae9289 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

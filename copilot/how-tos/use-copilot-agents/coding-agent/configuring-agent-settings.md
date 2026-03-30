@@ -9,6 +9,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 674a540f7495a5b6b00650c8a23dd38c8374a3d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling or disabling built-in code quality and security validation tools
 
 {% data reusables.copilot.coding-agent-validation-tools-intro %}

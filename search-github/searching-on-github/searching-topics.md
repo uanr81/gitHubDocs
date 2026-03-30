@@ -12,6 +12,10 @@ versions:
 category:
   - Find repositories and resources
 ---
+
+<!-- English Revision: c0fb8a5a603709a265bd70b17e2004668f2ac691 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Search {% data variables.product.github %} for topics
 
 You can search for topics on {% data variables.product.github %}, explore related topics, and see how many repositories are associated with a certain topic.

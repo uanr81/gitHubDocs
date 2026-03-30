@@ -9,6 +9,10 @@ redirect_from:
   - /nonprofit/quickstart-for-github-for-nonprofits
 ---
 
+<!-- English Revision: 401cf50c705dcaa99d9e396d54eceffaadc12c67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 GitHub for Nonprofits enables organizations to leverage technology to drive forward their missions and accelerate human progress. Verified nonprofits get exclusive access to a free GitHub Team plan or 25% off the GitHub Enterprise cloud plan.

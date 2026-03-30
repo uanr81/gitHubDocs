@@ -14,6 +14,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: f77d86d7fcea6a19af2618b77c8accc60720d45c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > When you disable {% data variables.product.prodname_oauth_app %} access restrictions for your organization, any organization member will automatically authorize {% data variables.product.prodname_oauth_app %} access to the organization's private resources when they approve an application for use in their personal account settings.
 

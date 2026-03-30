@@ -13,6 +13,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: 0afdc6db59c810ec261b8abee4b4083ae82ef673 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > To view organization dependency insights, your organization must use {% data variables.product.prodname_ghe_cloud %}. {% data reusables.enterprise.link-to-ghec-trial %}
 

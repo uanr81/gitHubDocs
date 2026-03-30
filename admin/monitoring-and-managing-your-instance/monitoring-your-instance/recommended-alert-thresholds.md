@@ -18,6 +18,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 50c126a5512b125b602d791bf3f7fdf1a8f52f5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About recommended alert thresholds
 
 You can configure external monitoring systems to alert you to storage, CPU, and memory usage that may cause problems with {% data variables.location.product_location %}.

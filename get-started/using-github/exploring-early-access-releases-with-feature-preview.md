@@ -12,6 +12,10 @@ shortTitle: Feature preview
 category:
   - Customize your experience
 ---
+
+<!-- English Revision: fe8c35157f07be1772d04b6ef7e3c49488022cde $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## {% data variables.product.prodname_dotcom %}'s release cycle
 
 {% data variables.product.prodname_dotcom %}'s products and features can go through multiple release phases.

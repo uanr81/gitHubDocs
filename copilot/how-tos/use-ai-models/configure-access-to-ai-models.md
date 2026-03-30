@@ -14,6 +14,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 552fbed0e1b842c4925bd156ec23700dd8ac71a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Your access to {% data variables.product.prodname_copilot %} models depends on:
 
 * Your {% data variables.product.prodname_copilot_short %} plan.

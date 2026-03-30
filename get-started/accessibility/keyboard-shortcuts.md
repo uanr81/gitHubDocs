@@ -16,6 +16,10 @@ versions:
 category:
   - Customize your experience
 ---
+
+<!-- English Revision: b27352c7be330cde9539435ccaf13020973f3825 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About keyboard shortcuts
 
 Typing <kbd>?</kbd> on {% data variables.product.prodname_dotcom %} brings up a dialog box that lists the keyboard shortcuts available for that page. You can use these keyboard shortcuts to perform actions across the site without using your mouse to navigate.

@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: b2020611c9b7c3646ded517faa0225f3177f5049 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting tests that fail locally but pass in CI
 
 If you run tests locally and get failures in `tests/rendering/server.ts` around static assets, stylesheets, or the client-side JavaScript bundle, but the same tests pass in CI on a PR, run the command `npm run build`. This is a one-time command that creates static assets locally.

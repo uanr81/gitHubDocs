@@ -8,6 +8,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: e772ce771b24c46686a2a212f7799cd8cd2289bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This guide will walk you through setting up the products in your {% data variables.product.prodname_ghe_cloud %} trial, and provide you with the resources you need to get the most out of the trial.
 
 ## Part 1: Setting up your trial

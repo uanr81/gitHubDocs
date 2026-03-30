@@ -16,6 +16,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 669e19a7620d5c698b0c7e04585f19c41026e5db $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About networking for a {% data variables.product.prodname_ghe_server %} cluster
 
 Each node in your {% data variables.product.prodname_ghe_server %} cluster must be able to communicate with all of the other nodes in the cluster over the network. You can review the required ports and protocols for end users, administration, and communication between nodes. To distribute traffic among front-end nodes, {% data variables.product.company_short %} recommends that you configure an external load balancer.

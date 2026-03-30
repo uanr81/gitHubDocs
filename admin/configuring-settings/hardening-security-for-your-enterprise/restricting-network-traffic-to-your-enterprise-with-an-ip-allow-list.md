@@ -15,6 +15,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: e8cc5e89932fa163fc57333d414b3f38ae1e1010 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About network traffic restrictions
 
 By default, authorized users can access your enterprise's resources from any IP address. You can restrict access to your enterprise's private resources by configuring a list that allows or denies access from specific IP addresses. {% data reusables.identity-and-permissions.ip-allow-lists-example-and-restrictions %}

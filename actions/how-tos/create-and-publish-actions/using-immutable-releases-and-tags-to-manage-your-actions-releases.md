@@ -9,6 +9,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 88c4891ebb0cdfd30b1d2e44e3f40d7ae1f8f552 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you enable immutable releases on your action's repository, you can manage your action's releases as follows:
 
 1. To start the release cycle, develop and validate a potential release for your action on a release branch.

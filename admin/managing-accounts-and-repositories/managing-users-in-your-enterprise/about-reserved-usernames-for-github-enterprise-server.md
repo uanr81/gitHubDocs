@@ -10,6 +10,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 729403dfc3612350226aef03db22c31f63f596e8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reserved usernames
 
 {% data variables.product.prodname_ghe_server %} reserves certain usernames for internal use. You cannot assign reserved usernames to users or organizations on your instance. For example, the following words are reserved:

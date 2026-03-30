@@ -9,6 +9,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 5810f610ed827c697b9301c74aeae360a62825e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This reference article provides detailed configuration information for {% data variables.copilot.custom_agents_short %}. For general information about creating {% data variables.copilot.custom_agents_short %}, see [AUTOTITLE](/copilot/how-tos/use-copilot-agents/coding-agent/create-custom-agents).
 
 {% data reusables.copilot.custom-agents-ide-preview %}
@@ -87,6 +91,10 @@ The following MCP servers are available out-of-box for {% data variables.copilot
 
 ```text
 ---
+
+<!-- English Revision: 5810f610ed827c697b9301c74aeae360a62825e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: my-custom-agent-with-mcp
 description: Custom agent description
 tools: ['tool-a', 'tool-b', 'custom-mcp/tool-1']
@@ -99,6 +107,10 @@ mcp-servers:
     env:
       ENV_VAR_NAME: {% raw %}${{ secrets.COPILOT_MCP_ENV_VAR_VALUE }}{% endraw %}
 ---
+
+<!-- English Revision: 5810f610ed827c697b9301c74aeae360a62825e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 Prompt with suggestions for behavior and output
 ```

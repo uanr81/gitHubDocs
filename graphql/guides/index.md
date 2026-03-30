@@ -18,3 +18,7 @@ children:
   - /using-the-graphql-api-for-discussions
   - /migrating-graphql-global-node-ids
 ---
+
+<!-- English Revision: bf97746d5cbc3357c1a4de4585eeb980ac55e4fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

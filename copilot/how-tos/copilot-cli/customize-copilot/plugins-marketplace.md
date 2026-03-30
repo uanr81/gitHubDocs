@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 9158e63e12a3f50eb1e3f36c5bac17b3ffc4c345 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Plugin marketplaces are registries of plugins for {% data variables.copilot.copilot_cli_short %}. They can be located on {% data variables.product.prodname_dotcom_the_website %}, in any other online Git hosting service, or on your local or shared file system. By creating a marketplace and adding your plugins to it, you can make it easy for other users to find and install your plugins.

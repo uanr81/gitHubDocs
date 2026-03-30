@@ -26,3 +26,7 @@ children:
 redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs
 ---
+
+<!-- English Revision: 235a8f8cc97f1b923694b782f514174502fbc7c8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

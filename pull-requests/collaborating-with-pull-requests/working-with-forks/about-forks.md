@@ -14,6 +14,10 @@ category:
   - Work with forks
 ---
 
+<!-- English Revision: 24faad799ea55534ce92b682d5c6f0f87babecea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About forks
 
 Forks are like independent copies of repositories. Unlike branches, forks give you more freedom to experiment without affecting the original project. Unlike cloned or duplicated repositories, changes from forks can be merged back into the upstream repository via pull requests, similar to a branch.

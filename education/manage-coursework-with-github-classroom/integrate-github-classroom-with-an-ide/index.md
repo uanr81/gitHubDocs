@@ -13,3 +13,7 @@ children:
   - /run-student-code-in-an-ide
 ---
 
+<!-- English Revision: a6d2dee5c7496ec4348c7082098aff2893768603 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

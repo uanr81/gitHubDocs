@@ -10,6 +10,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 9ac7ab7979ae593dbd3ff07c035bdf3393f19c17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing active and recent agentic sessions in your enterprise
 
 {% data reusables.enterprise-accounts.access-enterprise %}

@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: a80eb2fc36bde0d746600fa56dc33f708396bdb7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SSH connections to your instance
 
 {% data reusables.enterprise.about-ssh-ports %}

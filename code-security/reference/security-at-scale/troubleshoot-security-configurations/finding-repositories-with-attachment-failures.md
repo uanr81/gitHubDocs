@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 66cb656ebc61408ce7034bab9845af8201916021 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Finding and remediating attachment failures
 
 When you apply a configuration to a group of repositories, you may see a banner reporting that there was an attachment failure for some repositories. This happens when there is a conflict between the existing repository settings and the configuration that you applied.

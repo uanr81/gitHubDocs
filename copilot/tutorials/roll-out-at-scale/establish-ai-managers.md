@@ -8,6 +8,10 @@ shortTitle: Establish AI managers
 contentType: tutorials
 ---
 
+<!-- English Revision: 9a0b4375767ecce291e32ef10489d20ae01ef465 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Enterprise custom roles and enterprise teams are in public preview and subject to change.
 

@@ -11,6 +11,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 75c64181a4ccafdd3a54e760ef8956f572b68958 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * This feature is in {% data variables.release-phases.public_preview %} and subject to change.
 > * The responses shown in this article are examples. {% data variables.copilot.copilot_chat_short %} responses are non-deterministic, so you may get different responses from the ones shown here.

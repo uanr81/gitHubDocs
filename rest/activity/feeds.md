@@ -14,4 +14,8 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: d2bc36fe20510b20b42d1d7618a2033fa31c4d56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

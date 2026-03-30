@@ -14,6 +14,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: ddaa9348ef5a61d8135fcdca80d8a27b4520d747 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Removing a member from a team revokes their access to all repositories and related resources granted through the team. This includes:
 
 * Removal from assignee fields in issues, pull requests, and project cards.

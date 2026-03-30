@@ -25,3 +25,7 @@ redirect_from:
   - /copilot/using-github-copilot
 contentType: how-tos
 ---
+
+<!-- English Revision: 17e5549656a840f508451a152d94b5e12192e731 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -11,6 +11,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: d79f600e07ad9f2a66278956e8e25858e3872e8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About updates to users' SAML `NameID`
 
 In some situations, you may need to update values associated with a person's account on your SAML IdP. If that identifier is also the `NameID` that you use for authentication on {% data variables.product.github %}, you must update the `NameID` mapping on your instance so the person can continue to authenticate successfully. For more information, see [AUTOTITLE](/admin/identity-and-access-management/managing-iam-for-your-enterprise/username-considerations-for-external-authentication).

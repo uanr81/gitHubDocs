@@ -10,6 +10,10 @@ category:
   - Set up GitHub Classroom
 ---
 
+<!-- English Revision: 2416e6e12632820bf8597a02bec0a71e824d156a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_classroom %} CLI <!-- omit in toc -->
 
 {% data reusables.cli.about-cli %} For more information, see [AUTOTITLE](/github-cli/github-cli/about-github-cli).

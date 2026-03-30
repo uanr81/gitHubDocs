@@ -11,6 +11,10 @@ category:
   - Learn about Copilot # Copilot discovery page
 ---
 
+<!-- English Revision: 87b8c32cfd1b6c62161d339c766b0cba74bf627c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Typically, when you use {% data variables.copilot.copilot_cli_short %} interactively, you submit a prompt and then wait for {% data variables.copilot.copilot_cli_short %} to respond before giving the next instruction. This back-and-forth interaction continues until the task is done.

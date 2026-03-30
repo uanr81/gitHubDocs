@@ -17,6 +17,10 @@ contentType: how-tos
 category:
   - Secure and govern your enterprise
 ---
+
+<!-- English Revision: 3b026f2efc8c3eab958befe14b96f9c44eaec5ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Removing the passphrase from your key file
 
 If you have a Linux machine with OpenSSL installed, you can remove your passphrase.

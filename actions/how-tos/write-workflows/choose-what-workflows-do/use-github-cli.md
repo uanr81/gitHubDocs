@@ -18,6 +18,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: b27b6e0e27e3a8981570de92eefe8737b6afb629 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 {% data reusables.cli.cli-learn-more %}
 

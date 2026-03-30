@@ -3,6 +3,10 @@ title: GitHub SIRT description RFC 2350
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: aefb2f93ef76c2b9d91f098f27849a10411ceee0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable search-replace -->
 
 ## 1. Document Information
@@ -79,6 +83,10 @@ GitHub SIRT has a PGP public key:
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
+<!-- English Revision: aefb2f93ef76c2b9d91f098f27849a10411ceee0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 mDMEaURZwxYJKwYBBAHaRw8BAQdAg7ZWj5TyaA/C590af0ldWITh7zd8Z17NYH0f
 7FGKcLe0JUdpdEh1YiBTZWN1cml0eSA8c2VjdXJpdHlAZ2l0aHViLmNvbT6ImQQT
 FgoAQRYhBLBhTK3w6vhUM8cVpQj0GapvuSqQBQJpRFnDAhsDBQkDwmcABQsJCAcC
@@ -91,6 +99,10 @@ A5CG9QOixXSNJ7Jj6DIlAQChy/9nM6olIwmoBl8x0FtZoqzYxFcocLxFElJfk0tk
 Cw==
 =yWk0
 -----END PGP PUBLIC KEY BLOCK-----
+
+<!-- English Revision: aefb2f93ef76c2b9d91f098f27849a10411ceee0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ```
 
 ### 2.9 Team Members

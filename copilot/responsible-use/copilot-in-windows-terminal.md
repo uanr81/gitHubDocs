@@ -13,6 +13,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: 3185bb15dc2c1cb80837fb00add5d4e4048f3cd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_copilot %} in {% data variables.product.prodname_windows_terminal %}
 
 {% data variables.product.prodname_copilot %} in the Terminal Chat chat interface allows you to ask questions about the command line. You can ask {% data variables.product.prodname_copilot %} to provide either command suggestions or explanations of given commands.

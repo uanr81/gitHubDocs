@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 656df7fb70651544424cadbbbb6634fbc104573a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About secrets for {% data variables.product.prodname_github_codespaces %}
 
 You can add development environment secrets to your personal account that you want to use in your codespaces. For example, you may want to store and access the following sensitive information as secrets:

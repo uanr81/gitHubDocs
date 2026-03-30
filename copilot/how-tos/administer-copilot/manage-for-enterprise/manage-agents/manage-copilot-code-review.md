@@ -13,6 +13,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 4cc60637e7c702670cf7fa63629eaa8f72c88485 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This policy controls the use of {% data variables.copilot.copilot_code-review_short %} and {% data variables.copilot.copilot_for_prs %} in your enterprise.
 
 For an introduction to {% data variables.copilot.copilot_code-review_short %}, see [AUTOTITLE](/copilot/concepts/code-review).

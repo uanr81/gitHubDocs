@@ -20,6 +20,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 1b4baabbe1885bed234daa39c63ff82f57154c47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > For an introduction to {% data variables.copilot.copilot_coding_agent %}, see [AUTOTITLE](/copilot/concepts/about-copilot-coding-agent).
 
@@ -139,8 +143,16 @@ Using the glob pattern in the front matter of the instructions file, you can spe
 
 ```markdown
 ---
+
+<!-- English Revision: 1b4baabbe1885bed234daa39c63ff82f57154c47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "**/tests/*.spec.ts"
 ---
+
+<!-- English Revision: 1b4baabbe1885bed234daa39c63ff82f57154c47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Playwright test requirements
 

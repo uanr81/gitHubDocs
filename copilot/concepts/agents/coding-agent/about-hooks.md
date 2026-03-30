@@ -10,6 +10,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 5df60ebc0c62388caf7a07bfd5f2f6bd955501df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About hooks
 
 Hooks enable you to execute custom shell commands at strategic points in an agent's workflow, such as when an agent session starts or ends, or before and after a prompt is entered or a tool is called.

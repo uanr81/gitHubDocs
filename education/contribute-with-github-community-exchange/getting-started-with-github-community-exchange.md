@@ -8,6 +8,10 @@ category:
   - Participate in campus and community programs
 ---
 
+<!-- English Revision: 5245a68e7e72b1776f5cbc50a3f45c44daedc54c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data reusables.education.about-github-community-exchange-intro %} {% data variables.product.prodname_community_exchange %} can help you make your first open source contribution or grow your own open source project.

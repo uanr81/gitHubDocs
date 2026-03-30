@@ -15,6 +15,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: dee0e0c3b75a6fb25e0b9eb4bb46bba5712638a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 SSH agent forwarding can be used to make deploying to a server simple. It allows you to use your local SSH keys instead of leaving keys (without passphrases!) sitting on your server.

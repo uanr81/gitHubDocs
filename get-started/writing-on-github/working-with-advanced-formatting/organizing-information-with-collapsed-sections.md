@@ -12,6 +12,10 @@ shortTitle: Collapsed sections
 category:
   - Write and format content
 ---
+
+<!-- English Revision: 17158d239fcc99081d02234f41796da82c80b197 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Creating a collapsed section
 
 You can temporarily obscure sections of your Markdown by creating a collapsed section that the reader can choose to expand. For example, when you want to include technical details in an issue comment that may not be relevant or interesting to every reader, you can put those details in a collapsed section.

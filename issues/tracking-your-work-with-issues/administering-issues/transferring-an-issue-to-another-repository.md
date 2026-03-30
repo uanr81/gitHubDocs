@@ -15,6 +15,10 @@ shortTitle: Transfer an issue
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 914ef39307e85dec5f3cce3456103860a3a207e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 To transfer an open issue to another repository, you must have write access to the repository the issue is in and the repository you're transferring the issue to. For more information, see [AUTOTITLE](/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).
 
 > [!NOTE]

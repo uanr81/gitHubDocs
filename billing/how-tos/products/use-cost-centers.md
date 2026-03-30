@@ -16,6 +16,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 28fb6fd921222e951684a3c5448dc54011e880cf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE] Before you create or update a cost center, if you're unsure of how spending will be allocated to the cost center, see [AUTOTITLE](/billing/reference/cost-center-allocation).
 
 ## Creating a cost center

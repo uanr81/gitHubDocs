@@ -33,3 +33,7 @@ includedCategories:
   - Responsible use
   - Copilot in the CLI
 ---
+
+<!-- English Revision: 3cc07776c593b51832a481fcb04c619c78c0a26f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

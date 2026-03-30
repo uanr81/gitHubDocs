@@ -11,6 +11,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_copilot %} code review can be customized using instruction files to tailor the review experience to your team's needs and coding standards. However, writing effective custom instructions requires understanding how {% data variables.product.prodname_copilot_short %} processes these instructions and what approaches work best.
@@ -162,8 +166,16 @@ Create a file called `python.instructions.md` in the `.github/instructions` dire
 
 ````text copy
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "**/*.py"
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 # Python Coding Conventions
 
@@ -203,8 +215,16 @@ Create a file called `frontend.instructions.md` in the `.github/instructions` di
 
 ````text copy
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "src/components/**/*.{tsx,jsx}"
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 # React Component Guidelines
 
@@ -250,8 +270,16 @@ Based on what works well with {% data variables.copilot.copilot_code-review_shor
 
 ````text copy
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "**/*.{js,ts}"  # If this is a path-specific file
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 # [Title: Technology or Domain Name] Guidelines
 
@@ -414,8 +442,16 @@ Always prioritize security vulnerabilities and performance issues that could imp
 
 ````text copy
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "**/*.{ts,tsx}"
 ---
+
+<!-- English Revision: 5d73b3206a4ca4d2c3744093609b00520c059539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 # TypeScript Development Standards
 

@@ -16,6 +16,10 @@ shortTitle: Publish & install with Actions
 layout: inline
 ---
 
+<!-- English Revision: b5ea3e12fa324d0e7a79b895ad75a67a526c4a89 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About {% data variables.product.prodname_registry %} with {% data variables.product.prodname_actions %}

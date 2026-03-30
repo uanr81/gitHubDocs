@@ -15,6 +15,10 @@ category:
   - Set up GitHub Desktop
 ---
 
+<!-- English Revision: af9feb4aea2de3cdfe522535a1a893fd32024853 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <a href="https://desktop.github.com?ref_product=desktop&ref_type=engagement&ref_style=button" target="_blank" class="btn btn-primary mt-3 mr-3 no-underline"><span>Download {% data variables.product.prodname_desktop %}</span> {% octicon "link-external" height:16 aria-label="link-external" %}</a>
 
 ## About {% data variables.product.prodname_desktop %}

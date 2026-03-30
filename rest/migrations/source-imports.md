@@ -12,6 +12,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 0d3269cc66ad138c88c5ba7881c32de676c3d19a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About source imports
 
 > [!WARNING]

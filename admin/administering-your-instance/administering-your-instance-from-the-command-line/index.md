@@ -11,3 +11,7 @@ shortTitle: Command line
 contentType: how-tos
 ---
 
+<!-- English Revision: adb2bccf03c566e0f30e0c06b6db394be1d00313 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

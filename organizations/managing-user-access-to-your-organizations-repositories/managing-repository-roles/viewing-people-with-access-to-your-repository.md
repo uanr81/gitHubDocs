@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: b42cde7e378411f24a11204d909889fdba95f31f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the list of people with access to your repository
 
 You can use this information to help off-board people, gather data for compliance, and other general security checkups.

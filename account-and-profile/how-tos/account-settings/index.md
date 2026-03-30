@@ -28,3 +28,7 @@ shortTitle: Account settings
 contentType: how-tos
 ---
 
+<!-- English Revision: c1bc8790b04e226fa78c85931f26a75d1cff980e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

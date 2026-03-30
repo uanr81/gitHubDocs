@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 5fa3d6cd934b701de0c3a44f8b4bd66303a85144 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_docs %} site structure
 
 The {% data variables.product.prodname_docs %} site was originally a Ruby on Rails web application. Some time later it was converted into a static site powered by [Jekyll](https://jekyllrb.com/). A few years after that it was migrated to [Nanoc](https://nanoc.app/), another Ruby static site generator.

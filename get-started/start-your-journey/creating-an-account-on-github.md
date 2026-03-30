@@ -18,6 +18,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 5723fcd8ea7710b59c8a1e6aba4d5aba8d3391d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About your personal account on {% data variables.product.prodname_dotcom %}
 
 To get started with {% data variables.product.prodname_dotcom %}, you'll need to create a free personal account and verify your email address.

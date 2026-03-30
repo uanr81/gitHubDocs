@@ -10,6 +10,10 @@ category:
   - Understand enterprise migration tools
 ---
 
+<!-- English Revision: a5b6a937045138b20e21cb6557babd788454e048 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrations between {% data variables.product.company_short %} products
 
 With {% data variables.product.prodname_importer_proper_name %}, you can migrate data from {% data variables.product.prodname_ghe_server %} to {% data variables.product.prodname_ghe_cloud %}, or migrate data from {% data variables.product.prodname_dotcom_the_website %} to another account on {% data variables.product.prodname_ghe_cloud %}.
@@ -45,6 +49,10 @@ To migrate from {% data variables.product.prodname_ghe_server %} (GHES), you mus
 
 Item | GHES 3.4.1+ | GHES 3.5.0+ |
 ---- | ---------- | ---------- |
+
+<!-- English Revision: a5b6a937045138b20e21cb6557babd788454e048 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Git source (including commit history) | {% octicon "check" aria-label="Can be migrated" %}  | {% octicon "check" aria-label="Can be migrated" %}  |
 Pull requests | {% octicon "check" aria-label="Can be migrated" %}  | {% octicon "check" aria-label="Can be migrated" %}  |
 Issues | {% octicon "check" aria-label="Can be migrated" %}  | {% octicon "check" aria-label="Can be migrated" %}  |
@@ -63,6 +71,10 @@ Different size limits per repository apply to the compressed archive, depending 
 
 Limit | GHES <3.8.0 | GHES 3.8.x-3.11.x | GHES 3.12.x | GHES 3.13.0+
 ----- | ----------- | ----------------- | ----------- | ------------
+
+<!-- English Revision: a5b6a937045138b20e21cb6557babd788454e048 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Git source | 2GiB | 10GiB | 20GiB | 40GiB (public preview)
 Metadata | 2GiB | 10GiB | 20GiB | 40GiB (public preview)
 

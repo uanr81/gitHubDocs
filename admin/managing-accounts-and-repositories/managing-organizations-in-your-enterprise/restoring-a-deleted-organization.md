@@ -12,6 +12,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 33fc9ed18084af161e655a532a25a93ccacd4c8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization restoration
 
 You can use the site admin dashboard to restore an organization that was previously deleted on {% data variables.location.product_location %}, as long as the audit log Elasticsearch indices contain the data for the `org.delete` event.

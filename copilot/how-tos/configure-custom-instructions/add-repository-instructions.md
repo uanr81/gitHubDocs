@@ -15,6 +15,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: eda2fcb3501d571c91f0d7ea15cb2881afbe1ab6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- START WEB BROWSER TAB -->
 
 {% webui %}

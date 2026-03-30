@@ -10,6 +10,10 @@ category:
   - Commit changes
 ---
 
+<!-- English Revision: a6fcad2fb2178d50efaefc7a4822d8f9a7133e90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Understanding why push protection has blocked your commit
 
 Leaked secrets can pose serious security risks to your repository and your supply chain. Push protection prevents you from accidentally introducing secrets to your codebase where they could be exploited by malicious actors.

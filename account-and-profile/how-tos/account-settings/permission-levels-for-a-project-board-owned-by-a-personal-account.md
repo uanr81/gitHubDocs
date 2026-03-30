@@ -18,6 +18,10 @@ category:
   - Configure account settings
 ---
 
+<!-- English Revision: 4c279464c536bade0304c0ab86df6538e4e6a9eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}
 
 ## Permissions overview

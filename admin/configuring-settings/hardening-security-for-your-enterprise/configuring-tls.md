@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Secure and govern your enterprise
 ---
+
+<!-- English Revision: 5457425828e6fb1cf4750dbd2e80ccc175faea2a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About Transport Layer Security
 
 TLS, which replaced SSL, is enabled and configured with a self-signed certificate when {% data variables.product.prodname_ghe_server %} is started for the first time. As self-signed certificates are not trusted by web browsers and Git clients, these clients will report certificate warnings until you disable TLS or upload a certificate signed by a trusted authority, such as Let's Encrypt.

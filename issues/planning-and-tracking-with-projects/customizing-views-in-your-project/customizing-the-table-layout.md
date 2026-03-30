@@ -11,6 +11,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: 0ab1e0d8269605d60d2d1aa48c5babec7c329dd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the table layout
 
 {% data reusables.projects.about-table-layout %}

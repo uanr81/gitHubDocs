@@ -15,6 +15,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 47ddcf8dc9d8c48d9c7e311b8655988ab09f4ad3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 With the APIs, you can automate many administrative tasks. Some examples include:
 
 * Perform a configuration run to apply changes to {% data variables.enterprise.management_console %} settings. For more information, see [AUTOTITLE](/rest/enterprise-admin/manage-ghes).

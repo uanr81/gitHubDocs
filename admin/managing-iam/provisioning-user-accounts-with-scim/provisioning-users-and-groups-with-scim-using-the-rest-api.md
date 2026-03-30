@@ -15,6 +15,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: a4307483f55d25e9a641608d2d73910226723a6a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE] {% data reusables.scim.ghec-open-scim-test-in-isolation %}

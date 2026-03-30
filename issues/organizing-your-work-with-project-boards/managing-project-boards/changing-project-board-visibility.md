@@ -12,6 +12,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Use project boards (classic)
 ---
+
+<!-- English Revision: 4f13607903bb49cf905d848a73001c4934f4b4a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.projects.project_boards_old %}
 
 {% data reusables.project-management.project-board-visibility %}

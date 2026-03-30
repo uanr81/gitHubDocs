@@ -6,6 +6,10 @@ versions:
   ghec: '*'
 contentType: concepts
 ---
+
+<!-- English Revision: de31d0d75f2d198bc2ab81b0e3743c874cd58c53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About your Sponsors dashboard
 
 From your sponsors dashboard, you can view current and past sponsorships and dependencies, manage your recent invoices and sponsor settings, and create bulk sponsorships.

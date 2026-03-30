@@ -12,6 +12,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 9c2d1a9609900a8feac7fd3702b2f12e574bedd7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.types-of-team-visibility %}
 
 > [!TIP]

@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: fe9c70581b6c37817c964d022057462e504795c4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before creating your {% data variables.product.prodname_actions %} workflow, you will first need to complete the following setup steps:

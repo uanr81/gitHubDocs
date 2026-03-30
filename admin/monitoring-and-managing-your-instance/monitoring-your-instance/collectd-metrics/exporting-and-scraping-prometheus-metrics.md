@@ -11,6 +11,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: b3a6805c54a7ed322cedbd92dae8952b68309150 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.collectd-metrics-future %}
 
 {% data variables.product.prodname_ghe_server %} includes a Prometheus metrics exporter to simplify observability and monitoring. This feature allows metrics to be scraped directly from the appliance, eliminating the need to forward `collectd` metrics to an external `collectd` server for transformation before sending them to a Prometheus system. By supporting Prometheus-compatible metrics natively, the exporter enables seamless integration with external monitoring dashboards and alerting systems.

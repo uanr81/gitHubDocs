@@ -14,6 +14,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 0a1fffc1ea8d2f9e2bdf06014818911466fe9e9e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > We do not support adding additional network adapters to {% data variables.product.prodname_ghe_server %}.
 

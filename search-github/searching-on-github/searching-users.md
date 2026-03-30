@@ -12,6 +12,10 @@ versions:
 category:
   - Search for work and community content
 ---
+
+<!-- English Revision: 43b90938fa40e93ea12c9f06e740168c857b4c12 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search for users globally across a {% data variables.product.github %} platform, for example: across {% data variables.product.prodname_dotcom_the_website %} or across {% data variables.product.prodname_ghe_server %}.
 
 For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).

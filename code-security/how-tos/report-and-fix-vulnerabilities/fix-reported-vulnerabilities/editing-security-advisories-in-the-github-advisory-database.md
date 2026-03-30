@@ -16,6 +16,10 @@ contentType: how-tos
 shortTitle: Edit Advisory Database
 ---
 
+<!-- English Revision: 268298726c789876e5e187e0665bc9622efe2b5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 ## Editing advisories in the {% data variables.product.prodname_advisory_database %}

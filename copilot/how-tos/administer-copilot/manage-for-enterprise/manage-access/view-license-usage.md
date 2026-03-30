@@ -20,6 +20,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: d43f5f07967d980fa8b33d5647a4532956578231 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you have a {% data variables.copilot.copilot_business_short %} or {% data variables.copilot.copilot_enterprise_short %} plan, you can view usage information for {% data variables.product.prodname_copilot_short %} in your enterprise. This information includes the number of seats assigned and the total spending for the current billing cycle.
 
 {% data reusables.enterprise-accounts.access-enterprise %}

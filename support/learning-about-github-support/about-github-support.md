@@ -20,6 +20,10 @@ redirect_from:
   - /enterprise-server/admin/enterprise-support/about-support-for-advanced-security
 ---
 
+<!-- English Revision: 2957a59a783391275e850f86bdeaa56531fbe01b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.contact.github_support %}
 
 The support options available to {% data variables.product.github %} users depend on the products used by their personal accounts, any organizations or enterprises they are members of, and any {% data variables.product.prodname_ghe_server %} instances they manage. Each product includes a default level of support and accounts that use {% data variables.product.prodname_enterprise %} can purchase {% data variables.contact.premium_support %}.

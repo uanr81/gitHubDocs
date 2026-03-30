@@ -11,6 +11,10 @@ redirect_from:
   - /billing/reference/actions-minute-multipliers
 ---
 
+<!-- English Revision: fee9fc01f91a7e5b3b4fb75e8da6a536c20763d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.github %} rounds the minutes and partial minutes each job uses up to the nearest whole minute.
 
 {% data reusables.billing.actions-standard-runner-prices %}

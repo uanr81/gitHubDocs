@@ -11,6 +11,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 8f9d48569615a277e27ad123685f6f2939e6795d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About configuration for repository caching
 
 {% data reusables.enterprise.repository-caching-config-summary %} Then, you can set data location policies that govern which repository networks are replicated to the repository cache.

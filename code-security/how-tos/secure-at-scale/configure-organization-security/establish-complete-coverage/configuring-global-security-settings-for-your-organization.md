@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: a21aa65590238f9f253a743f02568a3a7f4d5098 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing the {% data variables.product.prodname_global_settings %} page for your organization
 
 {% data reusables.profile.access_org %}

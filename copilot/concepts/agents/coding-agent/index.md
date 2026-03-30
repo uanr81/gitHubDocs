@@ -17,4 +17,8 @@ redirect_from:
   - /copilot/concepts/coding-agent
 ---
 
+<!-- English Revision: 1bfc619293ac24c93877c5184bb2139839b9748d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 These articles provide an overview of {% data variables.copilot.copilot_coding_agent %}. For instructions on configuring and using {% data variables.copilot.copilot_coding_agent %}, see the how-to articles under [AUTOTITLE](/copilot/how-tos/use-copilot-agents/coding-agent).

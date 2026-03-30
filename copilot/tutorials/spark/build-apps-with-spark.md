@@ -15,6 +15,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 4dd3e19b1c7e53e646430a379f64fc87c0ccbc45 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * {% data reusables.spark.preview-note-spark %}
 > * The {% data variables.product.prodname_copilot %} setting that blocks suggestions matching public code may not work as intended when using {% data variables.product.prodname_spark_short %}. See [AUTOTITLE](/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber#enabling-or-disabling-suggestions-matching-public-code).

@@ -13,6 +13,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: fc299929c24a8251a9ed99c3d679be5723c356a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Generating a Health Check is currently in {% data variables.release-phases.public_preview %} for {% data variables.product.prodname_ghe_server %} and subject to change.
 

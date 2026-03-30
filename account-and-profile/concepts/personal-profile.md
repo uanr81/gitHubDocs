@@ -19,6 +19,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: b8df38d6228180de0ea560f0cb6aabfd57a161df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Your {% data variables.product.github %} profile showcases your work, contributions, and information you choose to share publicly.
 
 {% data reusables.profile.profile-visibility %}

@@ -9,6 +9,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 6d6e594383fae3a8272040a530fd5ee30e50e286 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This guide will walk you through setting up your {% data variables.product.company_short %} account and getting started with {% data variables.product.github %}'s features for collaboration and community.
 
 ## Part 1: Configuring your {% data variables.product.github %} account

@@ -18,3 +18,7 @@ children:
   - /billing-manager-onboard
 contentType: get-started
 ---
+
+<!-- English Revision: 86dde030191996a2c93ac2f436b1b9fba5628e46 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

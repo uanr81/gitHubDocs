@@ -23,6 +23,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 214e9253904b4933b2229355de78957e6d99ee60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you can complete this tutorial, you need to understand workflow artifacts. See [AUTOTITLE](/actions/concepts/workflows-and-actions/workflow-artifacts).

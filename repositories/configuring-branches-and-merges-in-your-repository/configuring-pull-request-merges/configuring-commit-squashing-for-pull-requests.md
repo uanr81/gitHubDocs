@@ -13,6 +13,10 @@ shortTitle: Configure commit squashing
 category:
   - Configure merges and pull requests
 ---
+
+<!-- English Revision: 9d04bc5b1bfcefe21207f3cefb37e226a73a3956 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.pull_requests.configure_pull_request_merges_intro %}
 
 {% data reusables.pull_requests.default-commit-message-squash-merge %}

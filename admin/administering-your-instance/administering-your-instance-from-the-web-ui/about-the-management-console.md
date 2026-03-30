@@ -10,6 +10,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: ec7bf7ba9fcec4211e7235fa8de48e4163ef4bd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.enterprise.management_console %}
 
 The {% data variables.enterprise.management_console %} allows you to manage the low-level configuration of {% data variables.location.product_location %}. For example, you can complete initial setup, manage licensing and low-level settings, configure authentication, schedule maintenance windows, and monitor your instance.

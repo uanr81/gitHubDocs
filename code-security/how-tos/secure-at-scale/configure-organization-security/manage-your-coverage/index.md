@@ -12,3 +12,7 @@ children:
   - /detaching-repositories-from-their-security-configurations
   - /deleting-a-custom-security-configuration
 ---
+
+<!-- English Revision: 372d5389c47e49274385ce569517d58653a94c4f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

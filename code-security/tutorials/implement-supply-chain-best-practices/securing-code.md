@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 2597c20bccaa50654dec9b7183c5b91995df3a38 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About this guide
 
 This guide describes the highest impact changes you can make to improve the security of your code. Each section outlines a change you can make to your processes to improve security. The highest impact changes are listed first.

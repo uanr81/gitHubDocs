@@ -16,3 +16,7 @@ children:
   - /enabling-repository-search-across-environments
 shortTitle: Start with search on GitHub
 ---
+
+<!-- English Revision: 7b732231137caaa8a500b95f6a14e2b3f91f8e03 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

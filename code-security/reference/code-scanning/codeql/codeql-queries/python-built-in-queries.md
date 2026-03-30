@@ -14,6 +14,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: d10bd627ec4458d6ff63b7abfdecb52b5d978bc6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_codeql %} includes many queries for analyzing Python code. {% data reusables.code-scanning.codeql-query-tables.query-suite-behavior %}
 
 ## Built-in queries for Python analysis

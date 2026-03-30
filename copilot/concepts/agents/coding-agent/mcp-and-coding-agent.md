@@ -12,6 +12,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: e2f77953578ddd4d747f53620a542cbec4a084ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data reusables.copilot.coding-agent.mcp-brief-intro %}

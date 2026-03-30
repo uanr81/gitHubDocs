@@ -14,6 +14,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 57eb23b2bb0758026392d5ca1fcaaef73e4e3975 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This data will not be shared with any parties outside of {% data variables.product.company_short %}. IP addresses and installation IDs will be retained for a maximum of 30 days. Anonymous data will be retained for a maximum of 180 days.
 
 > [!NOTE]

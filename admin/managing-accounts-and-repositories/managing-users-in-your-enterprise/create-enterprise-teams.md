@@ -13,6 +13,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 59ec5b72739f68badd1c5998cdb383d647ee7687 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To simplify administration at scale, you can create enterprise teams. {% data reusables.enterprise.enterprise-teams-can %}
 
 Adding a user to a team grants them the privileges associated with the team. Removing a user from a team removes those privileges, but does not remove the user from the enterprise account.

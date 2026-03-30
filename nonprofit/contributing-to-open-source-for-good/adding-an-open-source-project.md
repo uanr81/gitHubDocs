@@ -9,6 +9,10 @@ redirect_from:
   - /nonprofit/contributing-to-open-source-for-good/for-good-first-issue
 ---
 
+<!-- English Revision: 5cb366dc519d67f9a74b84b6a1e6889b313f45eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 [For Good First Issue](https://forgoodfirstissue.github.com/) curates social impact and civic tech open source projects that are looking for contributors and lists issues on those projects that are tagged with `help wanted` or `good first issue`.

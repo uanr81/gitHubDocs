@@ -9,6 +9,10 @@ versions:
 shortTitle: View discussions insights
 ---
 
+<!-- English Revision: ed0ceef59ebf90a8851ed17c820c644310a4ad0f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the discussions insights dashboard
 
 You can use discussions insights to help understand the contribution activity, page views, and growth of your discussions community.

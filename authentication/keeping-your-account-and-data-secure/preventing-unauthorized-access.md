@@ -13,6 +13,10 @@ shortTitle: Unauthorized access
 category:
   - Manage access credentials
 ---
+
+<!-- English Revision: cb8ce954927a493eaad3b363e3925ea3b1cfbaed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data variables.product.github %} requires a password to perform sensitive actions, such as adding new SSH keys, authorizing applications, or modifying team members.
 
 After changing your password, you should perform these actions to make sure that your account is secure:

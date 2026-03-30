@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 71f3d9115ddad72972d185740e687dafe4cce89e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.github %}'s documentation fundamentals
 
 These fundamentals are required for {% data variables.product.github %} documentation. Use the lists below to help ensure your contributions are accurate, accessible and inclusive, and consistent.

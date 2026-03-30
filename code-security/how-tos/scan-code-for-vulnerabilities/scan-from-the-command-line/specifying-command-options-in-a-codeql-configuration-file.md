@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 52ed88a7045b07c9a15b5a72cb1e55f6e67b917b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using a {% data variables.product.prodname_codeql %} configuration file
 
 1. Create and save a `config` file under your home (Linux and macOS) or user profile (Windows) directory in the `.config/codeql/` subdirectory. For example, `$HOME/.config/codeql/config`.

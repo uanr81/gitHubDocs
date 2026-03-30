@@ -15,6 +15,10 @@ shortTitle: Resolve merge conflicts in Git
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: f7d9e9aa5c88bffd0b47fa5b4beeafce75ed5731 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Merge conflicts occur when competing changes are made to the same line of a file, or when one person edits a file and another person deletes the same file. For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts).
 
 > [!TIP]

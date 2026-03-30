@@ -12,6 +12,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: 4598818e0c0a5402cb6ec824c91555708edce8fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When using LDAP or built-in authentication, two-factor authentication is supported on {% data variables.location.product_location %}. Organization owners can require members to have two-factor authentication enabled.
 
 {% data reusables.enterprise_user_management.external_auth_disables_2fa %}

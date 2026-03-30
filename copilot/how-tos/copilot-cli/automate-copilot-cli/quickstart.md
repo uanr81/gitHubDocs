@@ -14,6 +14,10 @@ category:
   - Quickstarts
 ---
 
+<!-- English Revision: 9013e0fa8dc6996b517f109c2e8e0d1667aca38a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 You can use {% data variables.copilot.copilot_cli %} to programmatically run Copilot prompts. There are two main ways to do this:

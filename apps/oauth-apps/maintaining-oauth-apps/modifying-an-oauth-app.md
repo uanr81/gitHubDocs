@@ -13,6 +13,10 @@ versions:
 category:
   - Build and manage OAuth apps
 ---
+
+<!-- English Revision: 4de1850e819a2b3914d2b9fb1326b23d7b08326f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.developer_settings %}
 {% data reusables.user-settings.oauth_apps %}

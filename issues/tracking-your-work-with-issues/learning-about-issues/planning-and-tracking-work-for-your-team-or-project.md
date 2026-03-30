@@ -12,6 +12,10 @@ contentType: concepts
 category:
   - Create and work with issues
 ---
+
+<!-- English Revision: 1bb79d8f2f3c563edf29a87343879143987a5bbd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Introduction
 
 You can use {% data variables.product.prodname_dotcom %} repositories, issues, projects, and other tools to plan and track your work, whether working on an individual project or cross-functional team.

@@ -11,6 +11,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: d4bd92ebef0fe7bf5a6ce90b9ee917bc082b7365 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use these endpoints to upload storage and deployment records for software that your organization builds with {% data variables.product.prodname_actions %}. The records are displayed on the organization's {% data variables.product.virtual_registry %}. See [AUTOTITLE](/code-security/concepts/supply-chain-security/linked-artifacts).
 
 <!-- Content after this section is automatically generated -->

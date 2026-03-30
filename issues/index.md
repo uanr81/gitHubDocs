@@ -64,3 +64,7 @@ redirect_from:
   - /linking-a-pull-request-to-an-issue
   - /about-duplicate-issues-and-pull-requests
 ---
+
+<!-- English Revision: ce3e549e36a9daa67ca330e4ec85fae35e48922b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: fe4119893413946180a766ff6189584867c326a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About access management for repositories
 
 For each repository that you administer on {% data variables.product.prodname_dotcom %}, you can see an overview of every team or person with access to the repository. From the overview, you can also invite new teams or people, change each team or person's role for the repository, or remove access to the repository.

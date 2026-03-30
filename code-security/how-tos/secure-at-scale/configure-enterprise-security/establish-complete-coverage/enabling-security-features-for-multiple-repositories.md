@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: ebe19d4722fe2c2243b85c7c885668d740731d93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enabling security features
 
 If you're a security manager, repository administrator, or organization owner, you can use security overview to enable or disable security features for multiple repositories at the same time. You can enable or disable security features for all repositories visible on the "Security coverage" view in security overview for an organization.

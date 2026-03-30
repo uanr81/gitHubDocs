@@ -18,6 +18,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: 18928b092fe1d4e1f580e398283a8fe6b4f8bd72 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt %}{% data reusables.marketplace.marketplace-app-page %}{% endif %}
 
 **When you downgrade an app, your subscription remains active until the end of your current billing cycle. The downgrade takes effect on your next billing date**. For more information, see [AUTOTITLE](/billing/managing-billing-for-github-marketplace-apps/about-billing-for-github-marketplace).

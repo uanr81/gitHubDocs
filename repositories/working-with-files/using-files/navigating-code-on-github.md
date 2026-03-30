@@ -11,6 +11,10 @@ versions:
 category:
   - Work with files
 ---
+
+<!-- English Revision: 94ab1b9871a814c1a59f517f4fb895e5d861b81d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- If you make changes to this feature, check whether any of the changes affect languages listed in /get-started/learning-about-github/github-language-support. If so, please update the article accordingly. -->
 
 ## About navigating code on {% data variables.product.prodname_dotcom %}

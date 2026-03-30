@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 93f86d7382021a53b88c4066741d519e9900ea17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_actions %} for enterprises
 
 {% data reusables.actions.about-actions %} With {% data variables.product.prodname_actions %}, your enterprise can automate, customize, and execute your software development workflows like testing and deployments. For more information, see [AUTOTITLE](/admin/github-actions/getting-started-with-github-actions-for-your-enterprise/about-github-actions-for-enterprises).

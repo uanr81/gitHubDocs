@@ -16,6 +16,10 @@ versions:
 shortTitle: Docker registry
 ---
 
+<!-- English Revision: 797929931de364486f80764c892212cd5858bdff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Main versioning block. Short page for dotcom -->
 {% ifversion fpt or ghec %}
 

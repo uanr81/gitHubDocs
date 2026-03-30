@@ -14,6 +14,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: dabc36f540ca493c8e148402b699adc1ad4608ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can view a list of devices that have logged into your account, and revoke any SSO sessions that you don't recognize.
 
 {% data reusables.user-settings.access_settings %}

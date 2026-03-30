@@ -69,3 +69,7 @@ children:
 redirect_from:
   - /enterprise-onboarding/feature-enhancements
 ---
+
+<!-- English Revision: a3410738f72c8ddd6b99ed4818728fbae2a11ecd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

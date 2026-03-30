@@ -13,6 +13,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: b83a093c018615cb7b6668f1d216c08c30899205 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.personal-instructions-note %}
 
 You can customize {% data variables.copilot.copilot_chat %} responses in several ways. For an overview, see [AUTOTITLE](/copilot/concepts/about-customizing-github-copilot-chat-responses?tool=webui).

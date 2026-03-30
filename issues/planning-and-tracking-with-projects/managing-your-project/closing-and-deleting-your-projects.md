@@ -14,6 +14,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: 5a6eb224795d6aadf96899b98f37008d3e2a8d69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## Deleting a project
 

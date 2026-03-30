@@ -15,3 +15,7 @@ children:
   - /chronicle
 contentType: concepts
 ---
+
+<!-- English Revision: de1510e4e8e68011b1af79d13a23d56e9a800436 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

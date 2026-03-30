@@ -20,6 +20,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: 10ca0cfc10a40b2e49b336a1eaf0ffb3b1003e44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 People with admin permissions for a repository can configure a custom domain for a {% data variables.product.prodname_pages %} site.
 
 ## About custom domain configuration

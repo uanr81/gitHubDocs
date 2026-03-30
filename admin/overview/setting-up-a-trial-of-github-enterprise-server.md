@@ -15,6 +15,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: db3dfb0b5a3a4925d1fc49376165aee4fbbb554a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About trials of {% data variables.product.prodname_ghe_server %}
 
 You can request a 45-day trial to evaluate {% data variables.product.prodname_ghe_server %}. Your trial will be installed as a virtual appliance, with options for on-premises or cloud deployment. For more information about {% data variables.product.prodname_ghe_server %}, and for a list of supported virtualization platforms, see [AUTOTITLE](/enterprise-server@latest/admin/overview/about-github-enterprise-server).

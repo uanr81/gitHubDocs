@@ -10,4 +10,8 @@ shortTitle: Dependency scope
 contentType: reference
 ---
 
+<!-- English Revision: 4ed7e4ce93fc87a5f35cad07d83165da4a9314dc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.dependabot-alerts-dependency-scope %}

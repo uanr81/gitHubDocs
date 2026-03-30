@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/how-tos/secure-your-secrets/prevent-future-leaks/push-protection-for-users
 ---
 
+<!-- English Revision: 13f52fe6454cf1be352da214d612c67f5d9db28d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.security-analysis %}
 1. Under "User", to the right of "Push protection for yourself", update your settings.

@@ -9,6 +9,10 @@ shortTitle: Manage organization notifications
 contentType: how-tos
 ---
 
+<!-- English Revision: 03d6e9bc8ee8ea8a77ab1c541242dc595dd086b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Organization alerts notification options
 
 If you're an organization owner, you'll receive email notifications by default when organization members add new deploy keys to repositories within the organization. You can unsubscribe from these notifications. On the notification settings page, under "Organization alerts", deselect **Email**.

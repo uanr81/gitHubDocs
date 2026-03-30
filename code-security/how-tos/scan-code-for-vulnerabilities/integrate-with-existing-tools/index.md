@@ -15,3 +15,7 @@ children:
   - /using-code-scanning-with-your-existing-ci-system
   - /uploading-a-sarif-file-to-github
 ---
+
+<!-- English Revision: bf7f3118a802e79e842c561f1149f7ca0a8eeec2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

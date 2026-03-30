@@ -12,6 +12,10 @@ versions:
 category:
   - Work with files
 ---
+
+<!-- English Revision: 95e54cff7de569f5f8764901b380b156eaa1e636 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When creating a file on {% data variables.product.github %}, consider the following:
 
 * If you try to create a new file in a repository that you don’t have access to, we will fork the project to your personal account and help you send [a pull request](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) to the original repository after you commit your change.

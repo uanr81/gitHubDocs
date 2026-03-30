@@ -10,6 +10,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 7d242ec14483ab5ef1970ad5f8c1d738e5107ce9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.repo-policy-rules-preview %}
 
 {% data reusables.enterprise.repo-policy-rules-intro %}

@@ -9,6 +9,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 474c990f14e5371a778b8da5b8b27063fde8abd9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 One of the best things about open source software is the ability to reuse other people's code. Repurposing code helps you save time, discover new functionality, and learn other programming styles. There are two main ways to reuse code:
 
 * **Copying and pasting a code snippet directly into your project.** If you're new to coding, this is the quickest way to start reusing code.

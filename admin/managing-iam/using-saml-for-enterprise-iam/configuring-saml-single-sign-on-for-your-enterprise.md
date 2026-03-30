@@ -19,6 +19,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 62a9d6748aa37b370fb7a439e5f77264c1fb9730 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 **Before** following the steps in this article, make sure that your enterprise uses **personal accounts**. You can do so by checking whether your enterprise view has the "Users managed by ACCOUNT NAME" header bar at the top of the screen.

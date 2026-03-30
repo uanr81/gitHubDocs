@@ -11,6 +11,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: f822f52b94b4944cd7edf313753110f57fee8d84 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the board layout
 
 {% data reusables.projects.about-board-layout %}

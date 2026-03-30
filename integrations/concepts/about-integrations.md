@@ -14,6 +14,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: f58ac7ede3159fd687e4770ab65e6b29e02082a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Integrations are tools that extend {% data variables.product.github %} functionality by allowing you to connect your {% data variables.product.github %} account with other applications and services, enabling you to streamline your workflow and enhance collaboration.
 
 With integrations, you can automate tasks, receive notifications, and access {% data variables.product.github %} features directly from your favorite tools. Integrations can also do things outside of {% data variables.product.company_short %} based on events that happen on {% data variables.product.company_short %}. For example, an integration can post on Slack when an issue is opened on {% data variables.product.company_short %}.

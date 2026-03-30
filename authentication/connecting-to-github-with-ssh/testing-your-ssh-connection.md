@@ -14,6 +14,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: 35859bd5ef32e5e6d79fc07422bd7674271d1ceb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Before testing your SSH connection, you should have already:
 * [Checked for existing SSH keys](/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys)
 * [Generated a new SSH key](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)

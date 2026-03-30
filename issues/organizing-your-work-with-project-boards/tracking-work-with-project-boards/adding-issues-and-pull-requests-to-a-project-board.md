@@ -13,6 +13,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Use project boards (classic)
 ---
+
+<!-- English Revision: 018ccf8a86310dbed0b741cedf64a47cdeb7e38b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.projects.project_boards_old %}
 
 You can add issue or pull request cards to your {% data variables.projects.projects_v1_board %} by:

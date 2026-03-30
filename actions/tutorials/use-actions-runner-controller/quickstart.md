@@ -16,6 +16,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: 23dfe78017cffee9204f3053a3cdc5a1123bf1a9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 In order to use ARC, ensure you have the following.

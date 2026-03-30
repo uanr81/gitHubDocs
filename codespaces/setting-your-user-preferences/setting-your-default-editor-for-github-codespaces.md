@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: df5eb3101f9e68591d876374783d2727db130bd2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 On the settings page, you can set your editor preference so that when you create a codespace, or open an existing codespace, it is opened in your choice of:
 * {% data variables.product.prodname_vscode %} (desktop application)
 * {% data variables.product.prodname_vscode %} (web client application)

@@ -17,6 +17,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: dcc5c4adcea8eed669df8467f571deb6d5094f91 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About built-in authentication for users outside your provider
 
 By default, when you enable external authentication for {% data variables.product.prodname_ghe_server %}, built-in authentication is disabled for your instance. For more information, see [AUTOTITLE](/admin/identity-and-access-management/managing-iam-for-your-enterprise/about-authentication-for-your-enterprise#external-authentication).

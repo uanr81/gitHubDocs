@@ -12,6 +12,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 6ed72550e61a956d9fb2980a1a1f59b2ec8346cd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the unaffiliated users policy
 
 By default, when a user loses access to all organizations in your enterprise, the user remains in your enterprise as an unaffiliated user. This can happen when you remove a user from organizations explicitly or remove an organization from your enterprise.

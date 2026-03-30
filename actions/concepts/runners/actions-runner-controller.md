@@ -13,6 +13,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 342afd4d3ee64542387c1c3e9f468ac6ac3fffbb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_actions_runner_controller %}
 
 {% data reusables.actions.actions-runner-controller-about-arc %}

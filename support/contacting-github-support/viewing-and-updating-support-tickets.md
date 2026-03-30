@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 9026479ccafd09a6a7938f8391f24f615f3f9563 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About ticket management
 
 {% data reusables.support.support-portal-notes %}

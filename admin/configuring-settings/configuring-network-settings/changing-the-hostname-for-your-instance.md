@@ -11,6 +11,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 9bed6861761e261820d662d16f3c50d6424ac3bd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About changes to the hostname for {% data variables.product.prodname_ghe_server %}
 
 If you need to use a new hostname for {% data variables.location.product_location %}, you must back up the existing instance's settings and data, configure a new instance, restore the backup to the new instance, and then adjust your DNS configuration to send traffic to the new instance.

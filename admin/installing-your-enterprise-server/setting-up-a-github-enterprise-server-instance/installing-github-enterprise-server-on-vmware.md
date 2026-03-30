@@ -16,6 +16,10 @@ contentType: tutorials
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: 5381d7fec7974161f7f48266b55a38e7fda0c729 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Prerequisites
 
 * {% data reusables.enterprise_installation.software-license %}

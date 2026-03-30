@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 7bbfac2f2144a6587b5d059bb159806db54c1890 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.saml.ghec-only %}
 
 {% data reusables.saml.when-you-enforce %} Before enforcing SAML SSO in your organization, you should review organization membership, enable SAML SSO, and review organization members' SAML access. For more information, see the following.

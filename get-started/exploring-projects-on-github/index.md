@@ -21,3 +21,7 @@ children:
   - /following-organizations
 shortTitle: Explore projects
 ---
+
+<!-- English Revision: bbaa6a5f7f6c21bce202727b47f9f6974dd26a4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

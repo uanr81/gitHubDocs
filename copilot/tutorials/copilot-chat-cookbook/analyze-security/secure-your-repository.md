@@ -16,6 +16,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 5eb2612d8a84ab58661a3ea753cd31ff053096cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Configure essential security features
 
 ### Example scenario

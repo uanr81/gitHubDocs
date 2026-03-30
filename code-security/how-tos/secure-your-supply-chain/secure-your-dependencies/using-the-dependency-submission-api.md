@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 8a4b27727482b255ace369ea0707564541672100 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.dependency-submission-api.name %} is a method of submitting data to the dependency graph. It allows you to submit dependencies that are not captured by static analysis. For more information, see [AUTOTITLE](/code-security/concepts/supply-chain-security/dependency-graph-data).
 
 ## Submitting dependencies at build-time

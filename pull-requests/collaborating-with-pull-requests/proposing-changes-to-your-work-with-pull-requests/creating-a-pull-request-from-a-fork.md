@@ -15,6 +15,10 @@ shortTitle: Create a PR from a fork
 category:
   - Create pull requests
 ---
+
+<!-- English Revision: 565d82402dc35df32fc1646fb6c1c0a4d0689527 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If your pull request compares your topic branch with a branch in the upstream repository as the base branch, then your topic branch is also called the "compare branch" of the pull request.
 
 For example:

@@ -11,6 +11,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: 650b01e241db8a69bc1049ac35ede645e0fcb284 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About scheduled reminders for pull requests
 
 {% data reusables.reminders.about-scheduled-reminders-teams-orgs %}

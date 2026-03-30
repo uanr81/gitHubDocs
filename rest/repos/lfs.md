@@ -13,6 +13,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: f4501eddbb622ad341f7a86d3c19af5e6d1f183d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.large_files.product_name_short %}
 
 You can use {% data variables.large_files.product_name_short %} to store large files in a Git repository. The REST API allows you to enable or disable the feature for an individual repository. For more information about {% data variables.large_files.product_name_short %}, see [AUTOTITLE](/repositories/working-with-files/managing-large-files/about-git-large-file-storage).

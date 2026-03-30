@@ -10,3 +10,7 @@ children:
   - /editing-a-custom-security-configuration
   - /deleting-a-custom-security-configuration
 ---
+
+<!-- English Revision: f68413ce9aaf2a1eae22d678fbec7f223f193f25 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

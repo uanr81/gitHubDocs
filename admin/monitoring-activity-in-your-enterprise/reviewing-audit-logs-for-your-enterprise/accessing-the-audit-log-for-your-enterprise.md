@@ -17,6 +17,10 @@ contentType: how-tos
 category:
   - Monitor and audit your enterprise
 ---
+
+<!-- English Revision: 272188d6aa507b41cf1a4ceb71f299f1736e607b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.audit_log.retention-periods %}
 
 {% data reusables.enterprise-accounts.access-enterprise %}

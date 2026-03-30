@@ -13,3 +13,7 @@ children:
   - /cloning-a-repository-from-github-to-github-desktop
 shortTitle: Add & clone repositories
 ---
+
+<!-- English Revision: ec2159eec9c610a23cd93412d3fa548df530af13 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

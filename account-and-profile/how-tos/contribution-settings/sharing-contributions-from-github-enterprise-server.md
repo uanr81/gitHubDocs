@@ -21,6 +21,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: c9677706aedc0e5e39b9bf436eb5075f34de3eb2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!IMPORTANT]
 > The connection between your accounts is governed by [GitHub's Privacy Statement](/free-pro-team@latest/site-policy/privacy-policies/github-privacy-statement) and users enabling the connection must agree to the [GitHub Terms of Service](/free-pro-team@latest/site-policy/github-terms/github-terms-of-service).
 

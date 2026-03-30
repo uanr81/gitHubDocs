@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/code-quality/how-tos/enable-code-quality
 ---
 
+<!-- English Revision: 12916a02158063b2df8d13fb21dc21dd045f9041 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Prerequisites

@@ -16,6 +16,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 28bc4722c2db9395e2be36a1442dac5096c8ea5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How plan changes affect billing
 
 When you change your paid plan, the impact on billing depends on the type of change:

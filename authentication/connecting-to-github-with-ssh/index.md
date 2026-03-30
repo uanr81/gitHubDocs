@@ -37,3 +37,7 @@ children:
   - /managing-deploy-keys
 shortTitle: Connect with SSH
 ---
+
+<!-- English Revision: 17e51017cccc81b9c94cb1176e72cf1b24a8dc9b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

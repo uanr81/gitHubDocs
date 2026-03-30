@@ -16,6 +16,10 @@ shortTitle: Manage marketing emails
 contentType: how-tos
 ---
 
+<!-- English Revision: 2d7ae4f8350e91bcc79441e2717c58575983b705 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing {% data variables.product.prodname_dotcom %} marketing emails
 
 If you have subscribed to {% data variables.product.prodname_dotcom %} marketing emails, you can choose which types of topics you still want to be informed about, and which topics you no longer want to receive updates on.

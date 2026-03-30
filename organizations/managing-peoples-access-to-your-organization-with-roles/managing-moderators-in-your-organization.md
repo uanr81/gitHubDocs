@@ -10,6 +10,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 3fced848e2d883c97dc20982bc233de536f1fe4a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization moderators
 
 Sometimes it's necessary to block a contributor, or to set up interaction limits for your organization, or for individual repositories. As an organization owner, you can perform these tasks, but you may want to delegate these tasks to other members of your organization. You can do this by assigning an organization member, or a team, to the moderator role.

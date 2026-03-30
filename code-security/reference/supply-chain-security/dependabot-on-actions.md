@@ -9,6 +9,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: f01c95c669a26ffbc6423704c895dbf4262b0442 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Restrictions when {% data variables.product.prodname_dependabot %} triggers events
 
 {% data reusables.dependabot.working-with-actions-considerations %}

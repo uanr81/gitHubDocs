@@ -19,6 +19,10 @@ octicon: rocket
 contentType: tutorials
 ---
 
+<!-- English Revision: 9796ccff39729c1b1cd7693d9fc75fe011e31c3a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Code with poor readability is difficult for other developers to maintain and extend. {% data variables.copilot.copilot_chat_short %} can help in a number of ways. For example, by:
 * [Suggesting improvements to variable names](#improving-variable-names)
 * [Avoiding sequential conditional checks](#avoiding-sequential-conditional-checks)

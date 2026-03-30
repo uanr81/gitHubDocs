@@ -16,3 +16,7 @@ children:
   - /about-citation-files
 shortTitle: Customize your repository
 ---
+
+<!-- English Revision: cd1ee3bf4b25ae22d30ce5b8c5e7925455b477bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

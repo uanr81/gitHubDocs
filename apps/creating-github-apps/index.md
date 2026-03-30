@@ -15,3 +15,7 @@ redirect_from:
   - /developers/apps/building-github-apps
 ---
 
+<!-- English Revision: 649063226d74f2cd84d158f8ce3192445beebdf6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

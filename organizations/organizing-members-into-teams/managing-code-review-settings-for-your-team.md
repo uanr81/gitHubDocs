@@ -15,6 +15,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 57f8ac458c8ad83849aa4340a7b87f07c694060b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code review settings
 
 To reduce noise for your team and clarify individual responsibility for pull request reviews, you can configure code review settings.

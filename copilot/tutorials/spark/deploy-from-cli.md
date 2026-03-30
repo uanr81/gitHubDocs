@@ -9,6 +9,10 @@ product: '{% data variables.copilot.copilot_pro_plus_short %}, {% data variables
 contentType: tutorials
 ---
 
+<!-- English Revision: 6d2ee7190d0396c6c716db7b968d66716618e64c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 If you’re developing your spark further in a {% data variables.product.github %} codespace, you can deploy it directly from the command line using the {% data variables.product.prodname_spark_short %} CLI, an extension of the {% data variables.product.prodname_cli %}.

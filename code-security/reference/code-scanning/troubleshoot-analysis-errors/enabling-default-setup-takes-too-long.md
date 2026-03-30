@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 7c139d7f02c3e57ad0026b2cfde66a3813f15166 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 When you enable default setup, a workflow is triggered with the automatically generated configuration. This run is used to test whether default setup works for all {% data variables.product.prodname_codeql %}-supported languages in the repository.
 

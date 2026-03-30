@@ -13,6 +13,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 55f22032bda6f225588eacf121c6866d447af0d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## OIDC token claims
 
 To see all the claims supported by {% data variables.product.prodname_dotcom %}'s OIDC provider, review the `claims_supported` entries at

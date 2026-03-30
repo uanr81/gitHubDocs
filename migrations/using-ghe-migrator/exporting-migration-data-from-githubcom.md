@@ -20,6 +20,10 @@ contentType: how-tos
 category:
   - Run an enterprise migration
 ---
+
+<!-- English Revision: 98287670eb5933b0eb6e646b6e907c2192aa2a92 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Preparing the source organization on {% data variables.product.prodname_dotcom %}
 
 1. Ensure that you have [owner permissions](/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization) on the source organization's repositories.

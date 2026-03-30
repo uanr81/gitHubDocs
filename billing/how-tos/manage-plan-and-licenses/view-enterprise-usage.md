@@ -21,6 +21,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: eaf21ee9d0eb1f5e6b1ff69c1ff0e935af938eff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing subscription and usage for your enterprise
 
 You can view the subscription and usage for your enterprise and download a file with license details.

@@ -19,3 +19,7 @@ children:
   - /making-authenticated-api-requests-with-a-github-app-in-a-github-actions-workflow
 ---
 
+<!-- English Revision: 2c70e80b699e62ab2240acdd1ab49a4968c9d205 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

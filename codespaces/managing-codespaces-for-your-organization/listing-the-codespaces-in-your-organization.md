@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 9315ddfa8697247c9cbee28d8bb56190b5b5d0af $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 As an organization owner, you can list all of the currently active and stopped codespaces for your organization. You might want to do this to check how many codespaces users are creating, to make sure they aren't incurring unnecessary costs. For information about pricing, see [AUTOTITLE](/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces).

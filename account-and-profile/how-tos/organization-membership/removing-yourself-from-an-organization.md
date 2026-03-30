@@ -18,6 +18,10 @@ contentType: how-tos
 category:
   - Participate in organizations
 ---
+
+<!-- English Revision: 741b23cca7f27e86e78438cde3ed588dd8ec022a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion fpt or ghec %}
 
 > [!WARNING]

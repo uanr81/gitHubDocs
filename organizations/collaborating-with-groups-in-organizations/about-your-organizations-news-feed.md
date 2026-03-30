@@ -15,6 +15,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 746a51dfea005a01f8e710167d55dd5999c824ba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 {% ifversion fpt or ghec %}
 >[!NOTE] The organization news feed is not available with {% data variables.product.prodname_emus %}.

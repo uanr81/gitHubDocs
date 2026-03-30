@@ -14,6 +14,10 @@ shortTitle: Install Git LFS
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: 5aeecdc572bd31405824bb7b4e5e6fd1c699033d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 1. Navigate to [git-lfs.com](https://git-lfs.com) and click **Download**. Alternatively, you can install {% data variables.large_files.product_name_short %} using a package manager:

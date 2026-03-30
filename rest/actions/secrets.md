@@ -14,6 +14,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 76f9d036ff33a30ca95dfce0d3d66f2e739b2a36 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About secrets in {% data variables.product.prodname_actions %}
 
 You can use the REST API to create, update, delete, and retrieve information about secrets that can be used in workflows in {% data variables.product.prodname_actions %}. {% data reusables.actions.about-secrets %} For more information, see [AUTOTITLE](/actions/security-for-github-actions/security-guides/about-secrets).

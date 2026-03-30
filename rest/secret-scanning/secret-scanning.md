@@ -14,6 +14,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: bd681b95122e63e936bc81ba94b02aaa9ee7da0f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.secret-scanning.api-beta %}
 
 ## About secret scanning

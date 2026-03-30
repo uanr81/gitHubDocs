@@ -15,6 +15,10 @@ category:
   - Use and manage runners
 ---
 
+<!-- English Revision: 0546796a9c9412e322934d906fbe5d3d8e394d33 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using an API gateway with OIDC
 
 {% data reusables.actions.private-networking-oidc-intro %} For example, you could run an API gateway on the edge of your private network that authenticates incoming requests with the OIDC token and then makes API requests on behalf of your workflow in your private network.

@@ -14,6 +14,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 87dbc39c5c819c7b6abd145ac67b740664cde8c4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About self-hosted runner groups in {% data variables.product.prodname_actions %}
 
 You can use the REST API to manage groups of self-hosted runners in {% data variables.product.prodname_actions %}. For more information, see [AUTOTITLE](/actions/hosting-your-own-runners/managing-self-hosted-runners/managing-access-to-self-hosted-runners-using-groups).

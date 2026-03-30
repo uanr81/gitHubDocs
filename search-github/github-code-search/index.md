@@ -9,3 +9,7 @@ children:
   - /using-github-code-search
   - /understanding-github-code-search-syntax
 ---
+
+<!-- English Revision: 7403ee8364798adef79a0e320abfbea8936b12b3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

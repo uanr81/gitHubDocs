@@ -13,6 +13,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 1ce9e0e3ab63cbb0c87b79283213e9311294f5f2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 ## Viewing external identity information for a user

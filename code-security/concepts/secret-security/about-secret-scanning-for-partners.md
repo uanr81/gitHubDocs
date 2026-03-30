@@ -11,6 +11,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: a738d220094306f299cc4cb68795a946791d8543 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.secret-scanning.partner_alerts %}
 
 {% data variables.product.github %} scans public repositories and public npm packages for secrets issued by specific service providers who joined our partnership program, and alerts the relevant service provider whenever a secret is detected in a commit. The service provider validates the string and then decides whether they should revoke the secret, issue a new secret, or contact you directly. Their action will depend on the associated risks to you or them. {% data reusables.secret-scanning.partner-program-link %}

@@ -8,6 +8,10 @@ category:
   - Sign in with SSO or a passkey
 ---
 
+<!-- English Revision: 0ad4e81e9a739cfc5a85d5b63dc41c2ee50f4961 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authorizing apps with SSO
 
 If your organization or enterprise uses single sign-on (SSO) and you want to access the organization or enterprise's resources through an {% data variables.product.prodname_oauth_app %} or {% data variables.product.prodname_github_app %}, you must set up an active SSO session and then authorize the app.

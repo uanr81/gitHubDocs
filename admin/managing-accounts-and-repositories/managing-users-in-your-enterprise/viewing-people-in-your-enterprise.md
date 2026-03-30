@@ -16,6 +16,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: a10d183ceb65519896806d6c8eb30d609abce250 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 ## About the list of people in your enterprise

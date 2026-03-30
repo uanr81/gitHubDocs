@@ -13,6 +13,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: 6b0398868c7caefa6cb66ddc67829e7ca64be616 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The following roles have access to the billing platform:
 
 * **Enterprise owners and enterprise billing managers**: Can manage billing for an enterprise account.

@@ -9,6 +9,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 47d1e998f36c65107c698346dec8397d88535f49 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Personal {% data variables.product.prodname_dotcom %} accounts include a quota of free use of {% data variables.product.prodname_github_codespaces %} every month.
 
 > [!NOTE]

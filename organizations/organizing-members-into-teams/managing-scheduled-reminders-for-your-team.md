@@ -12,6 +12,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: a292bff0fe82a3c0c6e4a57c3c285dac329383b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About scheduled reminders for teams
 
 {% data reusables.reminders.about-scheduled-reminders-teams-orgs %}

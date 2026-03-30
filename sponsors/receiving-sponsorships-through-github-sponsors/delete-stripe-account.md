@@ -7,6 +7,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 76541c27087a6cc6f436d4da5b7babb504d8c8d1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 You can delete your Stripe Connect account yourself if the following conditions are true:

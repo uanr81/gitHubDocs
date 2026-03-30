@@ -10,3 +10,7 @@ children:
 shortTitle: Integrate with GitHub Sponsors
 ---
 
+<!-- English Revision: 98648e4b7463029bc7eb9ac5f2ed4eaa3a75c16f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

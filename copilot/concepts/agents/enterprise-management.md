@@ -9,6 +9,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: f38c2ec292b2ece6ee23555e184225f7a90c0754 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 The AI Controls view provides a centralized platform where you can manage and monitor AI policies and agents across your enterprise. From the "Agents" page, you can:

@@ -12,6 +12,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: 9ed9bc72020c63d36db8891e775a7618928004f9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Linking a repository to your project
 
 You can list relevant projects in a repository. You can only list projects that are owned by the same user or organization that owns the repository.

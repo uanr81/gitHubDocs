@@ -18,6 +18,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: d18a62abe93f676da612f1cf02843a816b68bc2d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt %}
 
 Security overview provides insights into the security of code stored in repositories in your organization.

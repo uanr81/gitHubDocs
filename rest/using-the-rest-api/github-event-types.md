@@ -15,6 +15,10 @@ versions:
 category:
   - Learn about the REST API
 ---
+
+<!-- English Revision: 949b6342ff49b5daee53b9e592c52faee547a494 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The Events API can return different types of events triggered by activity on GitHub. Each event response contains shared properties, but has a unique `payload` object determined by its event type. The [Event object common properties](#event-object-common-properties) describes the properties shared by all events, and each event type describes the `payload` properties that are unique to the specific event.
 
 {% ifversion fpt or ghec %}

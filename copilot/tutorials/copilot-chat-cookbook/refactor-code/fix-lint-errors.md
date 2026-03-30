@@ -18,6 +18,10 @@ octicon: rocket
 contentType: tutorials
 ---
 
+<!-- English Revision: c495611dfa2290520fc36ce41c6311ac92b59fa0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 It's good practice to use a linter to check your code for potential errors, style violations, or deviations from best practices. Linters can help you to catch bugs early, improve the readability of your code, and ensure that your code is consistent and maintainable.
 
 ## Example scenario

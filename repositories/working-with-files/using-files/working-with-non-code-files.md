@@ -34,6 +34,10 @@ category:
   - Work with files
 ---
 
+<!-- English Revision: d9d8bb7cbf78a5cc2d9cc1e3f6c66643f6441608 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Rendering and diffing images
 
 {% data variables.product.github %} can display several common image formats, including PNG, JPG, GIF, PSD, and SVG. In addition to simply displaying them, there are several ways to compare differences between versions of those image formats.

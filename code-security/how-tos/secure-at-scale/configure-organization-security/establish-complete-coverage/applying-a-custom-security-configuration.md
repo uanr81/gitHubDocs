@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: c19a78ea60935bfe63e1e712f1b3f3cb82669451 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About applying a {% data variables.product.prodname_custom_security_configuration %}
 
 After you create a {% data variables.product.prodname_custom_security_configuration %}, you need to apply it to repositories in your organization to enable the configuration's settings on those repositories. To learn how to create a {% data variables.product.prodname_custom_security_configuration %}, see [AUTOTITLE](/code-security/securing-your-organization/enabling-security-features-in-your-organization/creating-a-custom-security-configuration).

@@ -47,3 +47,7 @@ children:
   - /collaborating-with-your-community-using-discussions
   - /managing-discussions-for-your-community
 ---
+
+<!-- English Revision: 0f40d188c38ad49f8a71fe6db46f6235c3c08a54 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

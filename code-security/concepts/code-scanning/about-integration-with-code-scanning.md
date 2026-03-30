@@ -16,6 +16,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 267c5c0d711e28047a8a474079d8c84c7e53955e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About integration with code scanning
 
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}

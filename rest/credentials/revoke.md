@@ -14,4 +14,8 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: 93cd00da72844597f8e0f242e32d449cbfec9bee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

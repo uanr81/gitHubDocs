@@ -17,6 +17,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: b017d9169f7b6b27f0793fb1ef3536dcd5fe3b7d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About maintaining ownership continuity for your organization
 
 {% data reusables.organizations.org-ownership-recommendation %}

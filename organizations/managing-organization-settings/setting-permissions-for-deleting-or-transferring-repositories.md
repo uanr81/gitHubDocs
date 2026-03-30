@@ -14,6 +14,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: b665b2f2ff04a3418268b7245e9e00b739a4fa61 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Owners can set permissions for deleting or transferring repositories in an organization.
 
 Limiting the ability to delete or transfer repositories helps prevent sensitive information from being exposed. For more information, see [AUTOTITLE](/code-security/getting-started/best-practices-for-preventing-data-leaks-in-your-organization).

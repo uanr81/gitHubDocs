@@ -14,6 +14,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: d982a313c6e750189e2ac01cfb08d14e90c0ec2f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About events
 
 You can use the REST API to view different types of events triggered by activity in issues and pull requests. For more information about the specific events that you can receive, see [AUTOTITLE](/webhooks-and-events/events/issue-event-types). To view {% data variables.product.github %} activity outside of issues and pull requests, you can use the [Events](/webhooks-and-events/events/github-event-types) endpoints.

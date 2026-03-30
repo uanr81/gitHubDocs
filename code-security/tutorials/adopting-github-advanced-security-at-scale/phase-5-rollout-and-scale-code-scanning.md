@@ -10,6 +10,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: e66f1e6b103ae007d2fe2e5da5a6b2c816454bce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!TIP]
 > This article is part of a series on adopting {% data variables.product.prodname_GHAS %} at scale. For the previous article in this series, see [AUTOTITLE](/code-security/adopting-github-advanced-security-at-scale/phase-4-create-internal-documentation).
 

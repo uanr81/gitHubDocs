@@ -14,6 +14,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: af6cf6ac07a95f650f84fb90f0b7b97885df9f1e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codeql %} workspaces
 
 {% data reusables.code-scanning.codeql-action-version-ghes %}

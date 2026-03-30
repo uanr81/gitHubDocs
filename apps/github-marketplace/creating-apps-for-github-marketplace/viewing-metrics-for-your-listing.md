@@ -17,6 +17,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: bf1172be7e714c635f644e0745cd556ac366c69e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 You can view metrics for the past day (24 hours), week, month, or for the entire duration of time that your {% data variables.product.prodname_github_app %} has been listed.

@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: fd3681102c1b8eb0252258a6df722e5f23b38790 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About testing queries in {% data variables.product.prodname_vscode_shortname %}
 
 To ensure that your {% data variables.product.prodname_codeql %} queries produce the expected results, you can run tests that compare the expected query results with the actual results.

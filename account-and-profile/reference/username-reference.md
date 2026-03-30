@@ -11,6 +11,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: c654e70910dac902bba5069cef0e965571d2fe02 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Changing your username
 
 The following list contains limitations and considerations when changing your {% data variables.product.github %} username.{% ifversion fpt or ghec %} For the {% data variables.product.github %} username policy, see [AUTOTITLE](/free-pro-team@latest/site-policy/other-site-policies/github-username-policy){% endif %}.

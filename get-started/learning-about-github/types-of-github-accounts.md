@@ -17,6 +17,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: 957c1c2bfbaea168afb64cce250b1c84f5e7aff7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About accounts
 
 With {% data variables.product.github %}, you can store and collaborate on code. Accounts allow you to organize and control access to that code. There are three types of accounts on {% data variables.product.github %}.

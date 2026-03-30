@@ -17,6 +17,10 @@ shortTitle: Comment on a PR
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: 30fa9ac44b0d6674299b0a3f0ccae85a7e05c9cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About pull request comments
 
 You can comment on a pull request's **Conversation** tab to leave general comments, questions, or props. You can also suggest changes that the author of the pull request can apply directly from your comment.

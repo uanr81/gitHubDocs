@@ -18,6 +18,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: eb9e81f05bbb67f14ef232f4568ba6d3455b79a4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.team-synchronization %}
 
 {% ifversion ghes %}

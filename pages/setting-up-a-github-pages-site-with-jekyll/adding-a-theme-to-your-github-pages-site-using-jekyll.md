@@ -17,6 +17,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: 60fddffafdfa284d8b939bad699d23d7c8fa212f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.actions-is-preferred %}
 
 People with write permissions for a repository can add a theme to a {% data variables.product.prodname_pages %} site using Jekyll.

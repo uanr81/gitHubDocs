@@ -11,6 +11,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 043426f25e3a41add9b85ba43ff1aeccfedb16e1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-roles %}
 
 ## Next steps

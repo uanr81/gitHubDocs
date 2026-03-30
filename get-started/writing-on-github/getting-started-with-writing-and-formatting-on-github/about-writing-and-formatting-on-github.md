@@ -14,6 +14,10 @@ shortTitle: About writing & formatting
 category:
   - Write and format content
 ---
+
+<!-- English Revision: 4dfad59fbfe87ca9601dd12018f0135ed848ef91 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.getting-started.what-is-markdown %}
 
 We've added some custom functionality to create {% data variables.product.prodname_dotcom %} Flavored Markdown, used to format prose and code across our site.

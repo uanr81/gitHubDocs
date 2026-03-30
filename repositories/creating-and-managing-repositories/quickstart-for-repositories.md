@@ -15,6 +15,10 @@ contentType: get-started
 category:
   - Create and set up a repository
 ---
+
+<!-- English Revision: 125a25d26f1bab8ee965912934f36a24cc9d37f2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Create a repository
 
 {% data variables.product.github %} repositories store a variety of projects. In this guide, you'll create a repository and commit your first change.

@@ -18,6 +18,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: b8d019b1f88cc6da836e93cea51e81bdd37e7281 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_copilot %} can review your code and provide feedback. Where possible, {% data variables.product.prodname_copilot_short %}'s feedback includes suggested changes which you can apply with a couple of clicks.

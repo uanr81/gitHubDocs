@@ -23,6 +23,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 1ba0c0a09c4eae2ed56b8871e4d68b640ef7b522 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About verification of domains
 
 You can confirm that the websites and email addresses listed on the profiles of any organization owned by your enterprise account are controlled by your enterprise by verifying the domains. Verified domains for an enterprise account apply to every organization owned by the enterprise account.

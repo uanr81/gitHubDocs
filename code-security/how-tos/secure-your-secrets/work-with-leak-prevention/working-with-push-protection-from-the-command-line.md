@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line
 ---
 
+<!-- English Revision: 9e1c4738ebaa55fdbebb4e57a87fee7b009c6dea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Resolving a blocked push
 
 To resolve a blocked push, you must remove the secret from all of the commits it appears in.

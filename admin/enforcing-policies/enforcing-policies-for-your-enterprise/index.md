@@ -27,3 +27,7 @@ children:
 shortTitle: Enforce policies
 ---
 
+<!-- English Revision: 1d97e82783025a64fe7ccea750a720ae435d936e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

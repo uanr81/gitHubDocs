@@ -15,6 +15,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: 6803a3c6817805937770b025a860efdac1380831 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > These examples only show JSON responses.
 

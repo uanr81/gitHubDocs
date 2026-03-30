@@ -18,6 +18,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 81fff9b96a884baaea0bda1bcfe068f6b83ec59e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How revoking access affects billing
 
 Revoking access takes effect from the start of the next billing cycle. If you remove a seat during a cycle, the user will have access to {% data variables.product.prodname_copilot_short %} for the remainder of the billing cycle. For more information, see [AUTOTITLE](/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot).

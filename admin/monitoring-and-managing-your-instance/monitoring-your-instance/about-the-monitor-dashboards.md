@@ -18,6 +18,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: aa1a0cba836ee5e7b5335cc6174bdbcc9c42369a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing the monitor {% ifversion ghes > 3.15 %}dashboards{% else %}dashboard{% endif %}
 
 {% data reusables.enterprise_site_admin_settings.access-settings %}

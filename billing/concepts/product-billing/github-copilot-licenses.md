@@ -15,6 +15,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: 58d5c5e42febf55956326056844022c72f0b4598 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Usage of {% data variables.product.prodname_copilot %} is measured through a combination of licenses and monthly usage tracking. For more information about how usage costs in {% data variables.product.prodname_copilot_short %} work, see [AUTOTITLE](/billing/concepts/product-billing/github-copilot-premium-requests).
 
 ## Licenses for {% data variables.product.prodname_copilot_short %}

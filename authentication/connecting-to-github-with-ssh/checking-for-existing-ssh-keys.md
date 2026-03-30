@@ -14,6 +14,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: 4bbccd260e4d4748540fd87416a877da49cee8be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SSH keys
 
 You can use SSH to perform Git operations in repositories. For more information, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh/about-ssh).

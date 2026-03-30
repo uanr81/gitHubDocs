@@ -10,6 +10,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: e7d7f7acf6171b5d8274b6c5743ba6b05c2e8ebf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About encrypting secrets
 
 Several REST API endpoints let you create secrets on {% data variables.product.company_short %}. To use these endpoints, you must encrypt the secret value using libsodium. For more information, see the [libsodium documentation](https://libsodium.gitbook.io/doc/bindings_for_other_languages).

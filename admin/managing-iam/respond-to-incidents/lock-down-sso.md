@@ -11,6 +11,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 98a1e4f46b7e3defe43b7b5083e2a0f945999095 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When your enterprise is affected by a major security incident, you can temporarily block single sign-on for all users except enterprise owners. This allows you to lock down access to your enterprise in order to investigate the incident within a more isolated surface area.
 
 The outcome of this action depends on your enterprise type:

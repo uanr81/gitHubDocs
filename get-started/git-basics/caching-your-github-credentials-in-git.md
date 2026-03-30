@@ -18,6 +18,10 @@ category:
   - Set up Git
 ---
 
+<!-- English Revision: b911780759174cbdc471c61cb8678911159135ae $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > If you clone {% data variables.product.github %} repositories using SSH, then you can authenticate using an SSH key instead of using other credentials. For information about setting up an SSH connection, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh).
 

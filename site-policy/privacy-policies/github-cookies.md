@@ -7,6 +7,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 6b65be43b53dd68f1dd7d235240379cb6e254ef5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 # Cookies
 
@@ -18,6 +22,10 @@ Since the number and names of cookies may change, the table below may be updated
 
 Provider of Cookie | Cookie Name | Description | Expiration*
 -----------------|-------------|-------------|------------
+
+<!-- English Revision: 6b65be43b53dd68f1dd7d235240379cb6e254ef5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 GitHub | `app_manifest_token` | This cookie is used during the App Manifest flow to maintain the state of the flow during the redirect to fetch a user session. | Five minutes
 GitHub | `color_mode` | This cookie is used to indicate the user selected theme preference. | Session
 GitHub | `_device_id` | This cookie is used to track recognized devices for security purposes. | One year

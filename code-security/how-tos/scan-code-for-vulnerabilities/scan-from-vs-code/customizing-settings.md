@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: abf3c4f6e559d49f80b79fef580deaf296a1f5a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About settings in the {% data variables.product.prodname_codeql %} for {% data variables.product.prodname_vscode %} extension
 
 You can change numerous settings for the {% data variables.product.prodname_codeql %} for {% data variables.product.prodname_vscode %} extension, including:

@@ -18,6 +18,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: ee960f660c695cad9e157909c0e33247d98e2b0a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Configuring a proxy for Linux and Windows runners

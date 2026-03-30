@@ -20,6 +20,10 @@ children:
   - /using-the-rest-api-to-interact-with-checks
   - /encrypting-secrets-for-the-rest-api
 ---
+
+<!-- English Revision: 82284553daa93b93dd51d1e3d43867e0bc51042d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 This section of the documentation is intended to get you up-and-running with
 real-world {% data variables.product.github %} API applications. We'll go over everything you need to know, from authentication to results manipulation to integrating results with other apps.
 Every tutorial will include a project, and each project will be saved and documented in our public

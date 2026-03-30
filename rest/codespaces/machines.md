@@ -11,6 +11,10 @@ category:
   - Use Codespaces
 ---
 
+<!-- English Revision: fb605d7b1a7ef09fa1e0faded02c03efae078c90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codespaces %} machines
 
 You can determine which machine types are available to create a codespace, either on a given repository or as an authenticated user. For more information, see [AUTOTITLE](/codespaces/customizing-your-codespace/changing-the-machine-type-for-your-codespace#about-machine-types).

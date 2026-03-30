@@ -18,3 +18,7 @@ children:
   - /third-party-payments
 contentType: concepts
 ---
+
+<!-- English Revision: 89099acc3446da943f2d359df2985d5fb0f6e921 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

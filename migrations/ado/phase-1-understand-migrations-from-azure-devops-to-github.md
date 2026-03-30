@@ -18,6 +18,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: fa277903e0ad2dec51b767165c80d028122001c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrations from Azure DevOps Cloud
 
 You can use {% data variables.product.prodname_importer_proper_name %} to migrate repositories from Azure DevOps to {% data variables.product.prodname_ghe_cloud %} ({% data variables.product.prodname_dotcom_the_website %} or {% data variables.enterprise.data_residency_site %}).

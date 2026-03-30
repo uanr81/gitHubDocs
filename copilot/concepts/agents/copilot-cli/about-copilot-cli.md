@@ -14,6 +14,10 @@ redirect_from:
   - /copilot/concepts/agents/about-copilot-cli
 ---
 
+<!-- English Revision: 35229e38cc52543e6895afb16d3dae35d03837a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 The command-line interface (CLI) for {% data variables.product.prodname_copilot %} allows you to use {% data variables.product.prodname_copilot_short %} directly from your terminal. You can use it to answer questions, write and debug code, and interact with {% data variables.product.prodname_dotcom_the_website %}. For example, you can ask {% data variables.product.prodname_copilot_short %} to make some changes to a project and create a pull request.

@@ -14,6 +14,10 @@ shortTitle: SSH key fingerprints
 category:
   - Connect with SSH
 ---
+
+<!-- English Revision: e4982cad38c36ab0b5af03819e75a6eabb8aac58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 These are {% data variables.product.prodname_dotcom %}'s public key fingerprints:
 
 {% data reusables.ssh.fingerprints %}

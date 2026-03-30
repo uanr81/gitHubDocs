@@ -12,6 +12,10 @@ versions:
   ghec: '*'
 contentType: reference
 ---
+
+<!-- English Revision: 7145bdd3c3c14a1bdc4cf170e2daebe152aaef7e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can configure {% data variables.product.prodname_codeql %} on {% data variables.product.prodname_actions %} or on an external CI system. {% data variables.product.prodname_codeql %} is fully compatible with {% data variables.product.prodname_dotcom %}-hosted runners on {% data variables.product.prodname_actions %}.
 
 If you're using an external CI system, or self-hosted runners on {% data variables.product.prodname_actions %} for private repositories, you're responsible for configuring your own hardware. The optimal hardware configuration for running {% data variables.product.prodname_codeql %} may vary based on the size and complexity of your codebase, the programming languages and build systems being used, and your CI workflow configuration.

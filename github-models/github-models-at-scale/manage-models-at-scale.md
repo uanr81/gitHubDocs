@@ -8,6 +8,10 @@ permissions: Organization owners can manage the models used in an organization
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 62a9a5229b124f63e560fd90f19f250edd1d1683 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.models-preview-note %}
 
 ## Why restrict model usage in your organization?

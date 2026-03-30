@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: bf74f55e89e8e2a4a37e183835892fe83792abd0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.dismiss-low-impact-rule %} For more information about the rule, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-dependabot-auto-triage-rules#about-github-presets).
 
 This rule is enabled by default on public repositories and disabled for private repositories. Administrators of private repositories can opt in by enabling the rule for their repository.

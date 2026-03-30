@@ -13,3 +13,7 @@ redirect_from:
   - /early-access/enterprise-importer/understanding-github-enterprise-importer
 ---
 
+<!-- English Revision: f1151c0506327ac2125d71f833c66533b47c5d27 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

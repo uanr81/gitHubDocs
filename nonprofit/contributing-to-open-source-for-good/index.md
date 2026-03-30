@@ -9,3 +9,7 @@ children:
 shortTitle: Digital Public Goods and open source for good
 ---
 
+<!-- English Revision: aa925ef300067481958b9db0d871ddbf4a39c7d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

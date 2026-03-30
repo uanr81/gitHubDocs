@@ -11,6 +11,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: e9949eb7bd917548cfc788a231980a7212c1ea13 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!WARNING]
 >Enabling SAML affects all members of your enterprise.
 >

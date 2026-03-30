@@ -13,6 +13,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 1282e95f1f1dd52ed3947e22c143a742198b70a3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Publisher verification ensures that {% data variables.product.prodname_dotcom %} has a way to contact you, that you've enabled two-factor authentication for your organization, and that your organization's domain has been verified.

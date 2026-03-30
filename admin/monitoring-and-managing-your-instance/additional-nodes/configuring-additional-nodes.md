@@ -10,6 +10,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: eb1fd924d92a0115fff9489314c272b5cbc3c8b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The ability to add additional compute nodes to HA is in {% data variables.release-phases.public_preview %} and subject to change. During the preview, please share any feedback with your customer success team.
 

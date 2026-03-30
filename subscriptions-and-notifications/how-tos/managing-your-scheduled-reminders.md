@@ -15,6 +15,10 @@ shortTitle: Manage scheduled reminders
 contentType: how-tos
 ---
 
+<!-- English Revision: c7c84f70946bd112652c8888f5c6d88c61112d3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating scheduled reminders for your personal account
 
 {% data reusables.user-settings.access_settings %}

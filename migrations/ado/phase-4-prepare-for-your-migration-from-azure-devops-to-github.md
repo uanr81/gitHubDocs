@@ -10,6 +10,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: edbe1d62be851135f41fab65244aecb6f22d7986 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Determine how much you have to migrate
 
 Determine your timeline, which will largely dictate your approach. The first step for determining your timeline is to get an inventory of what you need to migrate.
@@ -55,6 +59,10 @@ When you use ADO2GH CLI, {% data variables.product.prodname_importer_proper_name
 
 Team | Access to migrated repositories
 --- | ---
+
+<!-- English Revision: edbe1d62be851135f41fab65244aecb6f22d7986 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 TEAM-PROJECT-Maintainers | Maintainer
 TEAM-PROJECT-Admins | Admin
 

@@ -13,6 +13,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: b30ad39399cf5d1d4fc317ba2db596447adda4e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Unable to send verification email
 
 {% data reusables.user-settings.no-verification-disposable-emails %}

@@ -10,4 +10,8 @@ children:
 shortTitle: Authenticate with a passkey
 ---
 
+<!-- English Revision: c80effa3ce28ca0e0d64d4238adffa46131978e0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.passkeys.ghes-disable %}

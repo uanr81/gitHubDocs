@@ -15,6 +15,10 @@ category:
   - Create pull requests
 ---
 
+<!-- English Revision: ae9815947711354f65a2baac00b288c02c06cc1a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating a branch
 
 You can create a branch in different ways on {% data variables.product.github %}.

@@ -15,6 +15,10 @@ category:
   - Get started with GitHub Actions
 ---
 
+<!-- English Revision: e05331f322e144d06206ab9e28f42a7a8bceffca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to create a basic workflow that is triggered when code is pushed to your repository.

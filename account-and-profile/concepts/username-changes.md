@@ -23,6 +23,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: 8823ae76668e1a5bf06d72138bf398c2b8cd4c69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About username changes
 
 You can change your username to another username that is not currently in use.{% ifversion fpt or ghec %} If the username you want is not available, consider other names or unique variations. Using a number, hyphen, or an alternative spelling might help you find a similar username that's still available.

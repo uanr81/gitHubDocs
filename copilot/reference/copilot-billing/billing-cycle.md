@@ -10,6 +10,10 @@ allowTitleToDifferFromFilename: true
 contentType: reference
 ---
 
+<!-- English Revision: 1d97db03069076a8ef3c5664d4f61f831a9a8079 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_copilot_short %} uses the same billing cycle as other license-based products. For details about how billing cycles work across all products, see [AUTOTITLE](/billing/concepts/billing-cycles).
 
 Within that framework:

@@ -13,6 +13,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: e681d741e61e3a7876ad01113944492a03e23aa1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enterprise deployments
 
 {% data reusables.enterprise.about-deployment-methods %}

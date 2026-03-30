@@ -9,6 +9,10 @@ redirect_from:
 category:
   - Track assignment progress
 ---
+
+<!-- English Revision: 3c814e561dde636b1d78b90fea6a8949c9774080 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About autograding
 
 Your teacher can configure tests that automatically check your work when you push to an assignment repository on {% data variables.location.product_location %}.

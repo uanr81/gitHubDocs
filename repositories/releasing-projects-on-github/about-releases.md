@@ -16,6 +16,10 @@ versions:
 category:
   - Release software
 ---
+
+<!-- English Revision: de694d44eb81e77bb89645fd6a64d00535f3dce0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About releases
 
 Releases are deployable software iterations you can package and make available for a wider audience to download and use.

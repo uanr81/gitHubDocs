@@ -9,6 +9,10 @@ shortTitle: Manage security notifications
 contentType: how-tos
 ---
 
+<!-- English Revision: ba7343e3bd38df46dc4d801213f61ce77ad67dd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_dependabot_alerts %} notification options
 
 The notification options for your user account are available at [https://github.com/settings/notifications](https://github.com/settings/notifications). You can configure notification settings for each repository, in the repository watch settings.

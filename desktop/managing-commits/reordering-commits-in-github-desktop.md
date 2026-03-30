@@ -13,6 +13,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: b8becfde72a4b814c7a70ddfed064b637709ab3a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reordering a commit
 
 Reordering allows you to alter your commit history to provide a more meaningful progression of commits. {% data variables.product.prodname_desktop %} allows you to drag-and-drop commits in your branch's history to reorder them.

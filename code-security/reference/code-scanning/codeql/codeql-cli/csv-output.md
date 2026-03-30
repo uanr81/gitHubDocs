@@ -12,10 +12,18 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 9efa85f0981c2374824a345f30c8659ec7dddde2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you save analysis results from the {% data variables.product.prodname_codeql_cli %} in CSV format, each line corresponds to an alert, containing a comma-separated list with the following information:
 
 **Property**|**Description**|**Example**
 -----|-----|-----
+
+<!-- English Revision: 9efa85f0981c2374824a345f30c8659ec7dddde2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Name | Name of the query that identified the result. | `Inefficient regular expression`
 Description | Description of the query.| `A regular expression that requires exponential time to match certain inputs can be a performance bottleneck, and may be vulnerable to denial-of-service attacks.`
 Severity | Severity of the query.| `error`

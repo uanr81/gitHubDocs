@@ -15,3 +15,7 @@ children:
 shortTitle: Configure & customize
 ---
 
+<!-- English Revision: b99a4a3738952a38508137587d1b45aed526eb05 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

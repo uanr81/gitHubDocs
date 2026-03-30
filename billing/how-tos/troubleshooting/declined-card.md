@@ -19,6 +19,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 463fcd2131764613b46441b2d51cbee8babeb528 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **If your card is declined, we'll send you an email about why the payment was declined. You'll have a few days to resolve the problem before we try charging you again**.
 
 ## 1. Check your card's expiration date and add your new card's details

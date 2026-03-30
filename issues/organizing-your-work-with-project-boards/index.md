@@ -16,4 +16,8 @@ redirect_from:
   - /archiving-cards-on-a-project-board
 ---
 
+<!-- English Revision: fda3068999252b7a2cf01231fa3816c8b74875f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}

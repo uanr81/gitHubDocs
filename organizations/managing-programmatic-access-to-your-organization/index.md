@@ -21,3 +21,7 @@ children:
   - /viewing-api-insights-in-your-organization
 shortTitle: Manage programmatic access
 ---
+
+<!-- English Revision: 52c7aed1a31c273bd5fc2b69f95e8f6a381eed49 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -13,6 +13,10 @@ shortTitle: Automatic branch deletion
 category:
   - Configure merges and pull requests
 ---
+
+<!-- English Revision: 011b3105cdcaea4d835fee0b0d8b4c5fb47bdffb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Anyone with admin permissions to a repository can enable or disable the automatic deletion of branches. Branch protection rules and repository rules can also prevent branches being automatically deleted. For more information, see{% ifversion fpt or ghec %} [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) and{% endif %} [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
 
 {% data reusables.repositories.navigate-to-repo %}

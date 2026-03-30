@@ -18,3 +18,7 @@ children:
   - /automatically-redelivering-failed-deliveries-for-an-organization-webhook
   - /automatically-redelivering-failed-deliveries-for-a-github-app-webhook
 ---
+
+<!-- English Revision: cba6c0a91775c92fe26a387c116a99928b79105f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

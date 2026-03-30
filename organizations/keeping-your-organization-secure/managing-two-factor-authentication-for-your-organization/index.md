@@ -12,3 +12,7 @@ children:
   - /requiring-two-factor-authentication-in-your-organization
   - /managing-bots-and-service-accounts-with-two-factor-authentication
 ---
+
+<!-- English Revision: 416901376446418c965b98c12fbb4cb4d3de58b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

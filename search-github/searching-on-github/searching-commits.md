@@ -12,6 +12,10 @@ versions:
 category:
   - Get started with search
 ---
+
+<!-- English Revision: 63762e0c5c3a4c1b230962b1d244b418eb379cce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search for commits globally across all of {% data variables.product.github %}, or search for commits within a particular repository or organization. For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).
 
 When you search for commits, only the [default branch](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches) of a repository is searched.

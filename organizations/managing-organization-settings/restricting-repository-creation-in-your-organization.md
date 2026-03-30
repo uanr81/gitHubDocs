@@ -13,6 +13,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 92a5cc0976b71a38f296a6bd5577ddc25063e17e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion repo-policy-rules %}
 
 ## Setting a blanket policy

@@ -15,3 +15,7 @@ children:
   - /use-github-at-your-educational-institution
 ---
 
+<!-- English Revision: 1fb8dfc127b2d896e6819fb474338c447c35cc67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

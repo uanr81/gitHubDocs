@@ -7,6 +7,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 12454ea49e2709b52f0a1f540e4f5c6745f204e1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This guide will walk you through setting up, configuring and managing your {% data variables.product.prodname_team %} account as an organization owner.
 
 ## Part 1: Configuring your account on {% data variables.location.product_location %}

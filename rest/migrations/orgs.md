@@ -16,6 +16,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: b8ec8c46185cab9632009799f3ba5a096c627fd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization migrations
 
 These endpoints are only available to authenticated organization owners. For more information, see [AUTOTITLE](/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization#permission-levels-for-an-organization) and [AUTOTITLE](/rest/overview/authenticating-to-the-rest-api).

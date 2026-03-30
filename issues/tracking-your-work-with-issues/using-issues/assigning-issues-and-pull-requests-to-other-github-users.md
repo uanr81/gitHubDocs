@@ -17,6 +17,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: fd8cddda6816c04313bb2616269af99611409bfe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About issue and pull request assignees
 
 You can assign multiple people to each issue or pull request, including: yourself, anyone who has commented on the issue or pull request, anyone with write permissions to the repository, and organization members with read permissions to the repository. For more information, see [AUTOTITLE](/get-started/learning-about-github/access-permissions-on-github).

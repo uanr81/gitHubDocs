@@ -16,6 +16,10 @@ versions:
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: 74162ead8044b937f3c2455ac9916069f33148cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About managing branches
 
 You can use branches to safely experiment with changes to your project. Branches isolate your development work from other branches in the repository. For example, you could use a branch to develop a new feature or fix a bug.

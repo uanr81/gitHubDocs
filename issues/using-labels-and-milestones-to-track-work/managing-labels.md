@@ -28,6 +28,10 @@ contentType: how-tos
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 334d1fee855b8f6663eccaf3bee92471fc61f951 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About labels
 
 You can manage your work on {% data variables.product.github %} by creating labels to categorize {% ifversion fpt or ghec %}issues, pull requests, and discussions{% else %}issues and pull requests{% endif %}. You can apply labels in the repository the label was created in. Once a label exists, you can use the label on any {% ifversion fpt or ghec %}issue, pull request, or discussion{% else %}issue or pull request{% endif %} within that repository. Addition, modification, or deletion of labels in one repository has no effect on labels belonging to other repositories.
@@ -38,6 +42,10 @@ You can manage your work on {% data variables.product.github %} by creating labe
 
 Label | Description
 ---  | ---
+
+<!-- English Revision: 334d1fee855b8f6663eccaf3bee92471fc61f951 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `bug` | Indicates an unexpected problem or unintended behavior
 `documentation` | Indicates a need for improvements or additions to documentation
 `duplicate` | Indicates similar {% ifversion fpt or ghec %}issues, pull requests, or discussions{% else %}issues or pull requests{% endif %}

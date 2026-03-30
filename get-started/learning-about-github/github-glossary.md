@@ -13,6 +13,10 @@ versions:
 category:
   - Explore GitHub plans and features
 ---
+
+<!-- English Revision: 7e0a8b33440ed2d6fa1a807078980038ef2c71c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% for glossary in glossaries %}
 
 ## {{ glossary.term }}
@@ -22,6 +26,10 @@ category:
 {% endfor %}
 
 ---
+
+<!-- English Revision: 7e0a8b33440ed2d6fa1a807078980038ef2c71c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Further reading
 

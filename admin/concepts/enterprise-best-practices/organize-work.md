@@ -17,6 +17,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 2c74ddd45911c182adb31d79cc09c3f19266b2f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.best-practices %}
 
 ## Use innersource practices

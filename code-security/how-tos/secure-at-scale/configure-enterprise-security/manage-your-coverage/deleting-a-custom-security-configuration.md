@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6d5260933c0c72adf5f41058bc8891fc77c92839 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deleting a {% data variables.product.prodname_custom_security_configuration %}
 
 If you no longer need a {% data variables.product.prodname_custom_security_configuration %}, you can delete that configuration to ensure it will not be applied to any repositories in the future. If you want to delete a {% data variables.product.prodname_custom_security_configuration %} because you want to change the security enablement settings in that configuration, consider editing the configuration instead. For more information, see [AUTOTITLE](/admin/managing-code-security/securing-your-enterprise/editing-a-custom-security-configuration).

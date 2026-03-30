@@ -17,3 +17,7 @@ redirect_from:
   - /copilot/tutorials/rolling-out-github-copilot-at-scale
 contentType: tutorials
 ---
+
+<!-- English Revision: 9445c192d71e1b47a0031f201c228f58296c7057 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

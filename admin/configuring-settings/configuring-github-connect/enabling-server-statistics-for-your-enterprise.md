@@ -11,6 +11,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: e6193b905c70b3763ef809f7806b39c4e9d0e670 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_server_statistics %}
 
 {% data variables.product.prodname_server_statistics %} collects aggregate usage data from {% data variables.location.product_location %}, which you can use to better anticipate the needs of your organization, understand how your team works, and show the value you get from {% data variables.product.prodname_ghe_server %}.

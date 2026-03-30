@@ -8,6 +8,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: b84b35f3158c7fe269c4ba91b22d5bea613b37db $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing service status
 
 If you're experiencing problems with a service that usually works, like pull requests or {% data variables.product.prodname_copilot %}, you can check if an ongoing incident is affecting the service in your region. See {% data variables.product.company_short %}'s status page at https://githubstatus.com.

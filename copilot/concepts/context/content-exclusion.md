@@ -13,6 +13,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: f3f0fc1e95f6d2e4592275cc36323aa8fbced7f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About content exclusion for {% data variables.product.prodname_copilot_short %}
 
 You can use content exclusion to configure {% data variables.product.prodname_copilot_short %} to ignore certain files. When you exclude content from {% data variables.product.prodname_copilot_short %}:

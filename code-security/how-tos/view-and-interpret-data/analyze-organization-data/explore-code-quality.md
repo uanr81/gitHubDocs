@@ -9,6 +9,10 @@ versions:
   feature: code-quality
 ---
 
+<!-- English Revision: e2a2e5faca28482ed03d698544d184fc06d54fe5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Prerequisites

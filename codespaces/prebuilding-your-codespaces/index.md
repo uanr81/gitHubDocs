@@ -15,3 +15,7 @@ children:
 product: 'You create and configure prebuilds in your repository''s settings. {% data reusables.gated-features.codespaces-repo %}'
 ---
 
+<!-- English Revision: 7ffde6c6fd4c78b041a7ce2548686e63e9fed0f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

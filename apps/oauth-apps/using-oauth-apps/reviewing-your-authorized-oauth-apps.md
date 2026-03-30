@@ -16,6 +16,10 @@ shortTitle: Review OAuth apps
 category:
   - Install and authorize apps
 ---
+
+<!-- English Revision: e6f0c6bead0ac1e93992c7ee6918bc07a8ad8906 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.access_applications %}
 {% data reusables.user-settings.access_authorized_oauth_apps %}

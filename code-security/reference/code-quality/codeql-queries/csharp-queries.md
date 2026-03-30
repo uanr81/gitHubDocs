@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-queries/csharp-queries
 ---
 
+<!-- English Revision: e3410688fd70ab96ee28ad83fdedd7ad708d7bdf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_code_quality_short %} uses the following {% data variables.product.prodname_codeql %} queries to analyze C# code and detect code quality issues on:
 
 * Your **default branch**, with results shown on the repository's "{% data variables.code-quality.all_findings %}" dashboard

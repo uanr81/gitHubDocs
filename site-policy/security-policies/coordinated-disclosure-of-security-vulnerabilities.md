@@ -9,6 +9,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 5404eea0e8c16e3b4e72eb8b90e56b3d9a1be6e6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 We want to keep GitHub safe for everyone. If you've discovered a security vulnerability in GitHub, we appreciate your help in disclosing it to us in a coordinated manner.
 
 ## Bounty Program

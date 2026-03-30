@@ -14,6 +14,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 674eebb98e4d4b54c08f5e41e97d411742fda74c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_spaces %} helps you work faster when starting a new feature, understanding a system, or picking up a task in an unfamiliar codebase.
 
 Use {% data variables.copilot.copilot_spaces_short %} to:

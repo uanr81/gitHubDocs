@@ -19,6 +19,10 @@ shortTitle: GitHub Actions
 contentType: concepts
 ---
 
+<!-- English Revision: fe001ba83bcfbcf6717aa605266803c35a8a6e25 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How use of {% data variables.product.prodname_actions %} is measured
 
 {% data variables.product.prodname_actions %} usage is **free** for **self-hosted runners** and for **public repositories** that use standard {% data variables.product.github %}-hosted runners. See [AUTOTITLE](/actions/writing-workflows/choosing-where-your-workflow-runs/choosing-the-runner-for-a-job#standard-github-hosted-runners-for-public-repositories).

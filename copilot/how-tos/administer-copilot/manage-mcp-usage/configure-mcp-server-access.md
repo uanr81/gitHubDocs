@@ -14,6 +14,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: a9cfb7cb736375088e1dee0a30ad7e0969898e7f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The MCP registry URL and allowlist are in {% data variables.release-phases.public_preview %} and subject to change.
 

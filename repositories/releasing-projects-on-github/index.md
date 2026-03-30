@@ -20,3 +20,7 @@ children:
   - /automation-for-release-forms-with-query-parameters
 shortTitle: Release projects
 ---
+
+<!-- English Revision: 89716ede11a6db3761504384fa46cde8fe3349f4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

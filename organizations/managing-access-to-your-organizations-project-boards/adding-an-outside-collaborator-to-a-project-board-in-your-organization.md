@@ -12,6 +12,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: e78023968210ac83e7e9944a81a9cf050146aa2e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}
 
 An outside collaborator is a person who isn't explicitly a member of your organization, but who has permissions to a {% data variables.projects.projects_v1_board %} in your organization.

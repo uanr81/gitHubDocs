@@ -20,6 +20,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 8a5fb44a96d4326e27ef784a7f58fb4e58e3e3e0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About unified contributions
 
 As an enterprise owner, you can allow end users to send anonymized contribution counts for their work from {% data variables.location.product_location %} to their contribution graph on {% data variables.product.prodname_dotcom_the_website %} or {% data variables.enterprise.data_residency_site %}.

@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 1037129c51a8e04f32bd362c1d007c8d8a6ac9dc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About follower administration
 
 {% data reusables.user-settings.user-api %}

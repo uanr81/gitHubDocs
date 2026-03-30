@@ -13,6 +13,10 @@ category:
   - Set up your project for contributions
 ---
 
+<!-- English Revision: e03ff3108c2fdb43d8c21846f2246bdbf5a60176 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.accessing-repository-graphs %}
 1. In the left sidebar, click **Community Standards** to show the checklist for the community profile of the repository.

@@ -15,6 +15,10 @@ shortTitle: Sponsor through {% data variables.product.prodname_dotcom %}
 contentType: how-tos
 ---
 
+<!-- English Revision: 929b34c18a896491d61d4f029ec80f7782b2c005 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsorships with payments through {% data variables.product.prodname_dotcom %}
 
 {% data reusables.sponsors.sponsorship-details %}

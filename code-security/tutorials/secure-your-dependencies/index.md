@@ -16,3 +16,7 @@ children:
   - /customizing-your-dependency-review-action-configuration
 ---
 
+<!-- English Revision: 6de1520562b672fbd05fd6161e157f09dbd62aaa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

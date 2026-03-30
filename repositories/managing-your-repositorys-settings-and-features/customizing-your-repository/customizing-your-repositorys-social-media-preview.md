@@ -13,6 +13,10 @@ shortTitle: Social media preview
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: a94ba5f1b5cf5ad91112fc94e6457abeb6b8b7bd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Until you add an image, repository links expand to show basic information about the repository and the owner's avatar. Adding an image to your repository can help identify your project across various social platforms.
 
 ## Adding an image to customize the social media preview of your repository

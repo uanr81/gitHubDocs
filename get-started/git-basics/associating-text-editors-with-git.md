@@ -19,6 +19,10 @@ category:
   - Set up Git
 ---
 
+<!-- English Revision: f0d1b6218b9c9ab42167a3e0f42fe05adc9a1f17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using {% data variables.product.prodname_vscode %} as your editor
 
 {% mac %}

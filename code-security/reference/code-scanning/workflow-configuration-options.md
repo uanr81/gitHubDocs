@@ -19,6 +19,10 @@ shortTitle: Workflow configuration options
 allowTitleToDifferFromFilename: true
 contentType: reference
 ---
+
+<!-- English Revision: 5993ad3c9a2d8cb87e1cf761182bd15b9b5857f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--The CodeQL CLI man pages include a link to a section of the article. If you rename this article,
 make sure that you also update the MS short link: https://aka.ms/code-scanning-docs/config-file.-->
 

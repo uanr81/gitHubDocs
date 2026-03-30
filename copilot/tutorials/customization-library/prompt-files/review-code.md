@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: b06173c91ec4667a6d04c812e17f9113efb3b731 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 This prompt file conducts thorough code reviews and provides structured, actionable feedback as a single comprehensive report in {% data variables.copilot.copilot_chat_short %}.
@@ -23,9 +27,17 @@ You can also use {% data variables.copilot.copilot_code-review_short %} in {% da
 
 ```text copy
 ---
+
+<!-- English Revision: b06173c91ec4667a6d04c812e17f9113efb3b731 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Perform a comprehensive code review'
 ---
+
+<!-- English Revision: b06173c91ec4667a6d04c812e17f9113efb3b731 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Role
 

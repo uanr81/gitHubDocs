@@ -32,6 +32,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 8a3c05ac2845d6d642082faeb1b8f9f0784dab0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview of Model Context Protocol (MCP)
 
 The Model Context Protocol (MCP) is an open standard that defines how applications share context with large language models (LLMs). MCP provides a standardized way to connect AI models to different data sources and tools, enabling them to work together more effectively.

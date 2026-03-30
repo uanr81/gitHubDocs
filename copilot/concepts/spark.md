@@ -9,6 +9,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 5a90af841e78d0e1cb14b96a129602437ac8613e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data reusables.copilot.spark-overview %}

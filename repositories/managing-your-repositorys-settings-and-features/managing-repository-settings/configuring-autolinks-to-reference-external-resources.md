@@ -15,6 +15,10 @@ category:
   - Customize and configure a repository
 ---
 
+<!-- English Revision: fb302b1a1c994b3d923f03d99c515748a3767cf8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About autolinks
 
 Anyone with admin permissions to a repository can configure autolink references to link issues, pull requests, commit messages, and release descriptions to external third-party services.

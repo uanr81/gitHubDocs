@@ -18,6 +18,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 9cee1172ab256296cfb37db37151a9aa3ee160e5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating a summary for a pull request
 
 You can use {% data variables.product.prodname_copilot %} to generate a summary of a pull request on {% data variables.product.github %}. You can use the summary to help reviewers understand your changes, or to quickly understand the changes in a pull request you're reviewing.

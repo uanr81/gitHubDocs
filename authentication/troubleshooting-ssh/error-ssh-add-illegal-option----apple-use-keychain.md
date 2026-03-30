@@ -15,6 +15,10 @@ shortTitle: 'ssh-add "illegal option" error'
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: d4692fadb36086040594b383b944b521baabfddd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The `--apple-use-keychain` option is in Apple's standard version of `ssh-add`, which stores the passphrase in your keychain for you when you add an ssh key to the ssh-agent. If you have installed a different version of `ssh-add`, it may lack support for `--apple-use-keychain`.
 
 ## Solving the issue

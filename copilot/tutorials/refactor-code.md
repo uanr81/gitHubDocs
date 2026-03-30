@@ -14,6 +14,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 405a6865973c862c1dab857440beb8aa23b12136 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Refactoring code is the process of restructuring existing code without changing its behavior. The benefits of refactoring include improving code readability, reducing complexity, making the code easier to maintain, and allowing new features to be added more easily.

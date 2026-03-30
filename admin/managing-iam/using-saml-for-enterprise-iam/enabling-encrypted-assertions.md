@@ -12,6 +12,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 7eb11888e8e3508b024bcf057f5367b6c6a03d20 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About encrypted assertions
 
 If your IdP support encryption of assertions, you can configure encrypted assertions on {% data variables.product.prodname_ghe_server %} for increased security during the authentication process.

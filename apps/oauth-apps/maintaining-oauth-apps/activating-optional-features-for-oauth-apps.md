@@ -10,6 +10,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: 82d1923f5829f2bb1d84988186c80fc8000b03e6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > Optional features are subject to change.
 

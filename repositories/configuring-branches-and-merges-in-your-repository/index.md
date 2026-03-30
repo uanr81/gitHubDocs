@@ -12,3 +12,7 @@ children:
   - /managing-rulesets
 shortTitle: Branches and merges
 ---
+
+<!-- English Revision: 9799f77ae7207db1beaf370e821634684513c0bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

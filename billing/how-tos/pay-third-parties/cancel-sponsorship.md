@@ -10,6 +10,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: d46b6818d54db0777dbbec03e2ce2d37ee804567 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **When you cancel a sponsorship, the change will become effective on your next billing date**. {% data reusables.sponsors.no-refunds %}
 
 ## Canceling a sponsorship

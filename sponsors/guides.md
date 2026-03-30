@@ -17,3 +17,7 @@ includeGuides:
   - /sponsors/integrating-with-github-sponsors/configuring-webhooks-for-events-in-your-sponsored-account
 ---
 
+<!-- English Revision: a58af27cca150197013fad6661b16aa5fdcf4c8d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

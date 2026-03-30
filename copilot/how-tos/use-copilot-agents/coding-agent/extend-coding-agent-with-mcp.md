@@ -18,6 +18,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: c82a42627adb2f927ab157e5f3a1dfdf184a5bed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisite
 
 Before setting up an MCP server for {% data variables.copilot.copilot_coding_agent %}, read [AUTOTITLE](/copilot/concepts/coding-agent/mcp-and-coding-agent) to make sure you understand the concepts around MCP servers and {% data variables.copilot.copilot_coding_agent %}.

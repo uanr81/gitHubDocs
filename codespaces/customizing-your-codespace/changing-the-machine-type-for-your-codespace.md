@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 00a5ce137ebcd375b549f1023031f75660b22807 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About machine types
 
 {% data reusables.codespaces.codespaces-machine-types %} You can choose an alternative machine type either when you create a codespace or at any time after you've created a codespace.

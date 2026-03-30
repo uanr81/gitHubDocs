@@ -10,6 +10,10 @@ shortTitle: Bypass requests
 contentType: concepts
 ---
 
+<!-- English Revision: 532cff94aacba0128424622272759cc9798ae621 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About bypass requests for push protection
 
 When push protection blocks a commit containing a secret, contributors may need to bypass the block to complete their push. If delegated bypass for push protection is enabled, contributors without bypass privileges must submit a bypass request and wait for approval from designated reviewers. This allows organizations to maintain security oversight while enabling legitimate exceptions when needed. For more information, see [AUTOTITLE](/code-security/concepts/secret-security/about-delegated-bypass-for-push-protection).

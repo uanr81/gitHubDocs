@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/secret-scanning/copilot-secret-scanning/enabling-ai-powered-generic-secret-detection
 ---
 
+<!-- English Revision: 88508352248b030b5c4ccba191b26a5737ab86d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling {% data variables.secret-scanning.generic-secret-detection %}
 
 {% data reusables.secret-scanning.generic-secret-detection-policy-note %}

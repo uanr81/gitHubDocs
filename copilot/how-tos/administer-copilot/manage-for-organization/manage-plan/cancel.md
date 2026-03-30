@@ -19,6 +19,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 985db599203cfd9317b001c4b8389c54831e8c4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 >[!NOTE]
 > If your organization was granted access to {% data variables.product.prodname_copilot_short %} through an enterprise, your enterprise admin will need to cancel the plan instead. See [AUTOTITLE](/copilot/managing-copilot/managing-copilot-for-your-enterprise/canceling-copilot-for-your-enterprise).

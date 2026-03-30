@@ -11,6 +11,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 446892311fdf9f29cc51fed8b9125fa3cf95d0a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About push protection and the {% data variables.product.github %} MCP server
 
 Push protection prevents you from inadvertently exposing secrets, such as tokens, keys and credentials, in your repository.

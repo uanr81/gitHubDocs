@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: 8146f7d67478a88e6002cdf262ed2d37dea473c3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About user messages
 
 {% ifversion ghec %}

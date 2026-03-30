@@ -11,6 +11,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1548d96ebc7b2fba04e0872247c76fb45741a8b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the idle timeout
 
 A codespace will stop running after a period of inactivity. By default this period is 30 minutes, but you can specify a longer or shorter default timeout period in your personal settings on {% data variables.product.prodname_dotcom %}. The updated setting will apply to any new codespaces you create. You can also specify a timeout when you use {% data variables.product.prodname_cli %} to create a codespace.

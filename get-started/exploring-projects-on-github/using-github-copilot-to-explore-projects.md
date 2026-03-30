@@ -8,6 +8,10 @@ category:
   - Explore and contribute
 ---
 
+<!-- English Revision: 5b42145521fdfa2a33ec2c120bb9f3e01e3594a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 In this guide, you’ll learn how to use {% data variables.copilot.copilot_chat_dotcom_short %} to understand a repository’s purpose, examine files, and dive into specific lines of code. By following these steps, you’ll gain insights into any project faster—making onboarding, code review, and project exploration easier and more efficient.
 
 ## Prerequisites

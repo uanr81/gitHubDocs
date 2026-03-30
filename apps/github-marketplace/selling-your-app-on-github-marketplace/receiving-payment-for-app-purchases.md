@@ -18,6 +18,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: 046a981b816fa64c826c50a7468a8b9aaf749a57 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 After your {% data variables.product.prodname_marketplace %} listing for an app with a paid plan is created and approved, you'll provide payment details to {% data variables.product.company_short %} as part of the financial onboarding process.

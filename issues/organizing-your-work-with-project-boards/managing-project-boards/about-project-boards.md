@@ -14,6 +14,10 @@ category:
   - Use project boards (classic)
 ---
 
+<!-- English Revision: 0560bc1f168c0faec290171e0f472792ff206877 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}
 
 {% data variables.projects.projects_v1_boards_caps %} are made up of issues, pull requests, and notes that are categorized as cards in columns of your choosing. You can drag and drop or use keyboard shortcuts to reorder cards within a column, move cards from column to column, and change the order of columns.

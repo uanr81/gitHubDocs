@@ -11,6 +11,10 @@ shortTitle: Changes to GitHub plans
 category:
   - Explore GitHub plans and features
 ---
+
+<!-- English Revision: 2c5568b6029be73fdc80f1c77608ab29583ff92a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## What plans and pricing changes did GitHub announce on April 14?
 
 GitHub announced the following plans and pricing changes:

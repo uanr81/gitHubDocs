@@ -12,6 +12,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: e7e02994405a1bbb3dc3731b0751ee5b933e652a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About runner groups
 
 {% data reusables.actions.about-runner-groups %}

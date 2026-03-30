@@ -12,6 +12,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 41cf10bcafbc75bcb4f2bd8b9a2bbacb560f5dd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Payment using an Azure subscription
 
 You can pay for {% data variables.product.github %} use through an Azure subscription by connecting the subscription to {% data variables.product.github %}. See [AUTOTITLE](/billing/how-tos/set-up-payment/connect-azure-sub).

@@ -12,6 +12,10 @@ shortTitle: Single sign-on
 category:
   - Learn about authentication
 ---
+
+<!-- English Revision: c09319a61de85eb24a5506fa3c41ab89aa559b12 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About authentication with SSO
 
 {% data reusables.saml.dotcom-saml-explanation %} Organization owners can invite your personal account on {% data variables.product.prodname_dotcom %} to join their organization that uses SSO, which allows you to contribute to the organization and retain your existing identity and contributions on {% data variables.product.prodname_dotcom %}.

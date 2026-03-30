@@ -10,6 +10,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: 7783b00c4646e4781b47fd4b88e3347ef0507cb0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Recent activity
 
 In the "Recent activity" section of your dashboard, you can preview up to 4 updates made in the last two weeks.

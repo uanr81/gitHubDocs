@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 21ee2a06d6e7bad44beb7892b56ebe6f8d209917 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.container-registry-ghes-beta %}
 
 ## About the {% data variables.product.prodname_container_registry %}

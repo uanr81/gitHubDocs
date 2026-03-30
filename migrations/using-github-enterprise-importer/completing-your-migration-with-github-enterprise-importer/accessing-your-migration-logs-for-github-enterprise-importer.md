@@ -13,6 +13,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: e9fab87a2c8466311ead8f254fb5cba9791d4c71 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migration logs
 
 Each time you run a migration with {% data variables.product.prodname_importer_proper_name %}, a migration log is created. You should check the migration log after every migration to review any migration warnings.

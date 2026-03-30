@@ -25,6 +25,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: d1c8b7731202182eea08cc1070367eb11860b7c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes > 3.16 %}
 
 ## About backup options for {% data variables.product.prodname_ghe_server %}

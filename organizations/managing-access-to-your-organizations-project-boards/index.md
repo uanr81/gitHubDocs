@@ -18,3 +18,7 @@ shortTitle: 'Manage {% data variables.product.prodname_project_v1 %} access'
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 1b766adba0594b3f11c48e40effd8c0388848aae $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

@@ -14,3 +14,7 @@ redirect_from:
   - /admin/github-actions/enabling-github-actions-for-github-enterprise-server
 ---
 
+<!-- English Revision: 13b622fd4071fccbed3531a0940eca42c179adf9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

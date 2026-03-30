@@ -12,6 +12,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 137558a7cae7ada85e44c1976ad583f14cadecb1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About validity checks
 
 Validity checks, a feature of {% data variables.product.prodname_secret_scanning %}, verify whether a detected secret is still active and could be exploited. This helps you prioritize remediation by focusing first on secrets that are confirmed to be active.

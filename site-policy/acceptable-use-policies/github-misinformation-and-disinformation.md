@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#misinformation-and-disinformation
 ---
 
+<!-- English Revision: c93c2527a9689ab5b5b065aaaabdc797ef83ca93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You may not post content that presents a distorted view of reality, whether it is inaccurate or false (misinformation) or is intentionally deceptive (disinformation), where such content is likely to result in harm to the public or to interfere with fair and equal opportunities for all to take part in a free and open society. This may include:
 * Inaccurate or scientifically unsupported medical claims that endanger public health or safety
 * Manipulated media, whether audio or visual, likely to mislead or deceive in a way that may harm the public interest

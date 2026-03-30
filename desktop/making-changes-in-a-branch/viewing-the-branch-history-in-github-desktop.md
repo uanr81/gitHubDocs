@@ -14,6 +14,10 @@ shortTitle: View branch history
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: 7db9046ade95fc7d2ab265cc9be7ed802d23b4c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Each commit shows:
 
 * The commit message

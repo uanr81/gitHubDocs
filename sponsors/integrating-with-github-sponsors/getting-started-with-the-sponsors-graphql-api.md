@@ -8,6 +8,10 @@ shortTitle: Sponsors GraphQL API
 contentType: concepts
 ---
 
+<!-- English Revision: a4fda4a49295e131a440044efacf270568f1fb19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To get started with the GraphQL API, see [AUTOTITLE](/graphql/guides/introduction-to-graphql).
 
 You can find the details about the Sponsors GraphQL API in the reference docs. For more information, see [AUTOTITLE](/graphql/reference). We recommend using the GraphQL clients to build your GraphQL calls. For more information, see [AUTOTITLE](/graphql/guides/using-graphql-clients).

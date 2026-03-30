@@ -21,6 +21,10 @@ versions:
 category:
   - Manage, move, and archive a repository
 ---
+
+<!-- English Revision: c72987ea4970573b6e959ffaa474388a018c9a81 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About repository transfers
 
 When you transfer a repository to a new owner, they can immediately administer the repository's contents, issues, pull requests, releases, {% data variables.projects.projects_v2 %}, and settings. You can also change the repository name while transferring a repository. See [AUTOTITLE](/repositories/creating-and-managing-repositories/renaming-a-repository).

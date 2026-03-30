@@ -14,6 +14,10 @@ product: '{% data variables.product.prodname_team %} and {% data variables.produ
 contentType: how-tos
 ---
 
+<!-- English Revision: e383c9fc4a6a2c84f15e1666ed40c058e6619bd5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enabling and disabling {% data variables.product.prodname_github_codespaces %}
 
 {% data variables.product.prodname_github_codespaces %} is always available in an organization's public repositories. Any user can create a codespace from these repositories.

@@ -14,6 +14,10 @@ category:
   - Sign your commits
 ---
 
+<!-- English Revision: e1f726a9e6ee8f7f244ae116e8f89d212d3caf39 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you're using a GPG key that matches your committer identity and your verified email address associated with your account on {% data variables.location.product_location %}, then you can begin signing commits and signing tags.
 
 {% data reusables.command_line.open_the_multi_os_terminal %}

@@ -15,3 +15,7 @@ children:
   - /github-supplemental-terms-for-microsoft-volume-licensing
 ---
 
+<!-- English Revision: 3bf0eacdf7e82fba6bac014f04b875f03cf800bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

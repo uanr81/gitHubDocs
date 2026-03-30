@@ -9,6 +9,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 53ae7b12432842f4eb8c7ae7536577ef4f70528e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Team maintainers and organization owners can enable or disable notifications for specific teams. When notifications are enabled, members of the team will receive notifications when the team is mentioned in an issue, pull request, or comment.
 
 Disabling team notifications won't unsubscribe people that are already subscribed to threads.

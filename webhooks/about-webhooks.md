@@ -21,6 +21,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: d197860e4792529ebfced74d114ec85644e30375 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About webhooks
 
 Webhooks let you subscribe to events happening in a software system and automatically receive a delivery of data to your server whenever those events occur.

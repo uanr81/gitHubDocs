@@ -18,6 +18,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: f8840d07a099cfc444cd2ed08db11896bb5baf9b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can ask {% data variables.copilot.copilot_chat_short %} specific questions about your project or general software questions. You can also ask {% data variables.copilot.copilot_chat_short %} to write code, fix errors, write tests, and document code.
 
 Use the tabs above to select the environment where you are using {% data variables.copilot.copilot_chat_short %}.

@@ -18,6 +18,10 @@ octicon: bug
 contentType: tutorials
 ---
 
+<!-- English Revision: 9a6b753ddf05001bef45d141c4d6d8331df0070e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When making requests to APIs, it's common to encounter rate limits that restrict the number of calls you can make within a certain time frame. {% data variables.copilot.copilot_chat %} can help you handle these limits by suggesting code to detect rate limit responses and automatically retry requests after a delay.
 
 ## Example scenario

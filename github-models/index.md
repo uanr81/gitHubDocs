@@ -15,3 +15,7 @@ children:
   - /github-models-at-scale
   - /responsible-use-of-github-models
 ---
+
+<!-- English Revision: 125797e7a96f3c0d9b6bca07dc77615e46f6d354 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

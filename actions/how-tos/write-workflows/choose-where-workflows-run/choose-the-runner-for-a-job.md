@@ -15,6 +15,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 0aa39c81ad6c43a34afa816e4979929375d7cefb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Overview

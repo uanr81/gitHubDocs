@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Monitor and audit your enterprise
 ---
+
+<!-- English Revision: bd33243041f8c689ae9b6522ff879209dee36791 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Push log entries show:
 
 * Who initiated the push

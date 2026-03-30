@@ -13,6 +13,10 @@ shortTitle: Deploy keys
 category:
   - Connect with SSH
 ---
+
+<!-- English Revision: 1633c7038dbc66c357e5bce79a4f0c6812427b67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-settings %}
 1. In the "Security" section of the sidebar, click **{% octicon "key" aria-hidden="true" aria-label="key" %} Deploy keys**.

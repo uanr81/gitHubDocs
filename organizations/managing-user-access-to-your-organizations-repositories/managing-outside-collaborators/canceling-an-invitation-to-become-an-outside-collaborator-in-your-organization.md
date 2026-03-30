@@ -14,6 +14,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 2ad2741604e854035ff177fa543bf417f63ac389 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 You can view a list of all people with pending invitations to become an outside collaborator on any repository owned by your organization.

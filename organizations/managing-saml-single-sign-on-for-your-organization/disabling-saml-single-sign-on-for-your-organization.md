@@ -9,6 +9,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: cf01059d90279c365e51591679edaf812477f9a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 After you disable SAML SSO for your organization, all external identities for your organization will be removed. For more information, see [AUTOTITLE](/organizations/granting-access-to-your-organization-with-saml-single-sign-on/viewing-and-managing-a-members-saml-access-to-your-organization).
 
 {% data reusables.profile.access_org %}

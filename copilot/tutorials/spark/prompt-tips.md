@@ -13,6 +13,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 2cb030db87e5306bee38959c23f9ad808db0b830 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_spark_short %} can build a publishable web app from a single natural language prompt.

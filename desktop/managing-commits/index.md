@@ -18,3 +18,7 @@ redirect_from:
   - /desktop/contributing-and-collaborating-using-github-desktop/managing-commits
 ---
 
+<!-- English Revision: 7547727c872f6e957d7891879f492751e4d66918 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

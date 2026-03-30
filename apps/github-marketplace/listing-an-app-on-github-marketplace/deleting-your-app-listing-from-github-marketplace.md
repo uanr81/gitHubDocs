@@ -12,6 +12,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 444979d5df9c0d46e65f12370ebccc0c990e2ff7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 You can follow these steps to remove your app from {% data variables.product.prodname_marketplace %}. The listing will be removed from {% data variables.product.prodname_marketplace %} immediately. Existing subscriptions will be canceled at the end of the current billing cycle. Although the app will be removed from {% data variables.product.prodname_marketplace %}, you will not be able to delete your app until the current billing cycle ends.

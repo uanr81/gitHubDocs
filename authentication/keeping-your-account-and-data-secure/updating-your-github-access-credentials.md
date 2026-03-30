@@ -15,6 +15,10 @@ shortTitle: Update access credentials
 category:
   - Manage access credentials
 ---
+
+<!-- English Revision: c729e76987acb38894c4ba5b3402d2892792a534 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghec %}
 
 > [!NOTE] {% data reusables.enterprise-data-residency.access-domain %}

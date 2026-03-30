@@ -12,6 +12,10 @@ shortTitle: Delete a codespace
 contentType: how-tos
 ---
 
+<!-- English Revision: a5de19f56594b039c1bc203616250ec88af38e63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data reusables.codespaces.automatic-deletion %} See [AUTOTITLE](/codespaces/setting-your-user-preferences/configuring-automatic-deletion-of-your-codespaces?tool=webui).

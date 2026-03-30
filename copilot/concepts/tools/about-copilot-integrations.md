@@ -11,6 +11,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: 5975dfc10542890c4a495ed8d374679e2534dfad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data variables.copilot.copilot_coding_agent %} can be integrated with various tools and platforms to enhance its functionality and streamline your development workflow. With integrations, you can trigger {% data variables.copilot.copilot_coding_agent %} from within your existing tools, providing the coding agent with the context it needs to assist you effectively.

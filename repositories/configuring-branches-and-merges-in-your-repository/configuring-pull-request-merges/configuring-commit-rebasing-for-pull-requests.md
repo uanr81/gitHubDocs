@@ -13,6 +13,10 @@ shortTitle: Configure commit rebasing
 category:
   - Configure merges and pull requests
 ---
+
+<!-- English Revision: ba8e810caedc2d7b0d71b9bd0cd59abcba669232 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.pull_requests.configure_pull_request_merges_intro %}
 
 {% data reusables.repositories.navigate-to-repo %}

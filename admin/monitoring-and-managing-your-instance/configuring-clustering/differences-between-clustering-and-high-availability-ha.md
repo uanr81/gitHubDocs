@@ -16,6 +16,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 164c42a85e2b5f1a641839a834fd50dd74ba2a23 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deployment topologies for {% data variables.product.prodname_ghe_server %}
 
 You can deploy the virtual machines for a {% data variables.product.prodname_ghe_server %} instance in different topologies depending on your environment and user needs.

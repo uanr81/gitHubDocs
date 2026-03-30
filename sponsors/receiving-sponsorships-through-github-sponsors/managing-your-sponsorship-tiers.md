@@ -12,6 +12,10 @@ shortTitle: Manage payment tiers
 contentType: how-tos
 ---
 
+<!-- English Revision: f1abc3dd8ef7b51d52ef5d46af122db7a1d6bf43 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsorship tiers
 
 {% data reusables.sponsors.tier-details %}

@@ -14,6 +14,10 @@ shortTitle: Troubleshoot authorization
 category:
   - Build and manage OAuth apps
 ---
+
+<!-- English Revision: a4f91e02e811cfebcf1988ade7504cc9c38eb5e7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Application suspended
 
 If the {% data variables.product.prodname_oauth_app %} you set up has been suspended (due to reported abuse, spam, or a mis-use of the API), GitHub will redirect to the registered callback URL using the following parameters to summarize the error:

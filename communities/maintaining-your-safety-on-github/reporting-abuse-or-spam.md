@@ -12,6 +12,10 @@ category:
   - Block users and report abuse
 ---
 
+<!-- English Revision: 9168f2440a9882e0a353685b0722fcd93bc5f4f0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reporting abuse or spam
 
 {% data reusables.policies.github-community-guidelines-and-terms %}

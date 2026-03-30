@@ -17,6 +17,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 79e559105d43a907939d9241b596b651284794b5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository webhooks
 
 Repository webhooks allow your server to receive HTTP `POST` payloads whenever certain events happen in a repository. For more information, see [AUTOTITLE](/webhooks).

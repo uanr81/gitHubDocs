@@ -8,6 +8,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Administer enterprises and billing
 ---
+
+<!-- English Revision: e2c6c19758f526f8465ed9d108c538807f4b6cb1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Required roles
 
 The following roles can access cost center API endpoints:

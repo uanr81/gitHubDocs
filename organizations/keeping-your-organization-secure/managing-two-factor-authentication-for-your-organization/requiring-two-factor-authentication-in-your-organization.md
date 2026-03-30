@@ -15,6 +15,10 @@ category:
   - Manage authentication methods
 ---
 
+<!-- English Revision: caa4a48c1c9e27dfcdf807bb3f5b73e695e5d50e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion mandatory-2fa-dotcom-contributors %}
 {% data reusables.two_fa.mandatory-2fa-contributors-2023 %}
 {% endif %}

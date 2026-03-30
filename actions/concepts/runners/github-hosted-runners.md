@@ -23,6 +23,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 9e8bdb31434bd5e444d15db5c99f05221fff60de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Overview of {% data variables.product.prodname_dotcom %}-hosted runners

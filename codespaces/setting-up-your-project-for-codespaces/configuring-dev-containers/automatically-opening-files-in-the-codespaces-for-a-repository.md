@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: d3c4017de64680675b5e35f9f917cac7f46c3376 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 If there's a particular file that's useful for people to see when they create a codespace for your repository, you can set this file to be opened automatically in the {% data variables.product.prodname_vscode_shortname %} web client. You set this up in the dev container configuration file for your repository.

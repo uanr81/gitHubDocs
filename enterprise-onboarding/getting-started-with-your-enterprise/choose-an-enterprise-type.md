@@ -13,6 +13,10 @@ redirect_from:
 contentType: other
 ---
 
+<!-- English Revision: 75167550ac40d84753a778fed7958f098786ff1e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **Before** you create your enterprise account, you must choose an enterprise type:
 
 * Enterprise with personal accounts

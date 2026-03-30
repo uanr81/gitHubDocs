@@ -14,6 +14,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 9acc9cb573f5c85a15aa6c4b9548096d1c40eeda $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About collaboration in a personal repository
 
 You can collaborate with others on repositories you own by inviting them as collaborators. Collaborators have access to contribute to your code and manage issues and pull requests.

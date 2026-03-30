@@ -16,6 +16,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 2407b521e80f1970dde326e4977275c339d5399e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About required access for {% data variables.product.prodname_importer_proper_name %}
 
 {% data reusables.enterprise-migration-tool.required-access-intro %}
@@ -62,6 +66,10 @@ The following table lists which roles can perform which tasks.
 
 Task | Organization owner | Migrator |
 ---- | ------- | ----- |
+
+<!-- English Revision: 2407b521e80f1970dde326e4977275c339d5399e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Running a migration  | {% octicon "check" aria-label="Can perform" %} | {% octicon "check" aria-label="Can perform" %} |
 Assigning the migrator role for repository migrations | {% octicon "check" aria-label="Can perform" %} | {% octicon "x" aria-label="Cannot perform" %} |
 
@@ -71,6 +79,10 @@ The following table lists which roles can perform which tasks.
 
 Task | Enterprise owner | Organization owner | Migrator |
 ---- | ------------ | ------- | ----- |
+
+<!-- English Revision: 2407b521e80f1970dde326e4977275c339d5399e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Migrating organizations to an enterprise | {% octicon "check" aria-label="Can perform" %} | {% octicon "x" aria-label="Cannot perform" %} | {% octicon "x" aria-label="Cannot perform" %} |
 Assigning the migrator role for repository migrations | {% octicon "dash" aria-label="Not applicable" %} | {% octicon "check" aria-label="Can perform" %} | {% octicon "x" aria-label="Cannot perform" %} |
 Migrating repositories to an organization | {% octicon "dash" aria-label="Not applicable" %} | {% octicon "check" aria-label="Can perform" %} | {% octicon "check" aria-label="Can perform" %} |
@@ -90,6 +102,10 @@ The scopes that are required for your {% data variables.product.prodname_dotcom 
 
 Task | Enterprise owner | Organization owner | Migrator
 ---- | ------------------ | -------- | ----- |
+
+<!-- English Revision: 2407b521e80f1970dde326e4977275c339d5399e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Assigning the migrator role for repository migrations | {% octicon "dash" aria-label="Not applicable" %} | `admin:org` | {% octicon "dash" aria-label="Not applicable" %}
 Running a repository migration (destination organization) | {% octicon "dash" aria-label="Not applicable" %} | `repo`, `admin:org`, `workflow` | `repo`, `read:org`, `workflow`
 Downloading a migration log | {% octicon "dash" aria-label="Not applicable" %} | `repo`, `admin:org`, `workflow` | `repo`, `read:org`, `workflow`

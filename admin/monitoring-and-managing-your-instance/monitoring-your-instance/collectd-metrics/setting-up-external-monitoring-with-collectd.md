@@ -25,6 +25,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: d5015fa5f1c27b386be26d45f7aa80972d222a18 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.collectd-metrics-future %}
 
 ## Set up an external `collectd` server

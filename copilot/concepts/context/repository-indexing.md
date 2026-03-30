@@ -18,6 +18,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 809ac3a1858797fc142f44c170894495606ec233 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Benefit of indexing repositories
 
 {% data variables.product.prodname_copilot_short %}'s ability to answer natural language questions and complete tasks in a repository context is optimized when the semantic code search index for the repository is up to date.

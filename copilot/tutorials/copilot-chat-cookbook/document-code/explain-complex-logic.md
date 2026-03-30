@@ -18,6 +18,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: e8662eb72166b3eb8d4c6531893f0f0cbbd3d767 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 There may be times where you need to explain complex algorithms or logic in your code. This can be challenging, especially when you're trying to make it understandable to others. {% data variables.copilot.copilot_chat_short %} can help you with this task by providing you with suggestions on how to explain the algorithm or logic in a clear and concise manner.
 
 ## Example scenario

@@ -18,6 +18,10 @@ octicon: beaker
 contentType: tutorials
 ---
 
+<!-- English Revision: e33dab331fed13ee764f7707ec2d6bf8953505ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When creating unit tests, it's important to ensure they're isolated and not depending on external services. One way to achieve this is to create mock objects that abstract layers of your application. {% data variables.copilot.copilot_chat_short %} can help you generate the code you need to create these mock objects.
 
 ## Example scenario

@@ -14,6 +14,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: d9836abe2e4138311cfcb5311b495af481e33d8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Building an application that integrates with {% data variables.product.github %}? Register for our Developer Program! The possibilities are endless, and you enjoy the kudos. [Register now](https://github.com/developer/register).
 
 ## Scratch an itch

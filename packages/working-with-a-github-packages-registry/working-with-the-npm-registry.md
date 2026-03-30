@@ -15,6 +15,10 @@ versions:
 shortTitle: npm registry
 ---
 
+<!-- English Revision: f44cbde6f1e1f83478d9a539aa2a945161dc429e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 {% data reusables.package_registry.admins-can-configure-package-types %}

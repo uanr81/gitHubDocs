@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 4b0d98032410a93efbcf1a138d0bf02273dc28e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Understanding the table
 
 The dependency graph supports different methods of submitting data for direct and indirect (transitive) dependencies. See [AUTOTITLE](/code-security/concepts/supply-chain-security/dependency-graph-data).

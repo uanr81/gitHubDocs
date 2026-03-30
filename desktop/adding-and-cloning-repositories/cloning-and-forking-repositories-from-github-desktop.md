@@ -14,6 +14,10 @@ shortTitle: Clone & fork from Desktop
 category:
   - Add and clone repositories
 ---
+
+<!-- English Revision: 99eaea4fd55a44ca51bb5538285657306d35dcd2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About local repositories
 
 Repositories on {% data variables.product.github %} are remote repositories. You can clone or fork a repository with {% data variables.product.prodname_desktop %} to create a local repository on your computer.

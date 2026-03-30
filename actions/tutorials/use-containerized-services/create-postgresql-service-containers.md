@@ -19,6 +19,10 @@ category:
   - Build and test code
 ---
 
+<!-- English Revision: 8ce4f70b195db2f9699fe9f088683551b4655425 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction

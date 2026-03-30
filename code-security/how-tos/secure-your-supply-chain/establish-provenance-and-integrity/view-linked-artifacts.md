@@ -9,6 +9,10 @@ permissions: Anyone with read access to an organization-owned repository
 shortTitle: View linked artifacts
 ---
 
+<!-- English Revision: fc50607de57952bee574299227a5ac094b37f4b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use the {% data variables.product.virtual_registry %} to connect your organization's artifacts to their build details, deployment context, and security metadata. The {% data variables.product.virtual_registry %} collects metadata for artifacts built with {% data variables.product.prodname_actions %} in your organization's repositories, regardless of whether the artifacts are stored on {% data variables.product.github %}. For more information, see [AUTOTITLE](/code-security/concepts/supply-chain-security/linked-artifacts).
 
 ## Viewing an artifact

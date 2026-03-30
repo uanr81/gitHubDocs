@@ -12,6 +12,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 0a8705de1c8b96c6936cc911a9b106e483fb02f3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pre-receive environments
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators. Normal users will receive a `404` response.

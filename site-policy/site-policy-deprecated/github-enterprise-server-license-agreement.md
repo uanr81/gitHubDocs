@@ -9,6 +9,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 80e34f025158879c90094f119f8cfc6034ec49ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 _These terms apply to Customers who have executed agreements in place referencing them. All other corporate customers are directed to https://github.com/customer-terms for current terms._
 
 This Agreement applies to the following GitHub offerings, as further defined below (collectively, the **“Products”**):

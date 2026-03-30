@@ -15,6 +15,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: eabc2b70e7badf4f2b2a5a5aea0696581948a90e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 The {% data variables.product.prodname_codeql %} extension requires a minimum of {% data variables.product.prodname_vscode %} 1.82.0. Older versions are not supported.

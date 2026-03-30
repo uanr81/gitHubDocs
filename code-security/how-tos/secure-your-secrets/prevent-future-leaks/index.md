@@ -11,3 +11,7 @@ children:
   - /enabling-push-protection-for-your-repository
   - /manage-user-push-protection
 ---
+
+<!-- English Revision: c1592ce4cffe21764c831539a25a8ad3ec1f39a4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

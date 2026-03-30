@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6215431715d9fed570fbea2919605c1a1956f359 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-database-archive-contains-source-code %}
 
 {% data reusables.code-scanning.codeql-cli-version-ghes %}

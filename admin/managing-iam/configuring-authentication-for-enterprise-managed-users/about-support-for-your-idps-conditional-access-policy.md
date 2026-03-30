@@ -12,6 +12,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 64faedecc8455bd1a875b301324bdfbe3f7ef31c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.azure-emu-support-oidc %}
 
 ## About support for Conditional Access Policies

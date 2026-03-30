@@ -8,6 +8,10 @@ shortTitle: Creation and deletion
 contentType: reference
 ---
 
+<!-- English Revision: fb507b4b389c061baca7205834a78aebbbfff54c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating codespaces
 
 ### No access to create a codespace

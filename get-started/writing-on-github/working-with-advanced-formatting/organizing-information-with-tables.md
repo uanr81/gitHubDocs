@@ -14,6 +14,10 @@ shortTitle: Organized data with tables
 category:
   - Write and format content
 ---
+
+<!-- English Revision: 7b4b2d4a7747e581306ddfb7b739bdb0bfbf1ed2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Creating a table
 
 You can create tables with pipes `|` and hyphens `-`. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.

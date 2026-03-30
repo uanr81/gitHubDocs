@@ -20,3 +20,7 @@ children:
   - /use-your-own-api-keys
 contentType: how-tos
 ---
+
+<!-- English Revision: b0fca4ea7a535c97053fc05174927bb73a2715b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

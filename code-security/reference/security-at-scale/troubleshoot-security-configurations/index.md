@@ -17,3 +17,7 @@ redirect_from:
   - /code-security/how-tos/secure-at-scale/troubleshoot-security-configurations
 ---
 
+<!-- English Revision: e8ac4972121d63b26da1bf288877df21407db98b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

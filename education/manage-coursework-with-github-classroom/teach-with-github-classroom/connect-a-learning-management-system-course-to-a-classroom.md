@@ -17,6 +17,10 @@ shortTitle: Connect an LMS course
 category:
   - Set up GitHub Classroom
 ---
+
+<!-- English Revision: 00303108a06a3593196384b10812255b1d8072a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About connecting an LMS to your classroom
 
 You can connect a learning management system (LMS) to {% data variables.product.prodname_classroom %} and import a roster of student identifiers from the LMS.

@@ -10,6 +10,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 0f70e7fd76b0d7db262f9add969257856e3bfcd2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > This feature is currently in {% data variables.release-phases.public_preview %} and is subject to change.
 

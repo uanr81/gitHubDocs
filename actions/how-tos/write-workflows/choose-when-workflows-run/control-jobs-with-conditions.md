@@ -15,6 +15,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: cf474fc9cd40ee401255fce7935e62b9050f5f65 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use the `jobs.<job_id>.if` conditional to prevent a job from running unless a condition is met. {% data reusables.actions.if-supported-contexts %}
 
 ### Example: Only run job for a specific repository

@@ -16,3 +16,7 @@ redirect_from:
   - /code-security/how-tos/scan-code-for-vulnerabilities/troubleshooting/troubleshooting-codeql-for-vs-code
 ---
 
+<!-- English Revision: 1c551b1fe858e46879c564a2827d187b53cd2d17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

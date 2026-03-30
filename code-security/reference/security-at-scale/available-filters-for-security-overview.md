@@ -15,6 +15,10 @@ redirect_from:
   - /code-security/reference/security-alert-management
 ---
 
+<!-- English Revision: 1e38cab94c27d4234402d684d3643b646a011b80 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article lists all available filters (qualifiers) for security overview. The available filters vary depending on the specific view and whether you are viewing data at the enterprise or organization level.
 
 For information about how to apply filters, see [AUTOTITLE](/code-security/how-tos/manage-security-alerts/remediate-alerts-at-scale/filtering-alerts-in-security-overview).

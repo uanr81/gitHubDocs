@@ -17,6 +17,10 @@ category:
   - Manage members
 ---
 
+<!-- English Revision: 31f15b4848bc4fdeb6ac4ceb7875246282d71eff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## 1. Understand the effects of removing a member
 
 When you remove members from an organization:

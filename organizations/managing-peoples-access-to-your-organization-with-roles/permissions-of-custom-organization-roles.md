@@ -12,6 +12,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 7b226864bb31bb5685e9f9d444b8aaf8b5bb4b58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.custom-org-roles-intro %}
 
 You can create and assign custom organization roles in your organization's settings. You can also manage custom roles using the REST API. See [AUTOTITLE](/organizations/managing-peoples-access-to-your-organization-with-roles/managing-custom-organization-roles).

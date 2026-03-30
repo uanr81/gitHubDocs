@@ -15,6 +15,10 @@ versions:
 shortTitle: Apache Maven registry
 ---
 
+<!-- English Revision: b85842c103581f1a843755dd94cd1c6b1cd9dedd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE] The Apache Maven registry is not available for {% data variables.enterprise.data_residency %}.

@@ -12,6 +12,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: f8a315025b3f064933e1997918b9485a1a432335 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}
 
 By default, organization members have write access to their organization's {% data variables.projects.projects_v1_boards %} unless organization owners or {% data variables.projects.projects_v1_board %} admins set different permissions for specific {% data variables.projects.projects_v1_boards %}.

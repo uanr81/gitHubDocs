@@ -11,6 +11,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: fc1f9e4b122d44ac31c74ed29523a31ab9ab3aef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% vscode %}
 
 ## About code suggestions in {% data variables.product.prodname_vscode %}

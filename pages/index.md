@@ -32,3 +32,7 @@ children:
   - /setting-up-a-github-pages-site-with-jekyll
   - /configuring-a-custom-domain-for-your-github-pages-site
 ---
+
+<!-- English Revision: 0077819f03b9e9eaae98a9720e7fe3dd532b70ad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -14,6 +14,10 @@ redirect_from:
   - /copilot/tutorials/optimize-reviews-with-copilot
 ---
 
+<!-- English Revision: 7c683016377c7a9b69b1bc0190671fa71879be3e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Code reviews are more efficient when you spend less time on minor implementation details, such as naming and style conventions, and instead focus your effort on higher level design, problem solving, and functionality that meets user needs. 

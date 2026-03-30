@@ -11,6 +11,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: dd7b3e47ab5be5c8c7b8f3f6d0e44e7b8218e1db $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Use of models in {% data variables.product.github %}
 
 The information in this article is for the direct use of {% data variables.product.prodname_github_models %}.

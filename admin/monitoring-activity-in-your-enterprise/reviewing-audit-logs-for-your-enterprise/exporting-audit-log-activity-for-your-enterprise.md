@@ -10,6 +10,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 3cea49a85ad9481c7c57040fd6eb12c337e15202 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About exports of audit log and Git events data
 
 You can export the audit log by downloading a JSON or CSV file from your enterprise on {% data variables.product.github %}. When you export audit log events, you can query by one or more of these supported qualifiers to filter for specific log events to export. See [AUTOTITLE](/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/searching-the-audit-log-for-your-enterprise#search-based-on-the-action-performed).

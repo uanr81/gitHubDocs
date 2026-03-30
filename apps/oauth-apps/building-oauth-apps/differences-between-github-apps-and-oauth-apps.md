@@ -18,6 +18,10 @@ category:
   - Understand GitHub Apps
 ---
 
+<!-- English Revision: 0c1b1271b4dac401645120f98dfa63a271d40139 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_apps %} and {% data variables.product.prodname_oauth_apps %}
 
 In general, {% data variables.product.prodname_github_apps %} are preferred over {% data variables.product.prodname_oauth_apps %}. {% data variables.product.prodname_github_apps %} use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived tokens. These properties can harden the security of your app by limiting the damage that could be done if your app's credentials were leaked.

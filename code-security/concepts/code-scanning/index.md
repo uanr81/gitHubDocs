@@ -23,3 +23,7 @@ children:
   - /pull-request-alert-metrics
   - /repository-properties
 ---
+
+<!-- English Revision: 4da08b05524c21c20f917936d8c266a1ddf0eadb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

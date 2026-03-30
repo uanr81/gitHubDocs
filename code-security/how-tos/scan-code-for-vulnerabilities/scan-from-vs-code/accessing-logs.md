@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 5a93e7f9c8a4fb8c3a44b4225a6beca045984c3f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 1. In {% data variables.product.prodname_vscode %}, open the "Output" window.
 
 1. Use the dropdown to select the log view you need. For example, "{% data variables.product.prodname_codeql %} Extension Log".

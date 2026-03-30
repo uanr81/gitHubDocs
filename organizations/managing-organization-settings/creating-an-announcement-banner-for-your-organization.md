@@ -10,6 +10,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: 58697c1d97832925303e75a33da3fcd1b1247c1b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE]

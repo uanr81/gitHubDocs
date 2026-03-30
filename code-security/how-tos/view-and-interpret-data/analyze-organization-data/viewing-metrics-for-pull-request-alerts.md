@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/security-overview/viewing-metrics-for-pull-request-alerts
 ---
 
+<!-- English Revision: aab55c6e02b04cb0d29969d28611505ab2a0d114 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing {% data variables.product.prodname_codeql %} pull request alerts metrics for an organization
 
 {% data reusables.organizations.navigate-to-org %}

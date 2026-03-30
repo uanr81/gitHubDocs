@@ -12,6 +12,10 @@ versions:
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 9b2ba15688f960158931af8ecfc09001a898ea48 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When running remote Git commands or SSH, your connection might time out:
 
 ```shell

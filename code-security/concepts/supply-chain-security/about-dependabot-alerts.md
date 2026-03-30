@@ -17,6 +17,10 @@ shortTitle: Dependabot alerts
 contentType: concepts
 ---
 
+<!-- English Revision: 7e1d6e463e39831d794a85609a491ee10594d064 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Software often relies on packages from various sources, creating dependency relationships that can unknowingly introduce security vulnerabilities. When your code depends on packages with known security vulnerabilities, you become a target for attackers seeking to exploit your system—potentially gaining access to your code, data, customers, or contributors. {% data variables.product.prodname_dependabot_alerts %} notify you about vulnerable dependencies so you can upgrade to secure versions and protect your project.
 
 ## When {% data variables.product.prodname_dependabot %} sends alerts

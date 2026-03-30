@@ -11,6 +11,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 21a7004f703d838e8ec2c6a8f89e8e3164f7b618 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Message: "Need admin approval"
 
 This message is displayed if the user account you used to sign into Azure does not have adequate permissions to install the {% data variables.product.github %} Subscription Permission Validation app (SPV app). {% data variables.product.github %} uses the SPV app during the connection process to get a list of available subscriptions from active directory.

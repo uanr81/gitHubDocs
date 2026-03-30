@@ -10,6 +10,10 @@ redirect_from:
   - /github-models/github-models-at-scale/set-up-custom-model-integration-models-byok
 ---
 
+<!-- English Revision: 1f40aaafe8ced31c92ff908809a55a945420f62b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.byok-preview-note %}
 >
 > Model support is currently limited to OpenAI and AzureAI.

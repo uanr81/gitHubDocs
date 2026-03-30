@@ -9,6 +9,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3488e6ab88f96a2f77f66da79a549de5767ecbd4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enforcing immutable releases for your repository
 
 {% data reusables.repositories.navigate-to-repo %}

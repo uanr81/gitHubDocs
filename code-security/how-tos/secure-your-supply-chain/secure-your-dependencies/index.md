@@ -20,3 +20,7 @@ children:
   - /verifying-the-integrity-of-a-release
 ---
 
+<!-- English Revision: b400450387518c62b0fa9f0f4b72cbc3b2adea4e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

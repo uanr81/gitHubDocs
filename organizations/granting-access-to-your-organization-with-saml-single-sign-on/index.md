@@ -12,3 +12,7 @@ children:
   - /about-two-factor-authentication-and-saml-single-sign-on
 shortTitle: Grant access with SAML
 ---
+
+<!-- English Revision: b4cd203903a70d3ee60968bc5d4d59a2bdc1efbe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

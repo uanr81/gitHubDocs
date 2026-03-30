@@ -10,6 +10,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: e20c1cc4cb752162d3e8b6f39f6fbcd19f2f2576 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Understanding the risk of script injections
 
 When creating workflows, [custom actions](/actions/creating-actions/about-custom-actions), and [composite actions](/actions/creating-actions/creating-a-composite-action), you should always consider whether your code might execute untrusted input from attackers. This can occur when an attacker adds malicious commands and scripts to a context. When your workflow runs, those strings might be interpreted as code which is then executed on the runner.

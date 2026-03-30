@@ -12,6 +12,10 @@ category:
   - Triage and organize issues
 ---
 
+<!-- English Revision: a88c04b63e0fd77720b0c99c9ea992677a073afe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.issues.issue-fields-public-preview-note %}
 
 Issue fields let you add structured metadata to issues across your organization. Instead of relying on labels or free-text workarounds, you can create fields like priority, effort, impact, or any custom category your team needs. Fields are defined at the organization level and apply across all repositories in your organization.

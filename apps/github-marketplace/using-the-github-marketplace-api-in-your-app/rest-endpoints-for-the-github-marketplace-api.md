@@ -16,6 +16,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: bb6fa81378e07e14c1f45b4f575a4659bf594a0a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Here are some useful endpoints available for Marketplace listings:

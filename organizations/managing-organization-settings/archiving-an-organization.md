@@ -11,6 +11,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 898326180b3935e4a56078b7b084e458f835d935 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt or ghec %}
 
 > [!NOTE]

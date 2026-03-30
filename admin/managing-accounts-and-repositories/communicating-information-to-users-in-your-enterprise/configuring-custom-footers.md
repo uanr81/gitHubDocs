@@ -13,6 +13,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: a3b2e8ebb685b393b43610f56cf81bd1cd941d8c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About custom footers for your enterprise
 
 You can configure the web UI for your enterprise to display a custom footer with up to five additional links. The custom footer appears above the default {% data variables.product.prodname_dotcom %} footer{% ifversion ghes %}, to all users and on all pages of {% data variables.location.product_location_enterprise %}{% elsif ghec %} to all enterprise members and collaborators, on all repository and organization pages for repositories and organizations that belong to the enterprise{% endif %}.

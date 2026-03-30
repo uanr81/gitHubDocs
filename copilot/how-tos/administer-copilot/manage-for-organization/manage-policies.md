@@ -28,6 +28,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: f2541c92777bd2f90b9f7479189a42fde6712c7a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.copilot-policy-ent-overrides-org %}
 
 ## Enabling {% data variables.product.prodname_copilot_short %} features and models in your organization

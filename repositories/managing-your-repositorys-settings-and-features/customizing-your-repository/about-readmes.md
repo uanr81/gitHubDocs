@@ -15,6 +15,10 @@ versions:
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: dccaca0601caad468901177107e308801f9bb89a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About READMEs
 
 {% data reusables.repositories.about-READMEs %}

@@ -12,6 +12,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: a7cb157b004a9603eda7cb9e4057f4c773ce5724 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 If you {% ifversion ghec %}use {% data variables.product.prodname_emus %}{% else %}have enabled SCIM for {% data variables.location.product_location %}{% endif %}, you will use SCIM to:

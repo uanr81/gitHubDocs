@@ -17,6 +17,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: 285de7126bda265491f096e218e36406c629578b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 {% data variables.product.prodname_dotcom %} will display your profile README on your profile page if all of the following are true.

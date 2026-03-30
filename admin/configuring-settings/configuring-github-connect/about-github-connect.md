@@ -10,6 +10,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 2884af6c784a0145d2f6dc2618ffbdbeb156befb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_github_connect %} allows {% data variables.location.product_location %} to connect to your enterprise on {% data variables.product.prodname_ghe_cloud %} in limited ways.
 
 After you enable {% data variables.product.prodname_github_connect %}, you can choose which features to enable. For example, you can:

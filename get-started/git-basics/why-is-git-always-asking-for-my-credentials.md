@@ -16,6 +16,10 @@ shortTitle: Repeated credential prompts
 category:
   - Set up Git
 ---
+
+<!-- English Revision: eda5afebb126f3d0f6db6085096b0b19560e6d52 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Using an HTTPS remote URL has some advantages compared with using SSH. It's easier to set up than SSH, and usually works through strict firewalls and proxies. However, it also prompts you to enter your {% data variables.product.github %} credentials every time you pull or push a repository.
 
 {% data reusables.user-settings.password-authentication-deprecation %}

@@ -13,6 +13,10 @@ shortTitle: With multiple authors
 category:
   - Commit changes
 ---
+
+<!-- English Revision: af1828d926b695e3674a55fd600faf895bfc6058 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Required co-author information
 
 Before you can add a co-author to a commit, you must know the appropriate email to use for each co-author. For the co-author's commit to count as a contribution, you must use the email associated with their account on {% data variables.location.product_location %}.

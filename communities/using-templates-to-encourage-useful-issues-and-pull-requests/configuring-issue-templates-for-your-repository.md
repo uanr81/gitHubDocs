@@ -14,6 +14,10 @@ category:
   - Create issue and pull request templates
 ---
 
+<!-- English Revision: a7cf9b27db869518e9fd9323662c2d4be08b4f6c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.default-issue-templates %}
 
 ## Creating issue templates

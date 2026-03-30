@@ -16,6 +16,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: 144ff9944ee3cfacafcbc919861bcdf215f27b91 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_dependabot %} repository access
 
 You can list repositories that {% data variables.product.prodname_dependabot %} already has access to and set a default repository access level for {% data variables.product.prodname_dependabot %}.

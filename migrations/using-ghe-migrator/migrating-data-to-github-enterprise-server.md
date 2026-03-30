@@ -24,6 +24,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 08ed13056ae2b302a29f44d455339bdf40dd73ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Preparing the migrated data
 
 1. Using the [`scp`](https://acloudguru.com/blog/engineering/ssh-and-scp-howto-tips-tricks#scp) command, copy the migration archive generated from your source instance or organization to your {% data variables.product.prodname_ghe_server %} target:

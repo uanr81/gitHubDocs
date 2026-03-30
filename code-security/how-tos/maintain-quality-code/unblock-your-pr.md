@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/how-tos/unblock-your-pr
 ---
 
+<!-- English Revision: 4f94b95f48b8bf3220bce01280da99717d61b74a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Understanding why your pull request is blocked

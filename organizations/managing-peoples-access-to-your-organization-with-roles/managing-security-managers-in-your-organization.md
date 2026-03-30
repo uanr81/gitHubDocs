@@ -11,6 +11,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 912cdbb1f467dd847d5e22a1ed8a2c20f2fcc1b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.security-manager-beta-note %}
 
 {% data reusables.organizations.about-security-managers %}

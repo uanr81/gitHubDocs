@@ -23,4 +23,8 @@ children:
 shortTitle: Manage SAML single sign-on
 ---
 
+<!-- English Revision: 2017c1831b9f15eb5c6b8882923c07e58bbb9998 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.saml.ghec-only %}

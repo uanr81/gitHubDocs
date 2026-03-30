@@ -26,6 +26,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: c16ff42b73d309cc7d368503f9364156c9d41f26 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This tutorial leads you through how to use the `GITHUB_TOKEN` for authentication in {% data variables.product.prodname_actions %} workflows, including examples for passing the token to actions, making API requests, and configuring permissions for secure automation.
 
 For reference information, see [AUTOTITLE](/actions/reference/workflow-syntax-for-github-actions#permissions).

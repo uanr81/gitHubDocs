@@ -17,3 +17,7 @@ children:
   - /building-a-cli-with-a-github-app
   - /building-ci-checks-with-a-github-app
 ---
+
+<!-- English Revision: 0e96e2e3f0164e8d3ccf9cdf77f38f5237af6e7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

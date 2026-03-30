@@ -6,6 +6,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 451bb43aef06a1553a6acad4e131aa73d8a5c936 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable search-replace -->
 
 > [!NOTE]

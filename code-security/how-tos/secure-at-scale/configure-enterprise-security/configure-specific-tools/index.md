@@ -16,3 +16,7 @@ children:
   - /configuring-dependabot-to-work-with-limited-internet-access
   - /setting-dependabot-to-run-on-github-hosted-runners-using-vnet
 ---
+
+<!-- English Revision: e19955e7173be5a87e1d92db7c678a1aaf500353 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-queries/javascript-queries
 ---
 
+<!-- English Revision: 5a2ebfb36a88e9321be2974f9e518dc962923db2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_code_quality_short %} uses the following {% data variables.product.prodname_codeql %} queries to analyze JavaScript code and detect code quality issues on:
 
 * Your **default branch**, with results shown on the repository's "{% data variables.code-quality.all_findings %}" dashboard

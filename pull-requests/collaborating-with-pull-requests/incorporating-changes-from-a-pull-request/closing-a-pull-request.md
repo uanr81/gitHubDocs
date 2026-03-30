@@ -14,6 +14,10 @@ category:
   - Merge and close pull requests
 ---
 
+<!-- English Revision: 5cfb6a8906300aa667ac74baf7d863c5b2319a62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > If you opened a pull request with the wrong base branch, rather than closing it out and opening a new one, you can instead change the base branch. For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-base-branch-of-a-pull-request).
 

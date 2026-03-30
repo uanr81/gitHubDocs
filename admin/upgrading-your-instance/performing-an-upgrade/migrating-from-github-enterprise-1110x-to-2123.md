@@ -22,6 +22,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: fa8a2ab362a515450aa4cff22484fe4467e6638d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data variables.product.prodname_ghe_server %} 11.10 is an unsupported release from 2014. For a list of supported releases, see [AUTOTITLE](/admin/all-releases).
 

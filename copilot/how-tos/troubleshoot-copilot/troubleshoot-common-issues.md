@@ -17,6 +17,10 @@ category:
   - Troubleshooting Copilot
 ---
 
+<!-- English Revision: 4a9c1afc8b537a660c6d95fab744c18d0c9126cc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 For questions about the general use of {% data variables.product.prodname_copilot %}, product impact, human oversight, and privacy, see the comprehensive list of [{% data variables.product.prodname_copilot %} FAQs](https://github.com/features/copilot#:~:text=Frequently%20asked%C2%A0questions).
 

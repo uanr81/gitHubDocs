@@ -18,6 +18,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 63e20f70231cb8f5a9a8b29e0cbc68ef761922c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About email restrictions for your enterprise
 
 When you restrict email notifications, enterprise members can only use an email address in a verified or approved domain to receive email notifications about activity in organizations owned by your enterprise.

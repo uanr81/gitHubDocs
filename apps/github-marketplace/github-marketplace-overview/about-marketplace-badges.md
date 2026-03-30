@@ -13,6 +13,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 575eacd8b20c2f221a5493698f6185841142f2b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Certain apps on the {% data variables.product.prodname_marketplace %} have the {% octicon "verified" aria-label="The verified badge" %} badge and a tooltip that says "Publisher domain and email verified". This means that the app is owned by an organization that has:

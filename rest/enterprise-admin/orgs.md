@@ -10,6 +10,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 32163bf84291bd0c628b9dfaf2a7347d7cc71e63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization administration
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators. Normal users will receive a `404` response.

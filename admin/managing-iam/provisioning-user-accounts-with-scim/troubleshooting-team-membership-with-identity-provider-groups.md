@@ -15,6 +15,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 375a6669d7f0d4a14a58337c2009f8d681e0011a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## About management of team membership with IdP groups

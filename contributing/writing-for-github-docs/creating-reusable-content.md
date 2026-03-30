@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: b623950cd3a6a14537a114344b4d86740ca9c814 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reusables
 
 Reusables are long strings of reusable text, such as paragraphs or procedural lists, that can be referenced in multiple content files.

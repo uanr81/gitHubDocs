@@ -14,6 +14,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 19ff2e1210cb495ab941b7af77dfcda21c5cf458 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.emu-scim-note %}
 
 ## About team synchronization

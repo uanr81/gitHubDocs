@@ -17,6 +17,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 17554c46517c496c80837cc2628abc7da957578d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository visibility changes
 
 > [!NOTE]

@@ -10,6 +10,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 651b61428024b8055105079193c54e79f5c34875 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article contains reference information for how spending is assigned to cost centers. To create and manage cost centers, see [AUTOTITLE](/billing/how-tos/products/use-cost-centers).
 
 ## Overview

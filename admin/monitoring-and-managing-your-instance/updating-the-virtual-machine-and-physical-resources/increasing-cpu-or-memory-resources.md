@@ -15,6 +15,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: d9062fb08a0b693cc40639b9b9e0df018b10eb72 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About increasing CPU or memory resources
 
 You can accommodate more resource-intensive workloads on {% data variables.location.product_location %} by increasing the VM's CPU or memory resources.

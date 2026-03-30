@@ -16,6 +16,10 @@ category:
   - Use and manage runners
 ---
 
+<!-- English Revision: ad04709035583d9723d87ee3251f947d6b0efb56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can authenticate {% data variables.product.prodname_actions_runner_controller %} (ARC) to the {% data variables.product.prodname_dotcom %} API by using a {% data variables.product.prodname_github_app %} or by using a {% data variables.product.pat_v1 %}.
 
 > [!NOTE]

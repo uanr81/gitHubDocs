@@ -22,6 +22,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 92abe99f1b46f04e9968e5a9bc8cbf1278d35f91 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## About provisioning with Okta

@@ -14,6 +14,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: cad2b0499335bc1ec728555044d8ce1348cf12bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About rate limits
 
 You can check your current rate limit status at any time. For more information about rate limit rules, see [AUTOTITLE](/rest/overview/rate-limits-for-the-rest-api).

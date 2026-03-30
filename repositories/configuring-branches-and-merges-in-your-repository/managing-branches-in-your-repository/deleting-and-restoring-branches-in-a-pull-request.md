@@ -16,6 +16,10 @@ shortTitle: Delete & restore branches
 category:
   - Manage branches and protect code
 ---
+
+<!-- English Revision: 4224089d62e91d1d98690375f0bfe1fec900c380 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Deleting a branch used for a pull request
 
 You can delete a branch that is associated with a pull request if the pull request has been merged or closed and there are no other open pull requests referencing the branch. For information on closing branches that are not associated with pull requests, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository#deleting-a-branch).

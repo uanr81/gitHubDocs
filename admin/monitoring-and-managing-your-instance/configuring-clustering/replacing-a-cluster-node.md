@@ -15,6 +15,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 5c6b0e4e15c7a46fc1e4a1eb3ed1b160c39167de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About replacement of {% data variables.product.prodname_ghe_server %} cluster nodes
 
 You can replace a functional node in a {% data variables.product.prodname_ghe_server %} cluster, or you can replace a node that has failed unexpectedly.

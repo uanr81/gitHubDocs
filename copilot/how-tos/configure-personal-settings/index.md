@@ -13,3 +13,7 @@ redirect_from:
   - /copilot/how-tos/personal-settings
 contentType: how-tos
 ---
+
+<!-- English Revision: 9ba426b5283a01ce96663ec5e120f6387017f748 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

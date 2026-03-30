@@ -9,6 +9,10 @@ category:
   - Track assignment progress
 ---
 
+<!-- English Revision: ddbefd769c0fc0381e0791e2386a8011635e2627 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the assignment overview page
 
 Each assignment you create on {% data variables.product.prodname_classroom %} has an assignment overview page. The assignment overview page provides an overview of your assignment acceptances and student progress. You may see different summary information on an assignment overview page based on the configurations of your assignments.

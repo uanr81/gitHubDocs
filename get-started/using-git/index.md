@@ -27,3 +27,7 @@ children:
   - /dealing-with-special-characters-in-branch-and-tag-names
   - /troubleshooting-the-2-gb-push-limit
 ---
+
+<!-- English Revision: b3e0b86c6fd0c4990d293ba04560a472cea1b426 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

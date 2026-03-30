@@ -12,6 +12,10 @@ redirect_from:
   - /copilot/reference/acp-server
 ---
 
+<!-- English Revision: 5ab1eb525a112e61da8c06cae4e4c88f0e041770 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > ACP support in {% data variables.copilot.copilot_cli %} is in {% data variables.release-phases.public_preview %} and subject to change.
 

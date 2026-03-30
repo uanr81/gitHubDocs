@@ -16,6 +16,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: 494b78e3c6037a19b2bfd9ecb0a7e5438e889e67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from Bamboo with GitHub Actions Importer
 
 The instructions below will guide you through configuring your environment to use {% data variables.product.prodname_actions_importer %} to migrate Bamboo pipelines to {% data variables.product.prodname_actions %}.

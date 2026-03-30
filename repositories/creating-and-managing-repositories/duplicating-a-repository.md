@@ -13,6 +13,10 @@ versions:
 category:
   - Create and set up a repository
 ---
+
+<!-- English Revision: 8046d0114238d7f14fc88d14fb0666a48e5b60c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion fpt or ghec %}
 
 > [!NOTE]

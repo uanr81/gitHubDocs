@@ -42,3 +42,7 @@ redirect_from:
   - /desktop/contributing-and-collaborating-using-github-desktop
   - /desktop/installing-and-configuring-github-desktop
 ---
+
+<!-- English Revision: df36a2fd3b5f99928228955af5c53e820ae6557c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

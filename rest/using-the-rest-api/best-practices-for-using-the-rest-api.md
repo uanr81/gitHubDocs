@@ -15,6 +15,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 9009367f1705d02959a9ed84ef16f7445a796f6e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 > [!NOTE]

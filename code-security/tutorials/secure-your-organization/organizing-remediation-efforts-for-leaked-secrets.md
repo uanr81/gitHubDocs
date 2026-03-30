@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/securing-your-organization/understanding-your-organizations-exposure-to-leaked-secrets/organizing-remediation-efforts-for-leaked-secrets
 ---
 
+<!-- English Revision: 8e608cbb674fc0716c1b30013f08c104bf448ff1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 In this tutorial, you'll organize remediation efforts for leaked secrets. You'll learn how to:

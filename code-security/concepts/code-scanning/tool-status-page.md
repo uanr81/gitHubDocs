@@ -11,6 +11,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: a509e7f3b9cb491f85ad7fc0c60772e048df205f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 ## What is the {% data variables.code-scanning.tool_status_page %}?

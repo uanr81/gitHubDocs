@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: ec19ed93d3669c6076eaecdcc0d72ad23b72e8d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > This article explains the stages in the life of a codespace, from creation to deletion. If you have read the [AUTOTITLE](/codespaces/quickstart) article and you now want to start using {% data variables.product.prodname_github_codespaces %} for your own work, see the articles under [AUTOTITLE](/codespaces/developing-in-a-codespace).
 

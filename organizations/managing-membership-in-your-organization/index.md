@@ -19,4 +19,8 @@ children:
   - /can-i-create-accounts-for-people-in-my-organization
 shortTitle: Manage membership
 ---
+
+<!-- English Revision: 097ce18c4f35211fcba75e87b93104e6bcd82c01 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- else -->

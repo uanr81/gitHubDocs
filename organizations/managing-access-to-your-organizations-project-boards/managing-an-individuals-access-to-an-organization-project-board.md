@@ -13,6 +13,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: 6d0f6a765e541a6ec02d61e43b6eb2778f4466cf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project_boards_old %}
 
 > [!NOTE]

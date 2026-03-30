@@ -54,3 +54,7 @@ children:
   - /managing-or-restricting-github-models-for-your-organization
 shortTitle: Manage organization settings
 ---
+
+<!-- English Revision: 66882f9caf1575f61df9caba9fff7d59faec1296 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ shortTitle: Recover SSH key passphrase
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: c37b730796b64914f161106307f5d8879721891e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 If you [configured your SSH passphrase with the macOS keychain](/authentication/connecting-to-github-with-ssh/working-with-ssh-key-passphrases#saving-your-passphrase-in-the-keychain), you may be able to recover it.

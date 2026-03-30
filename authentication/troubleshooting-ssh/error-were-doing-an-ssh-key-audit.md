@@ -14,6 +14,10 @@ shortTitle: SSH key audit
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: e8d30eeca723a5a9b83baa2740199939b4e060a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When using an unverified key to perform Git operations, you will be prompted to perform an audit of your SSH keys.
 
 ```shell

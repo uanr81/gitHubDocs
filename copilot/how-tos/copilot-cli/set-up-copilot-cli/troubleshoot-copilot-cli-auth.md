@@ -9,6 +9,10 @@ category:
   - Configure Copilot CLI
 ---
 
+<!-- English Revision: a3f4d865cf9343a84fca7ea43cbd1151eb2cdcc7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Authentication errors
 
 If you encounter authentication errors, use the table below to identify the cause and resolution.

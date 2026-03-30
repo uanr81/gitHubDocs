@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 5cb81ac0e526b6d2f88e7b3ab5e50f5cc487bd74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Preparing to customize pull requests
 
 If you haven't yet configured a `dependabot.yml` file for your repository and you want to customize pull requests for security updates, you must first:

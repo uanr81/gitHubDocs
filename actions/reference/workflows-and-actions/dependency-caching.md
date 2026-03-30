@@ -21,6 +21,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 05e5631e09bf4c30729733bf46f7fed70d241b69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## `cache` action usage
 
 The [`cache` action](https://github.com/actions/cache) will attempt the following sequence when restoring a cache:

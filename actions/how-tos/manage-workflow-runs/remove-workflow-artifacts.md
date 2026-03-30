@@ -15,6 +15,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d0a17be1e23bb4d2139c1bb2a0af6c01cba7e01a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Deleting an artifact

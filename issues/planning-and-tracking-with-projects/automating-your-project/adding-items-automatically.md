@@ -9,6 +9,10 @@ contentType: tutorials
 category:
   - Automate your project
 ---
+
+<!-- English Revision: 5be8eedd51d3fb2216ab0143a02c594432dc6ce7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghes %}
 
 {% data reusables.projects.enable_enterprise_workflows %}

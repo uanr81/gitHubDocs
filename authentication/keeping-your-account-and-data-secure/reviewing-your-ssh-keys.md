@@ -14,6 +14,10 @@ versions:
 category:
   - Connect with SSH
 ---
+
+<!-- English Revision: 44f5fd950702faef3979923174c9c0da657e719c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can delete unauthorized (or possibly compromised) SSH keys to ensure that an attacker no longer has access to your repositories. You can also approve existing SSH keys that are valid.
 
 {% mac %}

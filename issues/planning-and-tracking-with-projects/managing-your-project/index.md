@@ -13,3 +13,7 @@ children:
   - /exporting-your-projects-data
 allowTitleToDifferFromFilename: true
 ---
+
+<!-- English Revision: 7a6b9ce92674a6f0a943d34fe4ad51accac04389 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -26,3 +26,7 @@ children:
   - /ignoring-files
   - /git-cheatsheet
 ---
+
+<!-- English Revision: af680899c2dad24b220336c80ac8be6ce49140a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

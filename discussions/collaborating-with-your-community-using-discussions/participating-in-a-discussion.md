@@ -9,6 +9,10 @@ versions:
 shortTitle: Participate in discussion
 ---
 
+<!-- English Revision: e42f622d8fcef6c3a15892298d18683d2e801432 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About participation in a discussion
 

@@ -15,6 +15,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 132294783fa9f4a54e8fd3ca0eb7dfce847503d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.secret-scanning.enterprise-enable-secret-scanning %}
 
 ## Detection of pattern pairs

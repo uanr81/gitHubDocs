@@ -20,6 +20,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: 9a87d1a2d6a3bac5826e943b8be8518cd61d93de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.user-settings.access_settings %}
 
 1. Under Jobs Profile, select **Available for hire**, then click **Save jobs profile**.

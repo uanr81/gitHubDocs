@@ -13,6 +13,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: fdc15562c01625c2b6f15ff488db029335288fd9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About exit codes
 
 The {% data variables.product.prodname_codeql_cli %} reports the status of each command it runs as an exit code.

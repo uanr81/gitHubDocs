@@ -16,6 +16,10 @@ category:
   - Track repository activity
 ---
 
+<!-- English Revision: 64b60918c0a025c30775be4252f672f04b96ab4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Pulse
 
 You can view an overview of a repository's activity through Pulse. Pulse includes a list of open and merged pull requests, open and closed issues, and a graph showing the commit activity for the top 15 users who committed to the default branch of the project in the selected [time period](/repositories/viewing-activity-and-data-for-your-repository/viewing-a-summary-of-repository-activity#filtering-by-time).

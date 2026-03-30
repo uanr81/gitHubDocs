@@ -10,6 +10,10 @@ category:
   - Participate in campus and community programs
 ---
 
+<!-- English Revision: 509ce022501209ddf5ad42daa12657f8faffe86e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Applying to the {% data variables.product.prodname_student_leader_program %} program
 
 To apply to the {% data variables.product.prodname_student_leader_program %} program, you must first submit an application form, then submit a video resume. Applications to the program open every July, and you’ll have a full month to apply.

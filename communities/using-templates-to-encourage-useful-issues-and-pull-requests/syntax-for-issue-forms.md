@@ -9,6 +9,10 @@ category:
   - Create issue and pull request templates
 ---
 
+<!-- English Revision: ca2c430c1583b1cee22486acd55bfbcfbe1a7ed3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.community.issue-forms-beta %}
 
 ## About YAML syntax for issue forms
@@ -62,6 +66,10 @@ An example of a Markdown issue template and a corresponding YAML issue form temp
 
 ```markdown copy
 ---
+
+<!-- English Revision: ca2c430c1583b1cee22486acd55bfbcfbe1a7ed3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: 🐞 Bug
 about: File a bug/issue
 title: '[BUG] <title>'
@@ -69,6 +77,10 @@ labels: Bug, Needs Triage
 assignees: ''
 
 ---
+
+<!-- English Revision: ca2c430c1583b1cee22486acd55bfbcfbe1a7ed3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% raw %}<{% endraw %}!--
 Note: Please search to see if an issue already exists for the bug you encountered.

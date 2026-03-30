@@ -22,6 +22,10 @@ shortTitle: Dependabot version updates
 contentType: concepts
 ---
 
+<!-- English Revision: e5a231408a5bb887f3e45ef96074dd6f302f179e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.enterprise-enable-dependabot %}
 
 ## About {% data variables.product.prodname_dependabot_version_updates %}

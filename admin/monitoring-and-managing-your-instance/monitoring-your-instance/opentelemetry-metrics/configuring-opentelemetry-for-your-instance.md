@@ -9,6 +9,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 7d76dd58077d014c0fddf06367604a1fc4bc51e7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.opentelemetry-migration %}
 
 {% ifversion ghes = 3.18 %}

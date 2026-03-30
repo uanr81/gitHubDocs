@@ -10,6 +10,10 @@ category:
   - Work with forks
 ---
 
+<!-- English Revision: 0830fe84ec9a7bc8a4197afa5dff837df6bf3c30 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes > 3.16 %}
 
 ## Converting a fork into a standalone repository

@@ -16,6 +16,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: 6ea0d73083a2ee3232742552b121a7044b99b5ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 For more information about cancelling as it relates to billing, see [AUTOTITLE](/apps/github-marketplace/selling-your-app-on-github-marketplace/billing-customers).

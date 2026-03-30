@@ -15,6 +15,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 60461bff00e880b6bf71b321fc95c41db3492afa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About rate limits for {% data variables.product.prodname_ghe_server %}
 
 To prevent excessive use of resources on {% data variables.location.product_location %} that could affect the instance's availability or performance for all users, you can configure rate limits. Rate limits are configurable for the {% data variables.product.prodname_enterprise_api %} and {% data variables.product.prodname_actions %}.

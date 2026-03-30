@@ -15,6 +15,10 @@ category:
   - Use and manage runners
 ---
 
+<!-- English Revision: 2a629405a1f18d506715392eb002d3784b94f567 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using WireGuard to create a network overlay
 
 {% data reusables.actions.private-networking-wireguard-intro %}

@@ -9,6 +9,10 @@ redirect_from:
   - /code-security/code-quality/reference/metrics-and-ratings
 ---
 
+<!-- English Revision: d12256f753a7627e6e2c426bd8f6a07d4bea37be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 This article provides definitions for the metrics and ratings used by {% data variables.product.prodname_code_quality_short %}.

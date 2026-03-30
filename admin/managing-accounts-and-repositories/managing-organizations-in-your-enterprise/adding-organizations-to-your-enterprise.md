@@ -16,6 +16,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 3f2e8bdf31a7a126a59362ad929df0eb2a30b13c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 There are three ways to add organizations to your enterprise.
 
 * **Create** a new organization in your enterprise.

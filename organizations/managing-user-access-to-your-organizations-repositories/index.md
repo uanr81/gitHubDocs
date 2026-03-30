@@ -16,3 +16,7 @@ children:
   - /managing-outside-collaborators
 shortTitle: Manage repository access
 ---
+
+<!-- English Revision: a642bb2e33d39f431534970e397c17535a27f150 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

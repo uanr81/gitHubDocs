@@ -3,6 +3,10 @@ title: GitHub Secret Scanning Partner Program Agreement
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: deed980ce4581f663add938f672efb3bc41323be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable search-replace -->
 
 **Effective Date:** March 17, 2026

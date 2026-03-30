@@ -35,6 +35,10 @@ category:
   - Troubleshoot a GitHub Pages site error
 ---
 
+<!-- English Revision: 675a3130ddaf053a16418ce698df802e0f2992f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting build errors
 
 If Jekyll encounters an error building your {% data variables.product.prodname_pages %} site locally or on {% data variables.product.github %}, you can use error messages to troubleshoot. For more information about error messages and how to view them, see [AUTOTITLE](/pages/setting-up-a-github-pages-site-with-jekyll/about-jekyll-build-errors-for-github-pages-sites).

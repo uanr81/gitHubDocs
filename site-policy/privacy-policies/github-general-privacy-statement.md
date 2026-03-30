@@ -14,6 +14,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 8481ed19ec5a3736ffd7ad3b243beb795cb60da2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable search-replace -->
 
 ## GitHub Privacy Statement

@@ -12,6 +12,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 65a5bdd940e0a68403f05b2d1f8aa2f5627f4107 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Rather than binary pass/fail build statuses, {% data variables.product.prodname_github_apps %} can report rich statuses, annotate lines of code with detailed information, and re-run tests. REST API to manage checks is available exclusively to your GitHub Apps.

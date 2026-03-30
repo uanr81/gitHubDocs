@@ -13,6 +13,10 @@ octicon: bug
 contentType: tutorials
 ---
 
+<!-- English Revision: 9ff587f38718523c235355bce63ce6bdcb617c87 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_chat_short %} can analyze test failures and help identify potential causes.
 
 ## Example scenario: Tests passing locally but failing in CI

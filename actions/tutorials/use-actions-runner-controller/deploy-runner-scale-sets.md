@@ -16,6 +16,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: ea5c128875e6ad99f3c83eb8ce4078f93fef9d08 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Deploying a runner scale set
 
 To deploy a runner scale set, you must have ARC up and running. For more information, see [AUTOTITLE](/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/quickstart-for-actions-runner-controller).

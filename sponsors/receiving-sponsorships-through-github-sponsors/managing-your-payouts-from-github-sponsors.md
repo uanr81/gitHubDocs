@@ -11,6 +11,10 @@ shortTitle: Manage payouts
 contentType: how-tos
 ---
 
+<!-- English Revision: c6df6935f28492217db53e4901a56b462b3ba317 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About payouts from {% data variables.product.prodname_sponsors %}
 
 You can view and manage your payouts from {% data variables.product.prodname_sponsors %}. For more information about payouts, see [AUTOTITLE](/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors#sponsorship-payouts).

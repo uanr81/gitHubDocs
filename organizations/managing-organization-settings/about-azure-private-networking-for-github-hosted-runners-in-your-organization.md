@@ -12,6 +12,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: c06abc117a8b7dfa15acf2029fc4c72b8b2550a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Azure private networking for {% data variables.product.company_short %}-hosted runners
 
 {% data reusables.actions.azure-vnet-network-configuration-intro %}

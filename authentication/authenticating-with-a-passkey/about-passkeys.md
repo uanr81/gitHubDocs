@@ -11,6 +11,10 @@ category:
   - Learn about authentication
 ---
 
+<!-- English Revision: b57446f9045634a505ff3fe66f7756db04eac4f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.passkeys.ghes-disable %}
 
 ## About passkeys

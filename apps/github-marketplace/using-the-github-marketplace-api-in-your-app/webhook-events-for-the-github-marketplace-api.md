@@ -16,6 +16,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: de9844882756b85bbdb261cd35565289a2b78444 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 For more information about the {% data variables.product.prodname_marketplace %} webhook payload, see [AUTOTITLE](/webhooks/webhook-events-and-payloads#marketplace_purchase).

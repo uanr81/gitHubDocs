@@ -9,6 +9,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 13ff6ddd9384ff0513a6b45321ebaad03b4726da $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can choose whether members can create deploy keys for repositories in your organization.
 
 By default, new organizations are configured to disallow the creation of deploy keys in repositories.

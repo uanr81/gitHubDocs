@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Scale your instance
 ---
+
+<!-- English Revision: 717b27aa3a7faab5420e00f72eebc1646a8db4c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.enterprise_installation.warning-on-upgrading-physical-resources %}
 
 As more users join {% data variables.location.product_location %}, you may need to resize your storage volume. Refer to the documentation for your virtualization platform for information on resizing storage.

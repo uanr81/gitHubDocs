@@ -14,6 +14,10 @@ category:
   - Get started with GitHub Actions
 ---
 
+<!-- English Revision: bce5a53d57caed65bb328fba5ae425f05323c639 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_marketplace %} offers both {% data variables.product.prodname_actions %} and {% data variables.product.prodname_github_apps %}, each of which can be valuable automation and workflow tools. Understanding the differences and the benefits of each option will allow you to select the best fit for your job.
 
 {% data variables.product.prodname_github_apps %}:

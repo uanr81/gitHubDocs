@@ -7,6 +7,10 @@ versions:
 shortTitle: Migrating global node IDs
 ---
 
+<!-- English Revision: 9b77bea720cf7a2df0fc66294275d0b84242b7e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Background
 
 The {% data variables.product.github %} GraphQL API currently supports two types of global node ID formats. The legacy format will be {% data variables.release-phases.closing_down %} and replaced with a new format. This guide shows you how to migrate to the new format, if necessary.

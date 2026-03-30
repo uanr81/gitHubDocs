@@ -21,6 +21,10 @@ category:
   - Participate in organizations
 ---
 
+<!-- English Revision: 50f5941b98cb5cf991400ca48c5d69bf04e2a90b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Only organization owners can see and change the account settings for an organization.
 

@@ -18,6 +18,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 76a8faf8e995a04b2c3a73c825d99b37836db544 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] This article lists events that may appear in the audit log for an **enterprise**. For the events that can appear in a user account's security log or the audit log for an organization, see [AUTOTITLE](/authentication/keeping-your-account-and-data-secure/security-log-events) and [AUTOTITLE](/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/audit-log-events-for-your-organization).
 
 {% ifversion ghec %}

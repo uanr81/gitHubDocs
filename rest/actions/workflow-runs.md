@@ -14,6 +14,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 9ef11019b7972217fb3caf2658f09ddef6566d4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workflow runs in {% data variables.product.prodname_actions %}
 
 You can use the REST API to view, re-run, cancel, and view logs for workflow runs in {% data variables.product.prodname_actions %}. {% data reusables.actions.about-workflow-runs %} For more information, see [AUTOTITLE](/actions/managing-workflow-runs).

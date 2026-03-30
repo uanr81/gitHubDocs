@@ -11,3 +11,7 @@ children:
   - /deploy-from-cli
 contentType: tutorials
 ---
+
+<!-- English Revision: b0940c2345abd808f1e09330114838d0207f4f7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

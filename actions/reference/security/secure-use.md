@@ -21,6 +21,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 27e343b65c64fec7acf82b005619a6f95961ffe5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Find information about security best practices when you are writing workflows and using {% data variables.product.prodname_actions %} security features.
 
 ## Writing workflows

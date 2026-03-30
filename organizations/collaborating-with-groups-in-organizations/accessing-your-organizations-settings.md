@@ -18,6 +18,10 @@ shortTitle: Access organization settings
 category:
   - Set up your organization
 ---
+
+<!-- English Revision: 2e70def8d116c23fe8a520c461a3102ee914c3ad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion fpt or ghec %}
 
 > [!TIP]

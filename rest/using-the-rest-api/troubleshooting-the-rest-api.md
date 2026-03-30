@@ -14,6 +14,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 6d9a8c4a68b96a5cb7169fa7c05810d4487894fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Rate limit errors
 
 {% data variables.product.company_short %} enforces rate limits to ensure that the API stays available for all users. For more information, see [AUTOTITLE](/rest/overview/rate-limits-for-the-rest-api).
@@ -127,6 +131,10 @@ If your request could not be processed, you may receive a `422 Unprocessable Ent
 
 Code | Description
 -----------|-----------|
+
+<!-- English Revision: 6d9a8c4a68b96a5cb7169fa7c05810d4487894fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `missing` | A resource does not exist.
 `missing_field` | A parameter that was required was not specified. Review the documentation for the endpoint to see what parameters are required.
 `invalid` | The formatting of a parameter is invalid. Review the endpoint documentation for more specific information.

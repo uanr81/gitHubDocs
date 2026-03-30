@@ -12,3 +12,7 @@ children:
   - /getting-started-with-github-enterprise-cloud
   - /getting-started-with-github-enterprise-server
 ---
+
+<!-- English Revision: 109f71479e8e336cb00606574ab2625cc5ccfa8f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

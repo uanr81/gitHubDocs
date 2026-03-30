@@ -11,6 +11,10 @@ category:
   - Learn about Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 4924e525038f01fc69d77e1e018ed5a4fcd79e44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.copilot_cli_short %} is a terminal-based AI agent that can answer questions, plan work, and complete tasks on your behalf. It’s designed to be highly extensible, and there are various ways in which you can customize its behavior and extend its capabilities.

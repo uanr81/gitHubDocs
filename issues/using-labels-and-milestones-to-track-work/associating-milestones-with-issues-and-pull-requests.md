@@ -13,6 +13,10 @@ shortTitle: Add to milestones
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: b5f85bebfa483cd2cb2720b785e53116d3379b4b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-issue-pr %}
 1. Select the checkbox next to the items you want associated with a milestone.

@@ -17,3 +17,7 @@ redirect_from:
   - /copilot/how-tos/administer/manage-for-enterprise
 contentType: how-tos
 ---
+
+<!-- English Revision: 2415a5744398c830e45dd7983586ad38c104aaec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

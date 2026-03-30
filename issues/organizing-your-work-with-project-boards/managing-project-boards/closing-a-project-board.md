@@ -12,6 +12,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Use project boards (classic)
 ---
+
+<!-- English Revision: 68904e97aab12364f7d9cffd3887b3c8cbb5ed90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.projects.project_boards_old %}
 
 When you close a {% data variables.projects.projects_v1_board %}, any configured workflow automation will pause by default.

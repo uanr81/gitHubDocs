@@ -11,6 +11,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 81c451e2daeef3a899211e856f8808efe1fadde2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt or ghec %}
 
 ## How {% data variables.product.github %} stores secrets

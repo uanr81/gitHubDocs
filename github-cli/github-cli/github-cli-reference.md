@@ -8,6 +8,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: f477ab98b6bd97af1d95b9b96494fc85b055933c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To view all top-level {% data variables.product.prodname_cli %} commands, enter `gh` without arguments.
 
 ```shell

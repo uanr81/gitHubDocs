@@ -14,6 +14,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 38e041089da04a3079abe12acdb3974cff0e9f88 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workflows in {% data variables.product.prodname_actions %}
 
 You can use the REST API to view workflows for a repository in {% data variables.product.prodname_actions %}. {% data reusables.actions.about-workflows %} For more information, see [AUTOTITLE](/actions/using-workflows/about-workflows) in the {% data variables.product.prodname_actions %} documentation.

@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/dependabot/dependabot-version-updates/customizing-dependabot-prs
 ---
 
+<!-- English Revision: b597d834fc5d3c68f1b02a346e3a47ba36033335 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 There are various ways to customize your {% data variables.product.prodname_dependabot %} pull requests so that they better suit your own internal processes.
 
 For example, to integrate {% data variables.product.prodname_dependabot %}'s pull requests into your CI/CD pipelines, it can apply **custom labels** to pull requests, which you can then use to trigger action workflows.

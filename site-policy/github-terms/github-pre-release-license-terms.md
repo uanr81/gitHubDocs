@@ -9,6 +9,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 13d0f974287e1a6a274f5b2fb6bd48ebd595d0c5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## GitHub Pre-release License Terms
 
 These terms apply to the pre-release software made available to you by GitHub. To the extent there is a conflict between these terms and any other Agreement you have with us, these terms govern.

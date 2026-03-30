@@ -10,6 +10,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: 50caec3833d7ebcfa7fee5de224296bb6ef418c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing issues in Teams
 
 With the {% data variables.product.github %} integration in Microsoft Teams, you can comment on, close, and reopen issues directly from Teams. You must be signed in to {% data variables.product.github %} in Teams and have the necessary permissions to manage issues in the relevant repository.

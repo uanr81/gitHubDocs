@@ -12,3 +12,7 @@ children:
   - /setting-up-your-repository
 ---
 
+<!-- English Revision: 0e2c2f903f85dcaf421d529548883a3a3b6dfcea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

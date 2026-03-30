@@ -16,6 +16,10 @@ octicon: beaker
 contentType: tutorials
 ---
 
+<!-- English Revision: 73a1c07953ae7b7ca1de7094b7af8f6d389567f2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 A good suite of unit tests is critical to the success of any project. However, writing these tests can be time-consuming and are often neglected. {% data variables.copilot.copilot_chat_short %} can help generate these tests for you.
 
 ## Example scenario

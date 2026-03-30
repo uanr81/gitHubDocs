@@ -19,6 +19,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: a20e9d59aaf638032b4445c5cee4ce1315f6a7e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organization and repository settings include the ability to exclude content from being used by {% data variables.product.prodname_copilot %}. You can review any changes that are made to these content exclusion settings.
 
 ## Reviewing changes in your repository

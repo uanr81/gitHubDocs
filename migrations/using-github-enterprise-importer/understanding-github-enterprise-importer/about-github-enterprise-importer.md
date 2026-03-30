@@ -22,6 +22,10 @@ category:
   - Understand enterprise migration tools
 ---
 
+<!-- English Revision: bb76258e855834807b2d27fdf6c9708e6b172d5c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_importer_proper_name %}
 
 {% data variables.product.prodname_importer_proper_name %} is a highly customizable migration tool designed to help you move your enterprise to {% data variables.product.prodname_ghe_cloud %}.

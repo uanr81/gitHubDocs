@@ -15,6 +15,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 6eec6fa24a58e727e6f064a02bec0ca4d4280661 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About disabled authentication for {% data variables.product.prodname_emus %}
 
 After you disable SAML or OIDC authentication for your enterprise, the following effects apply:

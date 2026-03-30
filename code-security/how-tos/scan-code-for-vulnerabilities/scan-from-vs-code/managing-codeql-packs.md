@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 0efb580365d8c7a0778ffddc9f530f16abeb6b00 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Downloading {% data variables.product.prodname_codeql %} query packs
 
 1. In {% data variables.product.prodname_vscode_shortname %}, open the {% data variables.product.prodname_vscode_command_palette_shortname %} and run **{% data variables.product.prodname_codeql %}: Download Packs**.

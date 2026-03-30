@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: f2416cd945a0005225e6cc27e784410e1530fa41 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authentication as a {% data variables.product.prodname_github_app %} installation
 
 Once your {% data variables.product.prodname_github_app %} is installed on an account, you can make it authenticate as an app installation for API requests. This allows the app to access resources owned by that installation, as long as the app was granted the necessary repository access and permissions. API requests made by an app installation are attributed to the app. For more information about installing GitHub Apps, see [Installing GitHub Apps](/developers/apps/managing-github-apps/installing-github-apps).

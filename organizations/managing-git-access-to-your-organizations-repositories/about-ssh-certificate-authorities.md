@@ -12,6 +12,10 @@ category:
   - Manage authentication methods
 ---
 
+<!-- English Revision: e7c75a54059b48bd7ce6936affcc0abe6d5c2072 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SSH certificate authorities
 
 An SSH certificate is a mechanism for one SSH key to sign another SSH key. If you use an SSH certificate authority (CA) to provide your organization members and outside collaborators with signed SSH certificates, you can add the CA to your enterprise account or organization to allow these organization contributors to use their certificates to access organization resources.

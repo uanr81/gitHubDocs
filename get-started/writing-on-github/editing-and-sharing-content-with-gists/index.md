@@ -17,3 +17,7 @@ children:
   - /moderating-gist-comments
 shortTitle: Share content with gists
 ---
+
+<!-- English Revision: 248b788a8cab8384e2c8266647845cea8a8646df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -8,6 +8,10 @@ allowTitleToDifferFromFilename: true
 contentType: concepts
 ---
 
+<!-- English Revision: 22ca5491ede5aa5f6b1548bf030a79a3f99087c7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_actions %} for enterprises
 
 {% data reusables.actions.about-actions-for-enterprises %}

@@ -13,6 +13,10 @@ category:
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 95b4cb8bd426f2ca5d355520862675e204b96c7f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The following are example schemas for the user-level and enterprise-level data returned by the {% data variables.product.prodname_copilot_short %} usage metrics endpoints. The actual data returned may vary based on the specific metrics being tracked and the level of aggregation. You can use these examples as a reference for understanding the structure of the data and how to interpret the various fields and metrics included in the API response.
 
 ## User-level schema example

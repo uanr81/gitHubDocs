@@ -9,6 +9,10 @@ contentType: reference
 shortTitle: Code scanning logs
 ---
 
+<!-- English Revision: 521c676552297cf3f6d0f354b956cb1440c2cc5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The log and diagnostic information available to you depends on the method you use for {% data variables.product.prodname_code_scanning %} in your repository. You can check the type of {% data variables.product.prodname_code_scanning %} you're using in the **Security** tab of your repository, by using the **Tool** drop-down menu in the alert list. To access this page, see [AUTOTITLE](/code-security/code-scanning/managing-code-scanning-alerts/assessing-code-scanning-alerts-for-your-repository#viewing-the-alerts-for-a-repository).
 
 ## Logs on {% data variables.product.github %}

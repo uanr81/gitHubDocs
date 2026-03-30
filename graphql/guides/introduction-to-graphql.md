@@ -10,6 +10,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 772f263b4b2dbe8601e38dd52250dfeb44c6fbd7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## GraphQL terminology
 
 The GitHub GraphQL API represents an architectural and conceptual shift from the GitHub REST API. You will likely encounter some new terminology in the GraphQL API [reference docs](/graphql).

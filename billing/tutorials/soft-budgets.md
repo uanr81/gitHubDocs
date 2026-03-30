@@ -14,6 +14,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 25e6ca683ce562779bfaa050191a7d9385dd71cf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About soft budgets
 
 Soft budgets set spending targets without enforcing limits. When spending exceeds the budget, billing managers and enterprise owners receive email notifications, but usage continues uninterrupted.

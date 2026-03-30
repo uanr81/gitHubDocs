@@ -15,6 +15,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 8568178b8209737f007b9e55a0f2dbb72898a0f0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.copilot_code-review_short %} reviews code written in any language, and provides feedback. It reviews your code from multiple angles to identify issues and suggest fixes. You can apply suggested changes with a couple of clicks.

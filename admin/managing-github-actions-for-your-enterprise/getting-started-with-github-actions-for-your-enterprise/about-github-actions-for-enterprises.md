@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: bde99019e36800da962cc80d6601131aca1bf150 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About {% data variables.product.prodname_actions %} for enterprises
 

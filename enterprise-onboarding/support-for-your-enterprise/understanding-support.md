@@ -8,6 +8,10 @@ allowTitleToDifferFromFilename: true
 contentType: concepts
 ---
 
+<!-- English Revision: d846202d05334d00b7dc45cfe3576245b09355ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.contact.github_support %}
 
 Standard {% data variables.contact.github_support %} is provided as part of your {% data variables.product.prodname_enterprise %} subscription and offers a comprehensive set of support and management features tailored for large businesses and teams. See [AUTOTITLE](/support/learning-about-github-support/about-github-support).

@@ -13,6 +13,10 @@ versions:
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: c7ca82ce1e2969b6f1cfba9a2f2ef11e1866717b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you install {% data variables.product.prodname_desktop %}, {% data variables.large_files.product_name_long %} ({% data variables.large_files.product_name_short %}) is installed, too. {% data variables.large_files.product_name_short %} lets you push files to {% data variables.product.prodname_dotcom %} that exceed the normal limit of {% data variables.large_files.max_github_size %}. For more information about {% data variables.large_files.product_name_short %}, see [AUTOTITLE](/repositories/working-with-files/managing-large-files/about-git-large-file-storage).
 
 To use {% data variables.large_files.product_name_short %} with {% data variables.product.prodname_desktop %}, you must configure {% data variables.large_files.product_name_short %} using the command line. For more information, see [AUTOTITLE](/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage).

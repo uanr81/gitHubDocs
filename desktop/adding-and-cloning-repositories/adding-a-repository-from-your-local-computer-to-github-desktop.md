@@ -14,6 +14,10 @@ category:
   - Add and clone repositories
 ---
 
+<!-- English Revision: 5d15d69af89d3d3f791f560afa850b65d734c7c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > You can add a Git repository from your local computer to GitHub Desktop by dragging the folder onto the {% data variables.product.prodname_desktop %} window. If you drag multiple Git folders into {% data variables.product.prodname_desktop %} at the same time, each folder will be added as a separate Git repository.
 

@@ -17,6 +17,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: 6f6d0f16df1764f08428b00baf12951811a1d5d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About access permissions on {% data variables.product.github %}
 
 {% data reusables.organizations.about-roles %}

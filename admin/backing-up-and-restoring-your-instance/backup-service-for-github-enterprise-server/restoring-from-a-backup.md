@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: cce0f0c3eca8825037fed6c2fbd873c33168ed1b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can restore a {% data variables.product.prodname_ghe_server %} instance from a backup using the command line. The backup service supports full instance restoration, including configuration and user data.
 
 >[!WARNING] Restoring from a backup will **overwrite all existing data** on your instance. This operation cannot be undone.

@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: b167204dd80ac187d8a76debb1ec038f4ebcda27 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About management of {% data variables.product.prodname_AS %} features
 
 You can use {% data variables.product.prodname_AS %} features to harden security for the organizations in your enterprise.

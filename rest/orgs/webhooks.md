@@ -12,6 +12,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: 2c9c1218e732b69e1bb1e47c93a0d6085dbdcc07 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization webhooks
 
 Organization webhooks allow your server to receive HTTP `POST` payloads whenever certain events happen in an organization. For more information, see [AUTOTITLE](/webhooks).

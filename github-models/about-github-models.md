@@ -6,6 +6,10 @@ versions:
 shortTitle: About GitHub Models
 ---
 
+<!-- English Revision: d540caf9099731975b42430efce6f25445f5f50a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.models-preview-note %}
 
 ## Overview

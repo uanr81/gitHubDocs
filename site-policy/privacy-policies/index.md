@@ -14,3 +14,7 @@ redirect_from:
   - /site-policy/privacy-policies/github-data-protection-agreement
   - /site-policy/privacy-policies/github-octernships-terms-of-service
 ---
+
+<!-- English Revision: a29ee061b39672982a47c65c6d42dce108897e6a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

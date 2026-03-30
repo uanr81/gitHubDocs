@@ -14,6 +14,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 15c2da5b591defa862c4a76ee789eb1efcaa614a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you create a new organization from scratch, it doesn't have any repositories associated with it. For more information on adding repositories to your organization, see [AUTOTITLE](/repositories/creating-and-managing-repositories/creating-a-new-repository) and [AUTOTITLE](/repositories/creating-and-managing-repositories/transferring-a-repository).
 
 {% data reusables.user-settings.access_settings %}

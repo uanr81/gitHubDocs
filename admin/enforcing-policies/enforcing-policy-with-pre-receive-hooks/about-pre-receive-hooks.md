@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 62141ee5274a7da9d03e6f08253cd9ab762a41c4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pre-receive hooks
 
 When a push occurs, each script runs in an isolated environment and can perform checks on the content of the push. The scripts will cause the push to be accepted if the exit status is 0, or rejected if the exit status is non-zero.
@@ -59,6 +63,10 @@ All pre-receive hooks for a repository share a **cumulative timeout budget**:
 
 Scenario | Enforcement = Enabled | Enforcement = Disabled/Testing
 ----------|----------------------|--------------------------------
+
+<!-- English Revision: 62141ee5274a7da9d03e6f08253cd9ab762a41c4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Exit code ≠ 0 | Push rejected | Push continues (warning only)
 Timeout exceeded | Push rejected | Warning + push may still fail
 

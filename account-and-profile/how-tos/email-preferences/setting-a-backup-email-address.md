@@ -17,6 +17,10 @@ contentType: how-tos
 category:
   - Manage your email
 ---
+
+<!-- English Revision: 08e74b2ac6b32f248c54059d616353806523c349 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.emails %}
 1. Under "Backup email address," use the dropdown menu to select the address you want to set as your backup email address.

@@ -12,6 +12,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: c2fcaa61fab0e452fbb21a0d000a58c88ea6dca5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Linking a pull request to an issue
 
 To link a pull request to an issue to show that a fix is in progress and to automatically close the issue when someone merges the pull request, type one of the following keywords followed by a reference to the issue. For example, `Closes #10` or `Fixes octo-org/octo-repo#100`.

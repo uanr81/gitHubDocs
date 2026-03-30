@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 2f3e48f06fb21e774aba2ba3ea5820feaf7cd840 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.dependabot.custom_rules %}
 
 You can create your own {% data variables.dependabot.auto_triage_rules %} based on alert metadata. You can choose to auto-dismiss alerts indefinitely, or snooze alerts until a patch becomes available, and you can specify which alerts you want {% data variables.product.prodname_dependabot %} to open pull requests for. Rules are applied before alert notifications are sent, so creating custom rules that auto-dismiss low-risk alerts will reduce notification noise from future matching alerts.

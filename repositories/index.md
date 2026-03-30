@@ -43,3 +43,7 @@ includedCategories:
   - Release software
   - Track repository activity
 ---
+
+<!-- English Revision: a4625d6f2ad62ed952ddcb4fdb126fc01ec8710e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

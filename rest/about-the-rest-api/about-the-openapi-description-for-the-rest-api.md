@@ -13,6 +13,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 78e9e41ae8c8ebdc14265e0ed5d246bcbc3e21fd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About OpenAPI
 
 OpenAPI is a specification for describing REST API interfaces. It describes the API without requiring access to the source code or additional documentation. The specification is both human and machine readable. For more information, see [the OpenAPI specification documentation](https://spec.openapis.org/oas/v3.1.0).

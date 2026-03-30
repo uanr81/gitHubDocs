@@ -13,6 +13,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: d3759743ea529da48640a8718cee07bf16063c58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About observability for high availability
 
 {% data reusables.enterprise.about-ha %} For more information, see [AUTOTITLE](/admin/enterprise-management/configuring-high-availability/about-high-availability-configuration).

@@ -14,6 +14,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: d9efca20cfba26f4ca6584a4982a3cf9671ea319 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About custom properties
 
 You can use the REST API to create and manage custom properties for an organization. You can use custom properties to add metadata to repositories in your organization. For more information, see [AUTOTITLE](/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization).

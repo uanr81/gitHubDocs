@@ -15,3 +15,7 @@ children:
 shortTitle: Policies
 ---
 
+<!-- English Revision: ca7af0be03b5131267b8f794ff3c755cb109648e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

@@ -19,6 +19,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: 66e28901cfaa8bc469f4ca66509e1f8e50cdd375 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 API rate limits are disabled by default for {% data variables.product.prodname_ghe_server %}. Contact your site administrator to confirm the rate limits for your instance.

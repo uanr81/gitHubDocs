@@ -17,6 +17,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: b4eabbe9df8bd864e5bf1cbed21337669982b41e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About removing sensitive data from a repository
 
 When altering your repository's history using tools like `git-filter-repo`, it's crucial to understand the implications.  Rewriting history requires careful coordination with collaborators to successfully execute, and has a number of side effects that must be managed.

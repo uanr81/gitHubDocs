@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/securing-your-organization/fixing-security-alerts-at-scale/about-security-campaigns
 ---
 
+<!-- English Revision: 39708db0c59c18acc82c795438ff97b821b14782 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Once you have identified security alerts the next step is to identify the most urgent alerts and get them fixed. Security campaigns are a way to group alerts and share them with developers, so you can collaborate to remediate vulnerabilities in the code{% ifversion security-campaigns-secrets %} and any exposed secrets{% endif %}.
 
 ## Security campaigns in your day-to-day work

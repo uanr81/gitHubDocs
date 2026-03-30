@@ -13,6 +13,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 1ece847e71b12979088e4dff68477cb35a3bc8df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About web commit signing
 
 If you enable web commit signing, {% data variables.product.prodname_ghe_server %} will automatically use GPG to sign commits users make on the web interface of {% data variables.location.product_location %}. Commits signed by {% data variables.product.prodname_ghe_server %} will have a verified status. For more information, see [AUTOTITLE](/authentication/managing-commit-signature-verification/about-commit-signature-verification).

@@ -14,6 +14,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: e9dd626d21911cd3032264f279effc8abd28da86 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About the Reserve Bank of India's recurring payments regulation
 

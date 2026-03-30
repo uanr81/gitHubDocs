@@ -9,6 +9,10 @@ category:
   - Configure merges and pull requests
 ---
 
+<!-- English Revision: f68450b662ad9f0c432c0d181f8b5dc54f339e5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code review limits
 
 By default, in public repositories, any user can submit reviews that approve or request changes to a pull request.

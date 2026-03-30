@@ -9,6 +9,10 @@ shortTitle: Criteria for preset rules
 contentType: reference
 ---
 
+<!-- English Revision: 023d7a499c175bbf06fcb71406ed625b5bd20152 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## `Dismiss low impact issues for development-scoped dependencies`
 
 {% data reusables.dependabot.dismiss-low-impact-rule %}

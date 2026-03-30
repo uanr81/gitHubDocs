@@ -9,6 +9,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: c10cf6570cf7b97ff3f24fac37c661add42e0523 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data reusables.actions.about-artifact-attestations %}

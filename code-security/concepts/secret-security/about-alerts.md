@@ -14,6 +14,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 9b07433d7cfd01b526ba75580fc72a95ac642fa9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About types of alerts
 
 {% data reusables.secret-scanning.alert-types %}

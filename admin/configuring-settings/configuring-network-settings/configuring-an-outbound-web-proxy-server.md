@@ -16,6 +16,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 75f48881b366239ccf438e62705cb8d81ed5f256 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About configuration of a proxy for {% data variables.product.prodname_ghe_server %}
 
 When a proxy server is enabled for {% data variables.location.product_location %}, outbound messages sent by {% data variables.product.prodname_ghe_server %} are first sent through the proxy server, unless the destination host is added as an HTTP proxy exclusion. Types of outbound messages include outgoing webhooks, uploading bundles, and fetching legacy avatars. The proxy server's URL is the protocol, domain or IP address, plus the port number, for example `http://127.0.0.1:8123`.

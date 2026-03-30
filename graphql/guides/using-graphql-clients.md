@@ -11,6 +11,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 6fdbc871d223763e5384cced81407625bf461196 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 > [!WARNING]
 > The GraphQL Explorer was removed from the documentation on November 11, 2025. See our [changelog announcement](https://github.blog/changelog/2025-11-07-graphql-explorer-removal-from-api-documentation-on-november-7-2025).

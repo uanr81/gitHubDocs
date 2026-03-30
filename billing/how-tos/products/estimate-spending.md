@@ -18,6 +18,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 378371b21834875cb7e88037ce49620288d90012 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The new billing platform provides a high-level view of your spending trends based on the usage across products. You can use this information to estimate your spending and make informed decisions about your budget.
 
 {% ifversion fpt %}

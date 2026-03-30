@@ -21,3 +21,7 @@ redirect_from:
   - /code-security/codeql-cli/getting-started-with-the-codeql-cli
   - /code-security/codeql-cli
 ---
+
+<!-- English Revision: ed828c30e4438d7a1f0d4a6499f0d325a4540e0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

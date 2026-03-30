@@ -11,6 +11,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 9ab4872b0e60bb7403ebfef9b3e3f39dba35142f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% jetbrains %}
 
 You can use the default keyboard shortcuts for inline suggestions in your JetBrains IDE when using {% data variables.product.prodname_copilot %}.

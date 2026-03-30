@@ -13,6 +13,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 7881f5d1bf40b4d76bb3632c9774a29bc6abd0df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 If you've been assigned to work on a project that you're not familiar with—or you've found an interesting open source project that you want to contribute to—you'll need some understanding of the codebase before you can start making changes. This guide will show you how to use {% data variables.copilot.copilot_chat %} to explore a codebase and quickly learn about the project.

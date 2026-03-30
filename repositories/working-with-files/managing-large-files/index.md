@@ -22,3 +22,7 @@ children:
   - /removing-files-from-git-large-file-storage
   - /resolving-git-large-file-storage-upload-failures
 ---
+
+<!-- English Revision: e7325c58bc3532e073a4002cc6ad2f0d3bf97ebd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

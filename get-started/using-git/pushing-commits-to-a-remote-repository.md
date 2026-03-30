@@ -15,6 +15,10 @@ shortTitle: Push commits to a remote
 category:
   - Work with Git
 ---
+
+<!-- English Revision: d8fe70d232f9d8afbc3e62420cb7533c49739ed9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About `git push`
 
 The `git push` command takes two arguments:

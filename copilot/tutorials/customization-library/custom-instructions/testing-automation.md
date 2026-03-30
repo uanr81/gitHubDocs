@@ -15,14 +15,26 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: b44296865da899233971f05c17e4492733b766e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 This example shows a path-specifc `python-tests.instructions.md` file that applies only to Python test files in your repository, using the `applyTo` field. For more information about path-specific instructions files, see [AUTOTITLE](/copilot/how-tos/configure-custom-instructions/add-repository-instructions#using-one-or-more-instructionsmd-files).
 
 ````text copy
 ---
+
+<!-- English Revision: b44296865da899233971f05c17e4492733b766e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: "tests/**/*.py"
 ---
+
+<!-- English Revision: b44296865da899233971f05c17e4492733b766e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 When writing Python tests:
 

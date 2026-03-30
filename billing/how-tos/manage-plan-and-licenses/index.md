@@ -27,3 +27,7 @@ children:
   - /manage-user-licenses
 contentType: how-tos
 ---
+
+<!-- English Revision: 36ab22f2e574cf66fb66f0d19c548d27543f3b90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

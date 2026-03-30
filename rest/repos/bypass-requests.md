@@ -11,4 +11,8 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 45ba63ad46db845e0b98ea8d3d97009db4b1d5f4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

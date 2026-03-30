@@ -11,6 +11,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 2dce0a965f56ebbdb154d5f976527b18932e369b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable search-replace -->
 
 _These terms apply to Customers who licensed the Products prior to January 4, 2021. Customers who purchase GitHub Products after that date are directed to https://github.com/customer-terms for current terms._

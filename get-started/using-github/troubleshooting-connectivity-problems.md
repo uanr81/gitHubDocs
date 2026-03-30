@@ -12,6 +12,10 @@ shortTitle: Connectivity problems
 category:
   - Set up your account on GitHub
 ---
+
+<!-- English Revision: 797d3525b2fd8cccb0239dd1fbe9b30192b213bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Most often, connection problems occur because a firewall, proxy server, corporate network, or other network is configured in a way that blocks {% data variables.product.prodname_dotcom %}.
 
 ## Allowing {% data variables.product.prodname_dotcom %}'s IP addresses

@@ -16,6 +16,10 @@ shortTitle: Manage from your inbox
 contentType: how-tos
 ---
 
+<!-- English Revision: e59e9a5a0ae5d7295b2985d1399af2e4bcf14a60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 {% data reusables.notifications-v2.notifications-inbox-required-setting %} For more information, see [AUTOTITLE](/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#choosing-your-notification-settings).

@@ -13,6 +13,10 @@ shortTitle: Team profile picture
 category:
   - Organize teams
 ---
+
+<!-- English Revision: c20ce04e0b653fb52fcff53dbc7b4007f2ba8916 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Unless you set a profile picture for a team, the team profile picture will match the organization's profile picture.
 
 {% data reusables.profile.access_org %}

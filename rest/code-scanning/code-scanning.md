@@ -16,6 +16,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: 163730aab4e3e9732f5349e5cf1e743cafbafc07 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code scanning
 
 You can retrieve and update {% data variables.product.prodname_code_scanning %} alerts from a repository. You can use the endpoints to create automated reports for the {% data variables.product.prodname_code_scanning %} alerts in an organization or upload analysis results generated using offline {% data variables.product.prodname_code_scanning %} tools. For more information, see [AUTOTITLE](/code-security/code-scanning).

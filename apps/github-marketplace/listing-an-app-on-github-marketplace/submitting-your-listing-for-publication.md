@@ -15,6 +15,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 962bbfd8454ae0ed55552eb2f7376e9dd49cd3d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Once your app listing meets the {% data variables.product.prodname_marketplace %} requirements, you can submit your app. For an overview of the app listing requirements, see [AUTOTITLE](/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app).

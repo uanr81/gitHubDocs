@@ -15,6 +15,10 @@ category:
   - Work with branches and pull requests
 ---
 
+<!-- English Revision: 7ea35bc92963874125985d4bd5a849aa53fe2d78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pull requests in {% data variables.product.prodname_desktop %}
 
 Pull requests let you propose changes to projects, provide feedback and reviews, and merge changes into projects. For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).

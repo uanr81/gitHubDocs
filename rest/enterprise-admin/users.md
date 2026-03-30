@@ -12,6 +12,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: e18c62a56305d2fa024422a73faa84bc81e2b1fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user administration
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators. Normal users will receive a `403` response.

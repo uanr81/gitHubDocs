@@ -16,6 +16,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 90382fce7f9a4b55e0c7099c8c6c0d6d8e56876e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Checking your current plan
 
 You must use a {% data variables.product.prodname_team %} or {% data variables.product.prodname_enterprise %} plan before you can enable {% data variables.product.prodname_GH_cs_or_sp %} on private repositories.

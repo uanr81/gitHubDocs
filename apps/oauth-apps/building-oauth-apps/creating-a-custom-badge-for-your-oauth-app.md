@@ -13,6 +13,10 @@ shortTitle: Create custom badges
 category:
   - Build and manage OAuth apps
 ---
+
+<!-- English Revision: b0b1beafa7541b1e9530604823eea5c2f4e67b85 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 By default, a new {% data variables.product.prodname_oauth_app %} will have an automatically generated [identicon](https://github.com/blog/1586-identicons).
 An identicon badge looks something like this:
 

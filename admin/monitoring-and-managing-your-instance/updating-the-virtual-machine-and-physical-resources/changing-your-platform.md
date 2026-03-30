@@ -9,6 +9,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: fc8ec87702b6c285a1ad997695593572deffd112 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 In some cases, you may need to change the platform on which {% data variables.location.product_location %} runs, such as moving from VMware to Azure.
 
 ## Recommendations

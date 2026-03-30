@@ -11,6 +11,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 3ecf07ce40df70159c2d31c55af4fe67b2490d4e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-agents-preview-note %}
 
 ## Prerequisites

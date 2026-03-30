@@ -10,6 +10,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: e6877e0b51f78b21351e18ec00a0d2c4f1ef47ba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Displaying IP addresses in the audit log for an organization is in {% data variables.release-phases.public_preview %} and subject to change.
 

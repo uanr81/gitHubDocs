@@ -13,6 +13,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: 792bb5a734f689e1afe369ed7f0d6bbd67355e50 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_chat %} on {% data variables.product.prodname_dotcom_the_website %} can help you create Mermaid diagrams to visualize data, making it easier to understand and communicate insights. You can ask {% data variables.copilot.copilot_chat_short %} to generate diagrams based on your data or code, and it will provide you with the necessary code to create those diagrams.
 
 ## Example scenario

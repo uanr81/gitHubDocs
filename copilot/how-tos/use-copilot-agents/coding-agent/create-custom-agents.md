@@ -11,6 +11,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1f1e07ca771748e6b66934b97f9b72999b5d4329 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.custom_agents_caps_short %} allow you to tailor {% data variables.product.prodname_copilot_short %}'s expertise for specific tasks. For a conceptual overview of {% data variables.copilot.custom_agents_short %}, see [AUTOTITLE](/copilot/concepts/agents/coding-agent/about-custom-agents).
 
 {% data reusables.copilot.custom-agents-ide-preview %}

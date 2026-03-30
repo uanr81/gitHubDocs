@@ -12,6 +12,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: d6d911ad6877faea0d1874b1cf30e73bae9e6687 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can enable or disable reported content for public repositories owned by an organization.
 
 {% data reusables.repositories.navigate-to-repo %}

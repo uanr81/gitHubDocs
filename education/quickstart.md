@@ -9,6 +9,10 @@ category:
   - Set up GitHub Classroom
 ---
 
+<!-- English Revision: 4c3f524a73a306bda8d7d9d1acca6dfded41b595 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Educators who teach a course on software development can use discounts, partnerships, training, and tools from {% data variables.product.prodname_education %} to effectively teach relevant skills to students.

@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 6e30574dd4ebb1f851a37ac0307f414df9dc7189 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enterprise migrations to {% data variables.product.prodname_actions %}
 
 To migrate your enterprise to {% data variables.product.prodname_actions %} from an existing system, you can plan the migration, complete the migration, and retire existing systems.

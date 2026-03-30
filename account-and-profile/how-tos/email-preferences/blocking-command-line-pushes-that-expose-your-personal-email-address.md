@@ -16,6 +16,10 @@ contentType: how-tos
 category:
   - Manage your email
 ---
+
+<!-- English Revision: 75e974587f3541f7810fbedc8f2621c0166f9e89 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you enable this setting, each time you push to {% data variables.product.github %}, we’ll check the most recent commit. If the author email on that commit is a private email on your GitHub account, we will block the push and warn you about exposing your private email.
 
 {% data reusables.user-settings.access_settings %}

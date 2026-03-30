@@ -13,6 +13,10 @@ shortTitle: Display a sponsor button
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: 58d3ffced82be5e3ac11cff3e615a27b749743fa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About FUNDING files
 
 You can configure your sponsor button by editing a `FUNDING.yml` file in your repository's `.github` folder, on the default branch. You can configure the button to include sponsored developers in {% data variables.product.prodname_sponsors %}, external funding platforms, or a custom funding URL. For more information about {% data variables.product.prodname_sponsors %}, see [AUTOTITLE](/sponsors/getting-started-with-github-sponsors/about-github-sponsors).
@@ -21,6 +25,10 @@ You can add one username, package name, or project name per external funding pla
 
 Platform | Syntax
 -------- | -----
+
+<!-- English Revision: 58d3ffced82be5e3ac11cff3e615a27b749743fa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 [LFX Mentorship (formerly CommunityBridge)](https://lfx.linuxfoundation.org/tools/mentorship) | `community_bridge: PROJECT-NAME`
 [{% data variables.product.prodname_sponsors %}](https://github.com/sponsors) | `github: USERNAME` or `github: [USERNAME, USERNAME, USERNAME, USERNAME]`
 [IssueHunt](https://issuehunt.io/) | `issuehunt: USERNAME`
@@ -38,6 +46,10 @@ For Tidelift, use the `platform-name/package-name` syntax with the following pla
 
 Language | Platform name
 -------- | -------------
+
+<!-- English Revision: 58d3ffced82be5e3ac11cff3e615a27b749743fa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 JavaScript | `npm`
 Python | `pypi`
 Ruby | `rubygems`

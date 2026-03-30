@@ -17,6 +17,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: f9a7b1ca246cd7f7d3b8f6c9c484ad30f7d54afc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Each {% data variables.product.prodname_copilot_short %} plan includes a per-user allowance for premium requests. If enabled, requests over the allowance are billed to your organization or enterprise. To learn more about premium requests, see [AUTOTITLE](/copilot/concepts/copilot-billing/requests-in-github-copilot). For allowances per plan, see [AUTOTITLE](/copilot/get-started/plans-for-github-copilot#comparing-copilot-plans).
 
 Premium request usage beyond the allowance is governed by two complementary control layers:

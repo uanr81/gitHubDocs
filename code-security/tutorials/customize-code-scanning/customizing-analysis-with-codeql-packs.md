@@ -14,6 +14,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 98472b990e7d624bc124de156c8fdb9d4f14de84 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can customize your {% data variables.product.prodname_codeql %} analysis by downloading packs created by others and running them on your codebase. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/codeql/codeql-query-packs).
 
 ## Downloading and using {% data variables.product.prodname_codeql %} query packs

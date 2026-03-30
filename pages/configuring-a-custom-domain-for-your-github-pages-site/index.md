@@ -23,3 +23,7 @@ children:
 shortTitle: Configure a custom domain
 ---
 
+<!-- English Revision: 9babe59ad966d8aa9834f9d8e9d65e10f600b3ab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

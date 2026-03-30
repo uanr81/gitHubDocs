@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Scale your instance
 ---
+
+<!-- English Revision: 14c694e18566a6b3b9a3ffa22d773391142065fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The time required to failover depends on how long it takes to manually promote the replica and redirect traffic. The average time ranges between 20-30 minutes.
 
 {% data reusables.enterprise_installation.promoting-a-replica %}

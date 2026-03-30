@@ -8,3 +8,7 @@ children:
   - /getting-started-with-the-github-team-plan-for-nonprofits
 ---
 
+<!-- English Revision: 109351cf88eeece33dc4b81aba55827823f3648f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

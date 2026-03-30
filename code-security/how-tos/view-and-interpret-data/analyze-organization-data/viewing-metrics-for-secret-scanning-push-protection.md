@@ -15,6 +15,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 6f5b443562f43ce4fe0166e269a19ee953b5c2bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.secret-scanning.push-protection-org-metrics-beta %}
 
 ## Viewing metrics for {% data variables.product.prodname_secret_scanning %} push protection for an organization

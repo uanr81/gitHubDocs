@@ -13,6 +13,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 43ce0531c45a56c5d5d94a1484cff575069b93b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About evaluating alerts
 
 There are some additional features that can help you to evaluate alerts in order to better prioritize and manage them. You can:

@@ -12,6 +12,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 2440bd221b7dbad9eed21754a78aab361e2285de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Primary rate limit
 
 {% ifversion ghes %}
@@ -44,6 +48,10 @@ You can use the headers that are sent with each response to determine the curren
 
 Header name | Description
 -----------|-----------|
+
+<!-- English Revision: 2440bd221b7dbad9eed21754a78aab361e2285de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `x-ratelimit-limit` | The maximum number of points that you can use per hour
 `x-ratelimit-remaining` | The number of points remaining in the current rate limit window
 `x-ratelimit-used` | The number of points you have used in the current rate limit window
@@ -68,6 +76,10 @@ query {
 
 Field | Description
 -----------|-----------|
+
+<!-- English Revision: 2440bd221b7dbad9eed21754a78aab361e2285de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `limit` | The maximum number of points that you can use per hour
 `remaining` | The number of points remaining in the current rate limit window
 `used` | The number of points you have used in the current rate limit window

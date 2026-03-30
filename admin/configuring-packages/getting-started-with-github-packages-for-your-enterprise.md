@@ -14,6 +14,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 2ae5d2a894584d676458fdc152a283521fe3308d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 {% data reusables.package_registry.packages-cluster-support %}
 

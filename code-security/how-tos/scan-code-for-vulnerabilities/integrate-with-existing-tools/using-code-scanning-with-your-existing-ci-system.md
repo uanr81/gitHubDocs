@@ -16,6 +16,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 73e910cdea24cea22b522efed990a0c9bc314058 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 As an alternative to running {% data variables.product.prodname_code_scanning %} within {% data variables.product.github %} using {% data variables.product.prodname_actions %}, you can analyze code in an external continuous integration or continuous delivery/deployment (CI/CD) system, then upload the results to {% data variables.product.github %}.

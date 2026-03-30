@@ -13,6 +13,10 @@ contentType: tutorials
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: f7de6a822ec56d6e87c4243400f9acb87c21a542 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can deploy {% data variables.product.prodname_ghe_server %} on global Azure or Azure Government.
 
 ## Prerequisites

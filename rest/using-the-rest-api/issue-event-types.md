@@ -14,6 +14,10 @@ versions:
 category:
   - Learn about the REST API
 ---
+
+<!-- English Revision: 08bd0e1a192c0a4577eede666e1ee4a1a0e29de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Issue events are triggered by activity in issues and pull requests and are available in the REST API for [Issue events](/rest/issues/events) and [Timeline events](/rest/issues/timeline). Each event type specifies whether the event is available in the REST API for issue events or timeline events.
 
 GitHub's REST API considers every pull request to be an issue, but not every issue is a pull request. For this reason, the Issue Events and Timeline Events endpoints may return both issues and pull requests in the response. Pull requests have a `pull_request` property in the `issue` object. Because pull requests are issues, issue and pull request numbers do not overlap in a repository. For example, if you open your first issue in a repository, the number will be 1. If you then open a pull request, the number will be 2. Each event type specifies if the event occurs in pull request, issues, or both.
@@ -166,6 +170,10 @@ This event is available for the following issue types.
 
 Name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: 08bd0e1a192c0a4577eede666e1ee4a1a0e29de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `url` | `string` | The REST API URL to retrieve the issue comment.
 `html_url` | `string` | The HTML URL of the issue comment.
 `issue_url` | `string` | The HTML URL of the issue.
@@ -199,6 +207,10 @@ This event is available for the following issue types.
 
 Name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: 08bd0e1a192c0a4577eede666e1ee4a1a0e29de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `sha` | `string` | The SHA of the commit in the pull request.
 `node_id` | `string` | The [Global Node ID](/graphql/guides/using-global-node-ids) of the event.
 `url` | `string` | The REST API URL to retrieve the commit.
@@ -313,6 +325,10 @@ This event is available for the following issue types.
 
 Name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: 08bd0e1a192c0a4577eede666e1ee4a1a0e29de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `actor` | `object` | The person who generated the event.
 `created_at` | `string` | The timestamp indicating when the cross-reference was added.
 `updated_at` | `string` | The timestamp indicating when the cross-reference was updated or created, if the cross-reference is never updated.
@@ -792,6 +808,10 @@ This event is available for the following issue types.
 
 Name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: 08bd0e1a192c0a4577eede666e1ee4a1a0e29de3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `id` | `integer` | The unique identifier of the event.
 `node_id` | `string` | The [Global Node ID](/graphql/guides/using-global-node-ids) of the event.
 `user` | `object` | The person who commented on the issue.

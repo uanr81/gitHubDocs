@@ -20,3 +20,7 @@ children:
 shortTitle: Configure PR merges
 ---
 
+<!-- English Revision: ac36dd46c38870b1d3644cb31ea97531851a2ccc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

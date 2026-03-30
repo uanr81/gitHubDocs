@@ -57,3 +57,7 @@ includeGuides:
   - /codespaces/reference/disaster-recovery-for-github-codespaces
   - /codespaces/reference/security-in-github-codespaces
 ---
+
+<!-- English Revision: 16e057bf7ddd6f57d8fbaa2dddcd2a623ce2bc2a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

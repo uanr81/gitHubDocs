@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: b26a3036c2829842dff61618d739e9654fbc1568 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Canceling a workflow run
 
 {% data reusables.repositories.navigate-to-repo %}

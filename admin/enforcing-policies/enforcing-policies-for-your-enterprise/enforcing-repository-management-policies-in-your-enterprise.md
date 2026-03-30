@@ -43,6 +43,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: d71e9d112b70b4b881df9c8f9448af3171af5037 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About policies for repository management in your enterprise
 
 You can enforce policies to control how members of your enterprise manage repositories. You can also allow organization owners to manage policies for repository management.

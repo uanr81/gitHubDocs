@@ -22,6 +22,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: e06d3dd3f85f8a9c0bd19d2919aa76e30c4d5038 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About workflow commands

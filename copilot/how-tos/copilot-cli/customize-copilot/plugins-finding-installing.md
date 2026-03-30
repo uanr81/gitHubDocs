@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d91a6697e43ae3a290fa474d6192b74cd99844d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Plugins are packages that extend the functionality of {% data variables.copilot.copilot_cli_short %}. You can install a plugin from a marketplace that you have registered with the CLI, from a Git repository, or from a local path.

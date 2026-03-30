@@ -23,6 +23,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: 0171907fff374995459a68a82235f3132a5b6c23 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you want to create an enterprise account for a client, see [AUTOTITLE](/billing/how-tos/manage-for-client/create-client-enterprise) or [AUTOTITLE](/billing/how-tos/manage-for-client/create-as-csp-partner).
 
 ## Prerequisites

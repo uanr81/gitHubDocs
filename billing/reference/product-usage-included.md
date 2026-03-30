@@ -10,6 +10,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: ddbacbbe6a9ec947a569aa945e46f890d9fd70d9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The table below shows the usage available in each plan. When you exceed these amounts, you'll be charged for additional usage unless you've set a budget with the setting "Stop usage when budget limit is reached" enabled. For more information, see [AUTOTITLE](/billing/tutorials/set-up-budgets).
 
 <table>

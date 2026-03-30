@@ -13,6 +13,10 @@ versions:
 category:
   - Track repository activity
 ---
+
+<!-- English Revision: 900ec8cb221099b5d8dfecb3e16d52f1ae2bbe19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 A repository's graphs give you information on {% ifversion fpt or ghec %} traffic, projects that depend on the repository,{% endif %} contributors and commits to the repository, and a repository's forks and network. If you maintain a repository, you can use this data to get a better understanding of who's using your repository and why they're using it.
 
 {% data reusables.repositories.repo-insights-commit-limit %}

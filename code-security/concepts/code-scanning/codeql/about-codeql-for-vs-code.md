@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: ee70afb6ea99de8ead73a921bfb1a8a4926b5198 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codeql %} for {% data variables.product.prodname_vscode %}
 
 You can run {% data variables.product.prodname_codeql %} queries on databases generated from source code, in order to find errors and security vulnerabilities in a codebase. For more information about {% data variables.product.prodname_codeql %} {% data variables.product.prodname_code_scanning %}, see [AUTOTITLE](/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql).

@@ -15,6 +15,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 027b7e96ddae07aa77c41859974ad2dcfdc18fc5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About initialization of a {% data variables.product.prodname_ghe_server %} cluster
 
 To deploy a {% data variables.product.prodname_ghe_server %} cluster in your environment, you must install {% data variables.product.prodname_ghe_server %}, upload a cluster-enabled license, configure the first node, and initialize the node with a configuration file.

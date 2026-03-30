@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: b0b3ea99e112b61c85f9a31d781111d0388b88d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About securing your organization
 
 {% ifversion ghas-products %}

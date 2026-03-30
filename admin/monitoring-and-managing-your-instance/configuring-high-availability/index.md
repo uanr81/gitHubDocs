@@ -23,3 +23,7 @@ children:
 
 shortTitle: Configure high availability
 ---
+
+<!-- English Revision: 8d600860de45a76fc4246e26d11d8e05898df4de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

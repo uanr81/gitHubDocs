@@ -16,6 +16,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: 19a43338e13ac708fab04dee1f501bba0b67f7e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About badges
 
 Every {% data variables.product.prodname_github_app %} has a badge. A badge is a square image inside a circular background.

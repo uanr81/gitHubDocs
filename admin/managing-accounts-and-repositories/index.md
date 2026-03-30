@@ -18,3 +18,7 @@ children:
   - /managing-repositories-in-your-enterprise
   - /managing-roles-in-your-enterprise
 ---
+
+<!-- English Revision: 045e424a929b4add226cf0583c8e1fe2fb1cab5a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

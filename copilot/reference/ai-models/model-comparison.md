@@ -13,6 +13,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 2c4c5a6fd041f079ff65344b5f2820ee36c072d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Comparison of AI models for {% data variables.product.prodname_copilot %}
 
 {% data variables.product.prodname_copilot %} supports multiple AI models with different capabilities. The model you choose affects the quality and relevance of responses by {% data variables.copilot.copilot_chat_short %} and {% data variables.product.prodname_copilot_short %} inline suggestions. Some models offer lower latency, while others offer fewer hallucinations or better performance on specific tasks. This guide helps you pick the best model based on your task, not just model names.

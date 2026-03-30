@@ -38,3 +38,7 @@ children:
   - /maintaining-your-safety-on-github
   - /documenting-your-project-with-wikis
 ---
+
+<!-- English Revision: f58231ab31d50e4377220b0da9e1978a108ed6af $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

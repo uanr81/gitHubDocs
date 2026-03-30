@@ -14,6 +14,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: 6e6321e71549073ff2ddac981bc2845f0c52b441 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-settings %}
 1. Under Features, deselect **Restrict editing to collaborators only**.

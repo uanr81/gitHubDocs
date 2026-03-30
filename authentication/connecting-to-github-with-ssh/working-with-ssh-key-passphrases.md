@@ -16,6 +16,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: 828692be143b762992ef9d2e9d4d13a3145a1af3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About passphrases for SSH keys
 
 With SSH keys, if someone gains access to your computer, the attacker can gain access to every system that uses that key. To add an extra layer of security, you can add a passphrase to your SSH key. To avoid entering the passphrase every time you connect, you can securely cache the key in the SSH agent.

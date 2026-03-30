@@ -12,6 +12,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: d0e3bb726dd40ee166da499ef1365bab9269dccc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About labels
 
 You can use the REST API to manage labels for a repository and add or remove labels to issues and pull requests. {% data reusables.pull_requests.issues-pr-shared-api %}

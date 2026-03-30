@@ -13,6 +13,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 186d13b86397218a4721aa3492e3322bd5a662ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->
 
 {% data reusables.codeql-cli.man-pages-version-note %}

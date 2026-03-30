@@ -11,6 +11,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: f9021aaa9257b83cc41c32d69be81eb8e1435eb2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the problem
 
 When you apply a {% data variables.product.prodname_security_configuration %} and {% data variables.product.prodname_code_scanning %} is defined as "Enabled with advanced setup allowed", each repository is checked to see if there is an existing, active, advanced setup.

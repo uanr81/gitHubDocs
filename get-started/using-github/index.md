@@ -18,3 +18,7 @@ children:
   - /allowing-access-to-githubs-services-from-a-restricted-network
   - /troubleshooting-connectivity-problems
 ---
+
+<!-- English Revision: e6258a060c6390be96773358f4ceab03201115e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

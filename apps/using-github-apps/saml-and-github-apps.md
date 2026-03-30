@@ -8,6 +8,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: 49ad05842fa6693ef45cbf20f6af16ec886f6901 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Authorizing {% data variables.product.prodname_github_apps %} for users
 
 If your organization or enterprise uses SSO, you may not be able to see your organization's resources or enterprise's `internal` resources after you authorize a {% data variables.product.prodname_github_app %}. For example, if the app displays a list of repositories, you may not see repositories owned by your organization. To resolve this issue, follow these steps:

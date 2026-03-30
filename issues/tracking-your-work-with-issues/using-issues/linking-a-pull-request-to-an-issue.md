@@ -19,6 +19,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 48f0333b521be00b8aa11dba20765bfc3ebdbad7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About linked issues and pull requests
 
 You can link an issue to a pull request manually or using a supported keyword in the pull request description, that is, the summary text added by the author when they created the pull request.
@@ -50,6 +54,10 @@ The syntax for closing keywords depends on whether the issue is in the same repo
 
 Linked issue | Syntax | Example
 --------------- | ------ | ------
+
+<!-- English Revision: 48f0333b521be00b8aa11dba20765bfc3ebdbad7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Issue in the same repository | KEYWORD #ISSUE-NUMBER | `Closes #10`
 Issue in a different repository | KEYWORD OWNER/REPOSITORY#ISSUE-NUMBER | `Fixes octo-org/octo-repo#100`
 Multiple issues | Use full syntax for each issue | `Resolves #10, resolves #123, resolves octo-org/octo-repo#100`

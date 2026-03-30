@@ -11,6 +11,10 @@ category:
   - Release software
 ---
 
+<!-- English Revision: 76277faaae56ebd816460770b4b2304499b4945c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Searching for releases in a repository
 
 You can search a repository's releases.

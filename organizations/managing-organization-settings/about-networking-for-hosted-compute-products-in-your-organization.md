@@ -10,6 +10,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: 1ed9eb8bb1b46c13b42de8a67e65df8ae0ed7374 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About network configurations
 
 {% data reusables.actions.about-network-configurations %}

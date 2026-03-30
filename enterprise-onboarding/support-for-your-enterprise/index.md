@@ -10,3 +10,7 @@ children:
   - /using-the-support-portal
   - /managing-support-entitlements
 ---
+
+<!-- English Revision: 0ea0bec28896674c307b277c833c41ccb6d22e6b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

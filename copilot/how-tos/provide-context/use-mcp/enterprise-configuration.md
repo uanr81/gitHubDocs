@@ -10,6 +10,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 6dfb72738919d68c4e743a35fc37cd6ddf71b351 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.github %} MCP server can be configured to work with {% data variables.product.prodname_ghe_server %} and {% data variables.enterprise.data_residency %}. The configuration steps differ depending on whether you are using the remote or local MCP server.
 
 ## About enterprise MCP server configuration

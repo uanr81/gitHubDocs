@@ -15,3 +15,7 @@ children:
 shortTitle: Manage access to actions
 ---
 
+<!-- English Revision: 2974460ada43b770e2924bae995480d31f3eb73d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

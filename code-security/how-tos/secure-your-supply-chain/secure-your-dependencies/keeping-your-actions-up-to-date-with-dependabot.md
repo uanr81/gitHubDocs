@@ -16,6 +16,10 @@ shortTitle: Auto-update actions
 contentType: how-tos
 ---
 
+<!-- English Revision: 800b24e93d95a44dacb44a83bcb6a4f40b7ef93c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.enterprise-enable-dependabot %}
 
 When you enable {% data variables.product.prodname_dependabot_version_updates %} for {% data variables.product.prodname_actions %}, {% data variables.product.prodname_dependabot %} will help ensure that references to actions in a repository's _workflow.yml_ file and reusable workflows used inside workflows are kept up to date. For more information, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-dependabot-version-updates).

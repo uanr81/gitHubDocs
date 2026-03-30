@@ -16,6 +16,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 043e5610f307a79128813840df6596ddbe302007 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can execute these commands from anywhere on the VM after signing in as an SSH admin user. For more information, see [AUTOTITLE](/admin/configuration/configuring-your-enterprise/accessing-the-administrative-shell-ssh).
 
 ## General
@@ -715,6 +719,10 @@ You can use the following flags with `ghe-cluster-balance rebalance`.
 
 Flag | Description
 ---- | ----------
+
+<!-- English Revision: 043e5610f307a79128813840df6596ddbe302007 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `-j/--job-names` | Specify the jobs to rebalance. Accepts a job name or comma-delimited list of names.
 `-n/--dry-run` | Output the Nomad operations that the utility will run, without actually running them. Can be used in tandem with `-j/--job-name`.
 `-y/--yes` | Skip the user prompt.
@@ -858,6 +866,10 @@ You can run the command with the following flags.
 
 Flag | Description
 ---- | ----------
+
+<!-- English Revision: 043e5610f307a79128813840df6596ddbe302007 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `-ne/--no-evacuate` | Skips evacuation of data services (warning: may result in data loss).
 `-v/--verbose` | Prints additional information to the console.
 `-h/--help` | Displays help text for the command.

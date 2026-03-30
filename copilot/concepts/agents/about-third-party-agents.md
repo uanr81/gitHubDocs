@@ -8,6 +8,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 19ccb43a525f128003403b889712b47bf4421efa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] Third-party coding agents are currently in {% data variables.release-phases.public_preview %}.
 
 ## Introduction

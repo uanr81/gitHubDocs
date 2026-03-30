@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/managing-privately-reported-security-vulnerabilities
 ---
 
+<!-- English Revision: c0c89fa83c88d0d16c30333f5f47c3ded44c3248 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When a security researcher reports a vulnerability privately, you are notified and can choose to either accept it, ask more questions, or reject it. If you accept the report, you're ready to collaborate on a fix for the vulnerability in private with the security researcher.
 
 {% data reusables.security-advisory.private-vulnerability-reporting-configure-notifications %}

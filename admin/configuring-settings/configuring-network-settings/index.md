@@ -25,3 +25,7 @@ children:
 shortTitle: Configure network settings
 ---
 
+<!-- English Revision: 90c898c995e8c55496836b12a593fe984647f9f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

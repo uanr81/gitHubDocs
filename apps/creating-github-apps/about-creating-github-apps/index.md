@@ -13,3 +13,7 @@ children:
   - /migrating-oauth-apps-to-github-apps
 ---
 
+<!-- English Revision: 8c4b220b39123a63f9e7b780b9de362a989db0b5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

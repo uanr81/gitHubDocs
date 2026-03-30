@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 332542ec0f1b2a893ca2399fbb0e03267f0251d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About backups of {% data variables.product.prodname_ghe_server %} when using {% data variables.product.prodname_actions %}
 
 You can use {% data variables.product.prodname_enterprise_backup_utilities %} to back up and restore the data and configuration for {% data variables.location.product_location %} to a new instance. For more information, see [AUTOTITLE](/admin/configuration/configuring-your-enterprise/configuring-backups-on-your-appliance).

@@ -23,6 +23,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 948f7a3dd4099e0aa2e41c4f82646415be02dcd9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Choosing and using a workflow template

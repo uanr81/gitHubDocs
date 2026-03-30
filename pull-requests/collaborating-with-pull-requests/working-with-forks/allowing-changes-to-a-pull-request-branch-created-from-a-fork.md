@@ -15,6 +15,10 @@ shortTitle: Allow changes to a branch
 category:
   - Work with forks
 ---
+
+<!-- English Revision: 9cb5dfb470bf6b52b6f92578e9f46b454240ffaf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When a user creates a pull request from their fork, the user generally has the authority to decide if other users can commit to the pull request's compare branch. If the pull request author wants greater collaboration, they can grant maintainers of the upstream repository (that is, anyone with push access to the upstream repository) permission to commit to the pull request's compare branch. To learn more about upstream repositories, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks).
 
 Pull request authors can give these permissions when they initially create a pull request from a fork in a personal account or after they create the pull request. For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).

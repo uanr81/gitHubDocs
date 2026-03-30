@@ -16,6 +16,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: b9410b6f62923dc5a8cbabe6cdfe2c97041a2bee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 * You must have completed all previous phases of this guide.

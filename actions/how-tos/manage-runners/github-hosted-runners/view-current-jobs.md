@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 38eb09a41f942f5b88951923d6d61d5d0cc90d4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Viewing active jobs in your organization or enterprise

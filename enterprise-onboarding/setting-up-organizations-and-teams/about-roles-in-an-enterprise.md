@@ -9,6 +9,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 6136870d7ea07a70244fcf8d064e79990aec6b8e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-roles %}
 
 ## Next steps

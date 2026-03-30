@@ -12,6 +12,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 772fccd02140b8738e5755bdaf4e711df2762726 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can access additional features and workflows on {% data variables.location.product_location %} by enabling {% data variables.product.prodname_github_connect %}. See [AUTOTITLE](/admin/configuration/configuring-github-connect/about-github-connect).
 
 {% data reusables.github-connect.what-is-available-ghecom %}

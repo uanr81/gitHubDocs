@@ -7,6 +7,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 75dd8e4479aefbed9e71dc7556992dbeb4a0020a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By RSVP'ing to or attending a GitHub event, including any of the events or activities organized by GitHub in association with the GitHub event (collectively the "Event"), you represent that you have read, understand, and agree to the following GitHub Event Terms (hereinafter “Event Terms”).
 
 ## 1. Basic requirements to attend - including the Event Code of Conduct

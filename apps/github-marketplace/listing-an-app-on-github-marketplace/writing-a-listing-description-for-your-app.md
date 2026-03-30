@@ -21,6 +21,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: a3a39fe811ef7322e2e9f881b100e490bdd65ced $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Here are guidelines about the fields you'll need to fill out in the **Listing description** section of your draft listing.

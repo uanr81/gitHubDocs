@@ -12,6 +12,10 @@ shortTitle: Archive content & data
 category:
   - Manage, move, and archive a repository
 ---
+
+<!-- English Revision: c602662e64013bc36b8b898c306dcee22bfbcfe9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Persistence of public repositories
 
 {% data variables.product.company_short %} intends to keep your public repositories available unless you remove them. In some cases, we may make public content unavailable, for example if:

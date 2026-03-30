@@ -18,6 +18,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: 94fb41a3df39106cf0137429f4d3c752bcb750e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt %}{% data reusables.marketplace.marketplace-app-page %}{% endif %}
 
 **When you cancel a paid app, your access and subscription will end on your next billing date. If you cancel during a free trial, you will lose access immediately**. For more information, see [AUTOTITLE](/billing/managing-billing-for-github-marketplace-apps/about-billing-for-github-marketplace).

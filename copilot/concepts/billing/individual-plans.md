@@ -16,6 +16,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: c1d8de74a968e79dc67d7a9deccdec0e81baca63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.company_short %} offers three {% data variables.product.prodname_copilot_short %} plans for individual developers, as well as a dedicated student offering, each designed to meet different needs based on your coding habits, interest in AI models, and desired level of flexibility.
 
 You can choose from the following plans.

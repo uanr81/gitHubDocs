@@ -14,6 +14,10 @@ shortTitle: Create a strong password
 category:
   - Manage access credentials
 ---
+
+<!-- English Revision: c8f1a4675bbafc7f7bdd6e5962b83b6f1e005075 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You must choose or generate a password for your account on {% data variables.product.prodname_dotcom %} that is at least:
 * {% ifversion ghes %}Seven{% else %}Eight{% endif %} characters long, if it includes a number and a lowercase letter, or
 * 15 characters long with any combination of characters

@@ -19,6 +19,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 0305cb43db79f986f9f55975fadd6c3ceba6fd01 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% jetbrains %}
 
 ## About {% data variables.product.prodname_copilot %} in JetBrains IDEs

@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 2d6d92879bdabc22829a51a4f8473f34a2ff4d60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Is a self-serve trial right for you?
 
 This article is for organizations that want to begin a trial of {% data variables.product.prodname_GHAS %} independently, without the help of an expert or partner. Typically, that means you're a small or medium-sized organization.

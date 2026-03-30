@@ -10,6 +10,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 09df7338622fd354371718bf7b26a37c7c0ec3e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About changes to enterprise slugs
 
 When you create an enterprise, you choose a "slug" for the enterprise, which is a string used in the URL for your enterprise. For example, if you chose `octo-enterprise` as the slug, the URL for your enterprise on {% data variables.product.prodname_dotcom_the_website %} would be `https://github.com/enterprises/octo-enterprise`.

@@ -15,6 +15,10 @@ category:
   - Manage, move, and archive a repository
 ---
 
+<!-- English Revision: e16dcb9ddb7b21017c207c02d518bcde430e620c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 Usually, deleted repositories can be restored within 90 days by an enterprise owner on {% data variables.location.product_location %}. For more information, see [AUTOTITLE](/admin/user-management/managing-repositories-in-your-enterprise/restoring-a-deleted-repository).

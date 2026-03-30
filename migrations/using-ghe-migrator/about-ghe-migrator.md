@@ -15,6 +15,10 @@ category:
   - Understand enterprise migration tools
 ---
 
+<!-- English Revision: 64ec8ce45fa61ebd43d6e07238162e91d71350d9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Types of migrations
 
 There are three types of migrations you can perform:

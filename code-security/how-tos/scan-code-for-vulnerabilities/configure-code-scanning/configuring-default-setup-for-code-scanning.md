@@ -24,6 +24,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 696168ba8eca8251954d1cc586ec492bf7596df4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 We recommend that you start using {% data variables.product.prodname_code_scanning %} with default setup. After you've initially configured default setup, you can evaluate {% data variables.product.prodname_code_scanning %} to see how it's working for you and customize it to better meet your needs. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/setup-types).
 
 ## Prerequisites

@@ -7,6 +7,10 @@ shortTitle: Billing
 contentType: concepts
 ---
 
+<!-- English Revision: 7c9fddeabfdf507280c7b1101d295ea1b1b34545 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About billing for your enterprise
 
 With {% data variables.product.prodname_ghe_cloud %}, your enterprise account is the central point for all billing within your enterprise, including the organizations that your enterprise owns. Users with the **enterprise owner** or **billing manager** role can view and manage billing settings for the enterprise.

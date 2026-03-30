@@ -18,3 +18,7 @@ children:
 shortTitle: Archive a repository
 ---
 
+<!-- English Revision: 3aa0f225f1bcfff9376ff795514efb60ed86c191 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

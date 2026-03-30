@@ -22,6 +22,10 @@ category:
   - Track repository activity
 ---
 
+<!-- English Revision: 09336ac43c528ae7e454ac0d4c1f8c1c75dcf3a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Visualizing commits in a repository
 
 {% data reusables.repositories.repo-insights-commit-limit %}

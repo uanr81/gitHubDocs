@@ -22,3 +22,7 @@ shortTitle: Contribution settings
 contentType: how-tos
 ---
 
+<!-- English Revision: fe30e3408992d66561279ebafce32c3ffa6bc1fd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

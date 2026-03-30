@@ -9,3 +9,7 @@
     - /troubleshooting-upgrades
   shortTitle: Upgrade your instance
 ---
+
+<!-- English Revision: ad6b74bff376e0654b957cd1ec1efc80729ba52a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

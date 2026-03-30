@@ -26,3 +26,7 @@ shortTitle: Email preferences
 contentType: how-tos
 ---
 
+<!-- English Revision: 976823c2478c177938484ea1b28587a150878c3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

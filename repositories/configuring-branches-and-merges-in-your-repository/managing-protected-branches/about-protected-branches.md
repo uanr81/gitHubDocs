@@ -26,6 +26,10 @@ category:
   - Manage branches and protect code
 ---
 
+<!-- English Revision: 8a4b20cfaca971b47e9713cb3bb445fc38b2ddb2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About branch protection rules
 
 > [!TIP] If you use branch protection rules that require specific status checks, make sure that job names are unique across all workflows. Using the same job name in multiple workflows can cause ambiguous status check results and block pull requests from being merged. See [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks).

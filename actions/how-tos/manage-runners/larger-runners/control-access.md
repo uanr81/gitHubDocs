@@ -16,6 +16,10 @@ category:
   - Use and manage runners
 ---
 
+<!-- English Revision: 28d4b9a70177fc3c82fb1114da40dfb70d205784 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data reusables.actions.windows-linux-larger-runners-note %}
 

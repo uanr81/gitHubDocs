@@ -9,6 +9,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: ef8217f66bf3b77eb0f5c497890157fca15947d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This reference article provides details of which types of custom instructions are supported in various environments. For more information about the various types of custom instructions for {% data variables.product.prodname_copilot %}, see [AUTOTITLE](/copilot/concepts/prompting/response-customization).
 
 ## {% data variables.product.prodname_dotcom_the_website %}

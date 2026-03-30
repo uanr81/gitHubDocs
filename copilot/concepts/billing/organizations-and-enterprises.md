@@ -21,6 +21,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 02090566804390389a32fb4018305b20c74f7421 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Available plans
 
 {% data variables.product.company_short %} offers the following plans for organization accounts:

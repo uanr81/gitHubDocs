@@ -12,6 +12,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 901f66c5b7785efe84c5add3548cece789491d53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data reusables.dotcom_billing.org-billing-perms %}
 

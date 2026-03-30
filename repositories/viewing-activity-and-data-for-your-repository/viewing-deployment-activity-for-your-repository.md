@@ -14,6 +14,10 @@ category:
   - Track repository activity
 ---
 
+<!-- English Revision: 66d62649ef71aada983b3fe42e16fdd6fa578ca8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The deployments dashboard is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

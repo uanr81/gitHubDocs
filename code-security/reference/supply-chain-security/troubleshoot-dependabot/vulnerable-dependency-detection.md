@@ -16,6 +16,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 8525bb9a0d5f5d6bd69360d2b75ed51162eb60bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.result-discrepancy %}
 
 ## Missing or undetected dependencies

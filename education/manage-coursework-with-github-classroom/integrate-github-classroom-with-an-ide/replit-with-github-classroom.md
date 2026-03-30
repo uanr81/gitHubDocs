@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Integrate GitHub Classroom with an IDE
 ---
+
+<!-- English Revision: eab55186793897e9915c00ee79a8d9e87e5426a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## What’s changing with Repl.it integration
 
 As of July 13 2021, Repl.it integration is no longer available. Here’s what’s changed:

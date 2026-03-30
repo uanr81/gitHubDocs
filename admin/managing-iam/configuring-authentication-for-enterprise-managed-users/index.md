@@ -15,3 +15,7 @@ children:
 redirect_from:
   - /admin/identity-and-access-management/configuring-authentication-for-enterprise-managed-users
 ---
+
+<!-- English Revision: fa8fd1c7935db06aef7ff60159c27bc6f76558c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

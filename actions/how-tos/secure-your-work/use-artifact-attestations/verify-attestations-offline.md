@@ -14,6 +14,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d7b218b1071328ada2eb0721171af3abf2b915a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before starting this guide, you should be generating artifact attestations for your builds. See [AUTOTITLE](/actions/security-guides/using-artifact-attestations-to-establish-provenance-for-builds).

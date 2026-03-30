@@ -10,6 +10,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: c0a9b017bbf856e6398513e67b374ec71f097662 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_codeql %} pack compatibility
 
 When a query pack is published, it includes pre-compiled representations of all the queries in it to increase analysis speed. However, if the version of {% data variables.product.prodname_codeql %} that performs the analysis is over 6 months newer than the the version that ran `codeql pack publish`, it may be necessary to compile the queries from source during analysis, slowing the process significantly.

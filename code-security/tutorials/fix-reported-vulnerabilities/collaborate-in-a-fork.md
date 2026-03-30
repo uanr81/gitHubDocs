@@ -16,6 +16,10 @@ shortTitle: Collaborate in a fork
 contentType: tutorials
 ---
 
+<!-- English Revision: 5914e57208ca7ff9d5cb97eff59f2e5666f4eeec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.repository-level-advisory-note %}
 
 ## Prerequisites

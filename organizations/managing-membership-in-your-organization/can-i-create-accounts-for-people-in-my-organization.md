@@ -13,6 +13,10 @@ category:
   - Manage members
 ---
 
+<!-- English Revision: 64d43016e2e394d03a2064d24f0452e77d8cfde0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About personal accounts
 
 Because you access an organization by logging in to a personal account, each of your team members needs to create their own personal account. After you have usernames for each person you'd like to add to your organization, you can add the users to teams.

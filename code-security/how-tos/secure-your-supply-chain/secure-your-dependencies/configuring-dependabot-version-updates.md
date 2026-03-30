@@ -15,6 +15,10 @@ versions:
 shortTitle: Configure version updates
 contentType: how-tos
 ---
+
+<!-- English Revision: 9c498c9292ad2a060f72f8e0b3da75efec424115 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From /features/security/software-supply-chain page "About version updates for dependencies".-->
 {% data reusables.dependabot.enterprise-enable-dependabot %}
 

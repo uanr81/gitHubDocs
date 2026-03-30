@@ -7,6 +7,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: d84abd8cb08a6eaec5bae263faae956148279d47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.creating-custom-properties %}
 
 ## Next steps

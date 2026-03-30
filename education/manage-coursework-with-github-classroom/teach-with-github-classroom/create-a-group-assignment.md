@@ -11,6 +11,10 @@ category:
   - Create and manage assignments
 ---
 
+<!-- English Revision: 42fd3a220cde75422745d6148600692863fa51d7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About group assignments
 
 {% data reusables.classroom.assignments-group-definition %} Students can work together on a group assignment in a shared repository, like a team of professional developers.

@@ -11,6 +11,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: d7bcdff0727ccf9430250666861602cb19da9e04 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE] You can also use {% data variables.product.prodname_ado2gh_cli %} to perform your migration. See [AUTOTITLE](/migrations/ado/phase-1-understand-migrations-from-azure-devops-to-github).
 
 ## Step 0: Get ready to use the {% data variables.product.prodname_dotcom %} GraphQL API

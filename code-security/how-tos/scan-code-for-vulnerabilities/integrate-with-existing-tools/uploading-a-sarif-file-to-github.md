@@ -18,6 +18,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: ca3dd96980f1e1442a76a0dfba8ae2f367e81687 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 If you use a third-party analysis tool or CI/CD system to scan code for vulnerabilities, you can generate SARIF file and upload it to {% data variables.product.github %}. The best upload method depends on how you generate the SARIF file.

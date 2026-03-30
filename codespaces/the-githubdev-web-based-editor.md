@@ -9,6 +9,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 49e373ba868ca9263300428a8512b1b05e5cedac $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE] The {% data variables.codespaces.serverless %} editor is currently in {% data variables.release-phases.public_preview %}. You can provide feedback [in our Discussions](https://github.com/community/community/discussions/categories/codespaces).{% ifversion ghec %} Additionally, the {% data variables.codespaces.serverless %} editor is not available on subdomains of {% data variables.enterprise.data_residency_site %}, such as `octocorp.ghe.com`.{% endif %}
 
 ## About the {% data variables.codespaces.serverless %} editor

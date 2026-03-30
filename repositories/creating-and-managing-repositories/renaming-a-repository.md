@@ -12,6 +12,10 @@ versions:
 category:
   - Manage, move, and archive a repository
 ---
+
+<!-- English Revision: 7c8f310a01fcbbf0526323b88eee34c535e532d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you rename a repository, all existing information, with the exception of project site URLs, is automatically redirected to the new name, including:
 
 * Issues

@@ -11,6 +11,10 @@ versions:
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: 0f7ce0f752060040214ebd43aa3294d91867da5a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-settings %}
 1. To disable pull requests entirely, under "Features", deselect **Pull requests**.

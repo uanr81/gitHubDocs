@@ -17,3 +17,7 @@ redirect_from:
   - /code-security/securing-your-organization/meeting-your-specific-security-needs-with-custom-security-configurations
   - /code-security/securing-your-organization
 ---
+
+<!-- English Revision: a68b28f3d80db7a3292e8f527606b31267049a20 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

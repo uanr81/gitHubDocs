@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 3d792f65cccb65ed1ad840ec2c57b431fc1ec230 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About social account administration
 
 {% data reusables.user-settings.user-api %}

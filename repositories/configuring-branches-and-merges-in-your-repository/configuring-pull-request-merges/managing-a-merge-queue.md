@@ -14,6 +14,10 @@ category:
   - Configure merges and pull requests
 ---
 
+<!-- English Revision: 3fdb6217429cd7c29dc1052df235fa254ff22fa0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About merge queues
 
 {% data reusables.pull_requests.merge-queue-overview %}

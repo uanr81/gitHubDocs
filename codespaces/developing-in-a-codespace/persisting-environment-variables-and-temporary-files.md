@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: fbb924b188a1333597d02797d222812915db9f3d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Setting persistent environment variables
 
 You can set persistent custom environment variables in multiple ways, depending on which codespaces, repositories, or users you want the variables to be available to.

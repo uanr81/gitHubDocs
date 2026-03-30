@@ -10,6 +10,10 @@ category:
   - Plan your migration
 ---
 
+<!-- English Revision: f4c814cc41ccb7ff029346655ed21f02094d4983 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About locked repositories
 
 When you migrate repositories to or from {% data variables.product.prodname_dotcom %} products, your origin and destination repositories may be “locked” for migration. While a repository is locked, you cannot make any changes to the repository, such as pushing commits, creating issues, or commenting on pull requests.

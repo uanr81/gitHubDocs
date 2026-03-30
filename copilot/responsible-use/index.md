@@ -23,3 +23,7 @@ redirect_from:
   - /copilot/responsible-use/copilot-text-completion
 contentType: rai
 ---
+
+<!-- English Revision: cd0f1278b2b5b960a40d2c6a8a0aa70fbec3edef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

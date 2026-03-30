@@ -15,3 +15,7 @@ children:
   - /configuring-larger-runners-for-default-setup
   - /codeql-code-scanning-for-compiled-languages
 ---
+
+<!-- English Revision: 41b77bc955416630b11bc5682a47a7ec8eca0f60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

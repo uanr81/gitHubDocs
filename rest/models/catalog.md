@@ -10,6 +10,10 @@ category:
   - Use Copilot and AI services
 ---
 
+<!-- English Revision: aa0081d7aeeb31b11a3e155e1f007c12930be688 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_models %} catalog
 
 You can use the REST API to explore available models in the {% data variables.product.prodname_github_models %} catalog.

@@ -10,6 +10,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: fe9fc289ac54793dd4dfb4e14d9f9f9e346ef6e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are custom {% data variables.product.prodname_codeql %} queries?
 
 Custom queries extend {% data variables.product.prodname_codeql %}'s built-in security analysis to detect vulnerabilities, coding standards, and patterns specific to your codebase.

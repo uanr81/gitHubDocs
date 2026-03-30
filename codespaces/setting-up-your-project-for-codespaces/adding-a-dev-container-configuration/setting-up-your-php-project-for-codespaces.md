@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: ffaac73372db2275953fa4a1d96e4e2a1e7c2f6d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to set up an example PHP project {% data reusables.codespaces.setting-up-project-intro %}

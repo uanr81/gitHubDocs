@@ -12,4 +12,8 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: fc1b32c937723cd64b3c0398acd88ae86626e8d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

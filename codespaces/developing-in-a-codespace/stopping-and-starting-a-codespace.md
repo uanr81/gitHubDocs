@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 96a8fbc5956488a48ccbbbcf29f86b87db5b501c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About stopping and starting a codespace
 
 {% data reusables.codespaces.stopping-a-codespace %}

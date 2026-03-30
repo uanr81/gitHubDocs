@@ -12,6 +12,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 364144f7f96217c03ffff30f6a451e9eb0a32544 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The recommended offboarding approach for your enterprise depends on whether you use personal accounts or {% data variables.product.prodname_emus %}. To learn more about the effects of offboarding users, see [AUTOTITLE](/admin/concepts/identity-and-access-management/user-offboarding).
 
 ## Removing a member from an enterprise with personal accounts

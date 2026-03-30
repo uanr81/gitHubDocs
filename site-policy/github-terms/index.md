@@ -22,3 +22,7 @@ children:
   - /github-copilot-extension-developer-policy
   - /github-secret-scanning-partner-program-agreement
 ---
+
+<!-- English Revision: e076fac58fbdf1aab5bbab8e4e7c67a182718dfb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

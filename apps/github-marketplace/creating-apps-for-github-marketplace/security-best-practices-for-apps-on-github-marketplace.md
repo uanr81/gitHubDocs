@@ -17,6 +17,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 80883d4389d8cb1191353c60feec7cccefc142a7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 Before listing an app on {% data variables.product.prodname_marketplace %}, you should follow the best practices for the type of app that you are listing:

@@ -11,6 +11,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 02e918975e6d14d33224eea1ee4db2ad0c4779a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Enterprise-level {% data variables.copilot.custom_agents_short %} are defined in a specific repository within an organization in your enterprise. Before you can create and use {% data variables.copilot.custom_agents_short %}, you need to create this repository and configure the relevant enterprise settings.
 
 ## Creating a repository for your {% data variables.copilot.custom_agents_short %}

@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-queries/python-queries
 ---
 
+<!-- English Revision: 5d28055f35c20f7fda39340f2c24bc7343c72c2e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_code_quality_short %} uses the following {% data variables.product.prodname_codeql %} queries to analyze Python code and detect code quality issues on:
 
 * Your **default branch**, with results shown on the repository's "{% data variables.code-quality.all_findings %}" dashboard

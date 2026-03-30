@@ -16,6 +16,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: cd8f832aec0a70d085c57b04f89f6ba1202454b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About billing for {% data variables.product.prodname_actions %}
 
 {% ifversion fpt or ghec %}

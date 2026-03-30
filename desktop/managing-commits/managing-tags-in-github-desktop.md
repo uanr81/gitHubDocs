@@ -14,6 +14,10 @@ versions:
 category:
   - Manage commits
 ---
+
+<!-- English Revision: 26dfba9ede4fc6494061644fcd5c16e1f17b5f66 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About tags in {% data variables.product.prodname_desktop %}
 
 {% data variables.product.prodname_desktop %} allows you to create annotated tags. Tags are associated with commits, so you can use a tag to mark an individual point in your repository's history, including a version number for a release. For more information about release tags, see [AUTOTITLE](/repositories/releasing-projects-on-github/about-releases).

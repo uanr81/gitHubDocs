@@ -15,6 +15,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: fe9a086c41afd2054f1f72419b5058b308760f6f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Testing custom queries
 
 {% data variables.product.prodname_codeql %} provides a simple test framework for automated regression testing

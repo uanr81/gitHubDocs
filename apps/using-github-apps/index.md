@@ -26,6 +26,10 @@ children:
   - /privileged-github-apps
 ---
 
+<!-- English Revision: 39aff5a0c3c1c970579441b885737cdda9fdc272 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 | Role | Grant to teams | Grant to existing users | Grant to new users (on invite / SCIM provision) |
 | ---- | ----- | --------------------------- | ----------------------------------- |
 | App manager | | | |

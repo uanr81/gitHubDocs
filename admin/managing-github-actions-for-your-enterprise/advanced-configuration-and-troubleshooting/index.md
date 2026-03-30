@@ -13,3 +13,7 @@ redirect_from:
   - /admin/github-actions/advanced-configuration-and-troubleshooting
 ---
 
+<!-- English Revision: 8499543056af7ceccac4db2d2f1be31921c924bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

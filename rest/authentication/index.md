@@ -15,3 +15,7 @@ children:
   - /permissions-required-for-github-apps
   - /permissions-required-for-fine-grained-personal-access-tokens
 ---
+
+<!-- English Revision: d58c1fe532e52d16d551b2585534665495215aa4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

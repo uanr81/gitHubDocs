@@ -11,6 +11,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 3b73d1fc5512072d4c349f08ca0daf7c52398df5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can allow users to identify their projects' dependencies by enabling the dependency graph for {% data variables.product.prodname_ghe_server %}. For more information, see [Enabling the dependency graph for your enterprise](/admin/code-security/managing-supply-chain-security-for-your-enterprise/enabling-the-dependency-graph-for-your-enterprise).
 
 {% data reusables.dependency-review.dependency-review-enabled-ghes %}

@@ -14,3 +14,7 @@ versions:
 children:
   - /managing-github-advanced-security-features-for-your-enterprise
 ---
+
+<!-- English Revision: 4f784012af3adbe4e14cff97499f41302475a66a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

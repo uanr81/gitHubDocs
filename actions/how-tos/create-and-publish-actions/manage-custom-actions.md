@@ -14,6 +14,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: 1c512f175aad97822ba522a89da92ed8b3bdde04 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Choosing a location for your action
 
 If you're developing an action for other people to use, we recommend keeping the action in its own repository instead of bundling it with other application code. This allows you to version, track, and release the action just like any other software.

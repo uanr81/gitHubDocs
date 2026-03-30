@@ -14,6 +14,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: c7eb892db5d1377f783a89b335d7fb6a937aba9b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-storage-about %}
 
 ## Prerequisites

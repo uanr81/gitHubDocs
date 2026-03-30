@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: f36f05b0b32b5595a939ec2f9a419c3e76d6a1ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How can I learn from code on {% data variables.product.github %}?
 
 Learning from projects on {% data variables.product.github %} is a great way of **learning new techniques** and **finding inspiration** for your own projects.

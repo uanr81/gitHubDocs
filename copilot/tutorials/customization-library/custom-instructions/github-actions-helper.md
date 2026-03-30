@@ -15,14 +15,26 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: 2d913ed990df3b6458746d7d0f418e69bc2a1931 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows a path-specific `actions.instructions.md` file that applies only to {% data variables.product.prodname_actions %} workflow files in your repository, using the `applyTo` field. For more information about path-specific instructions files, see [AUTOTITLE](/copilot/how-tos/configure-custom-instructions/add-repository-instructions#using-one-or-more-instructionsmd-files).
 
 ````text copy
 ---
+
+<!-- English Revision: 2d913ed990df3b6458746d7d0f418e69bc2a1931 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: ".github/workflows/**/*.yml"
 ---
+
+<!-- English Revision: 2d913ed990df3b6458746d7d0f418e69bc2a1931 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 When generating or improving {% data variables.product.prodname_actions %} workflows:
 

@@ -14,6 +14,10 @@ category:
   - Customize and configure a repository
 ---
 
+<!-- English Revision: 26493b23abff4f871e37b38a38fcede13f50cb62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling or disabling {% data variables.product.prodname_discussions %} for your repository
 
 {% data reusables.discussions.enabling-or-disabling-github-discussions-for-your-repository %}

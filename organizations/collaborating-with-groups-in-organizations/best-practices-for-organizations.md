@@ -10,6 +10,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 77e393e2dd8d9f9c490c9b129c5c63d558fde636 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Assign multiple owners
 
 {% data reusables.organizations.org-ownership-recommendation %} For more information, see [AUTOTITLE](/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization).

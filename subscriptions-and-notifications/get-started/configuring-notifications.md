@@ -24,6 +24,10 @@ versions:
 contentType: get-started
 ---
 
+<!-- English Revision: 8e7e997153a528121be59daeb6cf024de923172d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Notification delivery options
 
 You can receive notifications for activity on {% data variables.product.prodname_dotcom %} in the following locations.

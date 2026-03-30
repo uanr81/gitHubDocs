@@ -9,3 +9,7 @@ children:
   - /about-versions-of-github-docs
   - /using-hover-cards-on-github-docs
 ---
+
+<!-- English Revision: 94e2a949b7726ee3a059d12569bdc44b2eee885b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

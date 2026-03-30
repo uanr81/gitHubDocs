@@ -14,6 +14,10 @@ category:
   - Sign in with SSO or a passkey
 ---
 
+<!-- English Revision: 142136f8b6445966a01067123b3b793b8e3685be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authorization of SSH keys
 
 You can authorize an existing SSH key, or create a new SSH key and then authorize it. For more information about creating a new SSH key, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).

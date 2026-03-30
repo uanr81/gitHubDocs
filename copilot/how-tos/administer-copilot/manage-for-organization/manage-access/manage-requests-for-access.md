@@ -19,6 +19,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 88572631c6155d18ba27b6255eae2baf7c5a0234 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 As an organization owner, you can manage requests for {% data variables.copilot.copilot_for_business %} from your organization's settings. Additionally, {% data variables.product.prodname_dotcom %} sends you a weekly email with a summary of all pending requests.
 
 If your organization is owned by an enterprise, before you can approve a request, you may need to request that the enterprise owners enable {% data variables.copilot.copilot_business_short %} for your organization by going to [https://github.com/settings/copilot](https://github.com/settings/copilot) and requesting access under "Get {% data variables.product.prodname_copilot_short %} from an organization."

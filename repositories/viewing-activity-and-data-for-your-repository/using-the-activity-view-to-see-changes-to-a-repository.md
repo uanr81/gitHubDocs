@@ -10,6 +10,10 @@ category:
   - Track repository activity
 ---
 
+<!-- English Revision: 0da513afcf19ee44594a1b09b900060ebdf9e5b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the activity view
 
 The activity view lets you see a detailed history of changes to a repository, such as pushes, merges, force pushes, and branch changes, and associates these changes with commits and authenticated users.

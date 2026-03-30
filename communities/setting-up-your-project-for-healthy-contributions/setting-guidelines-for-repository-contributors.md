@@ -13,6 +13,10 @@ shortTitle: Contributor guidelines
 category:
   - Set up your project for contributions
 ---
+
+<!-- English Revision: 575db58049769ae1254c0743c4d8c1582e63584b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About contributing guidelines
 
 To help your project contributors do good work, you can add a file with contribution guidelines to your project repository's root, `docs`, or `.github` folder. When someone opens a pull request or creates an issue, they will see a link to that file. {% ifversion fpt or ghec %}The link to the contributing guidelines also appears on your repository's `contribute` page. For an example of a `contribute` page, see [github/docs/contribute](https://github.com/github/docs/contribute).{% endif %}

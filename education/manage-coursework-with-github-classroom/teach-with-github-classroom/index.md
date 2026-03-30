@@ -24,3 +24,7 @@ children:
   - /connect-a-learning-management-system-course-to-a-classroom
 shortTitle: Teach
 ---
+
+<!-- English Revision: 30f0f52d53adc016773df0a5ccf052d3d1675378 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

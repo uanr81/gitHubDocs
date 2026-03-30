@@ -22,3 +22,7 @@ children:
   - /encouraging-helpful-contributions-to-your-project-with-labels
 ---
 
+<!-- English Revision: 4c58ae0b5c2161e6424eb10a7917a7ae75e419d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

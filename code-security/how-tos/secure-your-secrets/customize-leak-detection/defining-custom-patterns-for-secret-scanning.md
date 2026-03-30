@@ -16,6 +16,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 71fbb272d7086be989cbf36fc726908057b99bce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion secret-scanning-custom-pattern-ai-generated %}
 
 ## Defining a custom pattern with {% data variables.product.prodname_copilot_short %}

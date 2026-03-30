@@ -9,6 +9,10 @@ shortTitle: Manage bots & service accounts
 category:
   - Manage authentication methods
 ---
+
+<!-- English Revision: e7aa3afe272f7891fb8b0626683f066892499e39 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About managing bots or service accounts with two-factor authentication (2FA)
 
 You should ensure that 2FA is enabled for unattended or shared access accounts in your organization, such as bots and service accounts, so that these accounts stay protected. Enabling 2FA for a bot or service account ensures that users must authenticate with 2FA to sign in to the account on {% data variables.location.product_location %}. It does not affect the account's ability to authenticate with its existing tokens in automations.

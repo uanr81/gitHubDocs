@@ -8,6 +8,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: 002be5cf797b16d030a315c80bd52efbe88c54d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Starring a gist
 
 You can star a gist to add it to the "Starred" page. Starring makes it easy to find a gist again later.

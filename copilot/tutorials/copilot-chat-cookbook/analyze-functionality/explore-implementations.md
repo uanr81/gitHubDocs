@@ -18,6 +18,10 @@ octicon: lightbulb
 contentType: tutorials
 ---
 
+<!-- English Revision: 9955c25952e8c0bcf8ab2316102d5e07c9804dc4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When tasked with implementing new features or enhancing existing ones, developers often face decisions about the best approach to take. {% data variables.copilot.copilot_chat_short %} can assist by analyzing the problem and generating implementation options so that you can explore multiple solutions.
 
 ## Example scenario

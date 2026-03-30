@@ -14,6 +14,10 @@ shortTitle: Push protection
 contentType: concepts
 ---
 
+<!-- English Revision: 3e7d41b1c5abf1d6cb0a740e319620e3294e526a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What is push protection?
 
 Push protection is a {% data variables.product.prodname_secret_scanning %} feature designed to prevent sensitive information, such as secrets or tokens, from ever being pushed to your repository. Unlike {% data variables.product.prodname_secret_scanning %}, which detects secrets after they have been committed, push protection proactively scans your code for secrets during the push process, then blocks the push if any are detected.

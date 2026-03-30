@@ -11,6 +11,10 @@ category:
   - Build with Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 35feb33747a1f2e64c724bc94de047aedeb6fb0d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 You can pass a prompt directly to {% data variables.copilot.copilot_cli_short %} in a single command, without entering an interactive session. This allows you to use {% data variables.product.prodname_copilot_short %} directly from the terminal, but also allows you to use the CLI programmatically in scripts, CI/CD pipelines, and automation workflows.

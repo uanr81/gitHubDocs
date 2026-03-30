@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: a56ed9f11d2ed7878dd65785942aa6d326f9d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What is a secret?
 
 In software development, a secret is a piece of sensitive information that is used to authenticate or authorize access to systems, services, data, and APIs. Examples include:

@@ -13,6 +13,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: d0d1e03466b60430988ca04fa676e9cba6c56b13 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organization owners can set team creation permissions.
 
 If you do not set team creation permissions, all organization members will be able to create teams by default.

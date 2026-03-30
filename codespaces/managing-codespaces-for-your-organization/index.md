@@ -21,3 +21,7 @@ children:
   - /restricting-the-retention-period-for-codespaces
 product: '{% data reusables.gated-features.codespaces-org %}'
 ---
+
+<!-- English Revision: b5fa75b4ecb0bb812e52b0bad3280358e870237a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

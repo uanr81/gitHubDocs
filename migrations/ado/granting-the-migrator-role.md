@@ -10,6 +10,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: 74a2cf3476ff910cee67c70525ed0ce6434f9f02 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To allow someone other than an organization owner to run a migration or download migration logs, you can grant the migrator role to a user or team.
 
 To grant the migrator role using the CLI, you can use the {% data variables.product.prodname_ado2gh_cli %}.

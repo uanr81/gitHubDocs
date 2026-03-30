@@ -25,3 +25,7 @@ children:
 redirect_from:
   - /codespaces/developing-in-codespaces
 ---
+
+<!-- English Revision: c6a8edb66478fc0bc15d1386c9bbb6370212fb80 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

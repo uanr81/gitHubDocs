@@ -15,6 +15,10 @@ category:
   - Build with Copilot CLI
 ---
 
+<!-- English Revision: 2604fc55d4aea24b0c000655203a1ad0aea94b30 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The command-line interface (CLI) for {% data variables.product.prodname_copilot %} allows you to use {% data variables.product.prodname_copilot_short %} directly from your terminal. For more information, see [AUTOTITLE](/copilot/concepts/agents/about-copilot-cli).
 
 ## Prerequisite

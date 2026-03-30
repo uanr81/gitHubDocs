@@ -11,6 +11,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 0fa707303e63d6692219cc5eb34bcb02eba6ea10 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.code-scanning.codeql_workflow %} and compiled languages
 
 {% data variables.product.prodname_code_scanning_caps %} works by running queries against one or more {% data variables.product.prodname_codeql %} databases. Each database contains a representation of the code in a single language in your repository. For the compiled languages {% data variables.code-scanning.compiled_languages %}, the process of populating this database often involves building the code and extracting data.

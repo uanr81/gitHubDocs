@@ -19,6 +19,10 @@ category:
   - Explore and contribute
 ---
 
+<!-- English Revision: f3d635ffcaff9e3dc267175fad6ffcea908a17e6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Open source software powers much of the technology you use daily, from the web browser on your screen to the [NASA Ingenuity helicopter that flew on Mars](https://github.com/readme/featured/nasa-ingenuity-helicopter).
 
 Contributing to open source software allows you to build upon your technical expertise, boost your portfolio, help shape the future of technology, and connect with developers across the globe.

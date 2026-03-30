@@ -10,6 +10,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: f57e965bbc508803ceee6193a7d8bb1967ee7223 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About persistent commit verification
 
 When persistent commit verification is enabled, {% data variables.product.prodname_ghe_server %} stores a verification record alongside each commit when its signature is verified. This record ensures that verified commits maintain their verification status even if signing keys are later rotated, expired, or revoked. For more information about persistent commit verification, see [AUTOTITLE](/authentication/managing-commit-signature-verification/about-commit-signature-verification#persistent-commit-signature-verification).

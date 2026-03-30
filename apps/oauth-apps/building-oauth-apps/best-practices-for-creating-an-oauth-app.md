@@ -10,6 +10,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: 2fdfcfa3ba47100dff6f68ec3aeb184304625b33 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Use a {% data variables.product.prodname_github_app %} instead
 
 If possible, consider using a {% data variables.product.prodname_github_app %} instead of an {% data variables.product.prodname_oauth_app %}. In general, {% data variables.product.prodname_github_apps %} are preferred over {% data variables.product.prodname_oauth_apps %}. {% data variables.product.prodname_github_apps %} use fine-grained permissions, give the user more control over which repositories the app can access, and use short-lived tokens. These properties can harden the security of your app by limiting the damage that could be done if your app's credentials are leaked.

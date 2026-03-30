@@ -13,6 +13,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: fe9dfc483cfd2a967b0cf56b9372e7bf2c727a42 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 ## About templates

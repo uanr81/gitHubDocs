@@ -13,6 +13,10 @@ category:
   - Get started with search
 ---
 
+<!-- English Revision: d702a5ca241a8b83de6dbaefa2e8a869ed0c8525 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion code-search-upgrade %}
 
 > [!NOTE]

@@ -19,6 +19,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 2b0eecaf4014a9769c8246c256ddfe8a8fb5c178 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 # Replacing the {% data variables.release-phases.retired %} {% data variables.product.prodname_copilot_short %} extension
 
 The {% data variables.product.prodname_copilot %} extension for {% data variables.product.prodname_cli %} is {% data variables.release-phases.retired %}. It has been replaced by the new {% data variables.copilot.copilot_cli %}. See [AUTOTITLE](/copilot/concepts/agents/about-copilot-cli).

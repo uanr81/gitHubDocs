@@ -11,6 +11,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 8f9421a50cb6cdb7f0d98b926f5124d0f3dd5dd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.user-settings.enterprise-admin-api-classic-pat-only %}
 
 <!-- Content after this section is automatically generated -->

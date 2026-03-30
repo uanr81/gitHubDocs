@@ -7,6 +7,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: e8261a59f5f2edf151de251d5ae27b182640fdf4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_cli %} extensions
 
 {% data reusables.cli.cli-extensions %} For more information about how to use {% data variables.product.prodname_cli %} extensions, see [AUTOTITLE](/github-cli/github-cli/using-github-cli-extensions).

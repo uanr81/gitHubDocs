@@ -16,6 +16,10 @@ contentType: reference
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: c1cf419ff27f65bee31cb73b3c862cbd0ba7d01c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Administrative ports
 
 Some administrative ports are required to configure {% data variables.location.product_location %} and run certain features. Administrative ports are not required for basic application use by end users.

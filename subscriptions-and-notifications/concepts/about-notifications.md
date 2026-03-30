@@ -16,6 +16,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 0b7b610871179ec2cf5369b30dffa6e602af8aed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Notifications and subscriptions
 
 You can choose to receive ongoing updates about specific activity on {% data variables.product.prodname_dotcom %} through a subscription. Notifications are updates that you receive for specific activity that you are subscribed to.

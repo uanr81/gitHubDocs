@@ -15,6 +15,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 77cdfb34791da5a5cd33c5cf651754d1eb52afaa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 {% data reusables.actions.enterprise-github-hosted-runners %}
 

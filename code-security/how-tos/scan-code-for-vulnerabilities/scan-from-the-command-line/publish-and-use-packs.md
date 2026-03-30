@@ -15,6 +15,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: e0f758f22f989cfb0d401635a66f633504e40140 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec or ghes %}
 
 ## Working with {% data variables.product.prodname_codeql %} packs on {% data variables.enterprise.gh_enterprise %}

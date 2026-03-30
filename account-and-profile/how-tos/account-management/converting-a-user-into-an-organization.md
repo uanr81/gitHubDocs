@@ -19,6 +19,10 @@ category:
   - Change or close your account
 ---
 
+<!-- English Revision: 4c7e51c73a14c05a59dd96c92942c6bb6bf9a349 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 The personal account you want to convert cannot be a member of any organizations. If the personal account you want to convert is a member of an organization, you must leave the organization before you can convert the account.

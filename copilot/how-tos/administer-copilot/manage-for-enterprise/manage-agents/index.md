@@ -11,3 +11,7 @@ children:
   - /manage-copilot-code-review
 contentType: how-tos
 ---
+
+<!-- English Revision: 5bdbb7fb39e9587343a6e8d8e5f368551bbc71ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

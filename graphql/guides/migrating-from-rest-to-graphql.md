@@ -11,6 +11,10 @@ versions:
 shortTitle: Migrate from REST to GraphQL
 ---
 
+<!-- English Revision: ab7188eb835844428c4eb54e9cfe262224e96378 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Differences in API logic
 
 {% data variables.product.company_short %} provides two APIs: a REST API and a GraphQL API. For more information about {% data variables.product.company_short %}'s APIs, see [AUTOTITLE](/rest/overview/about-githubs-apis).

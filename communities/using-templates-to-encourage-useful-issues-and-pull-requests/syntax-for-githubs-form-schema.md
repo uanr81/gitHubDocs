@@ -11,6 +11,10 @@ category:
   - Create issue and pull request templates
 ---
 
+<!-- English Revision: 4e618e41b544fdfa758f347876f51d97b4936f4b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data variables.product.company_short %}'s form schema is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

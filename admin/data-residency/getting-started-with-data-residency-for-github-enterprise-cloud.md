@@ -17,6 +17,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 6b2f2f7967afb7c9187e91c6b01ca01fdf8d821a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you adopt {% data variables.enterprise.data_residency %}, you can choose where your company's code and data are stored.
 
 In this guide, you will:

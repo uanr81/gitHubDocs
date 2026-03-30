@@ -11,6 +11,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: d41421fe8846be78902b890f733293c617dddda6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Visibility of profile information
 
 {% data reusables.profile.profile-visibility %}

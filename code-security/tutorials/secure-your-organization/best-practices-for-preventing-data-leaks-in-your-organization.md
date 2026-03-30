@@ -11,6 +11,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 10d80f43b7658dc684197a2b0e184d374a2ecb8e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About this guide
 
 As an organization owner, preventing exposure of private or sensitive data should be a top priority. Whether intentional or accidental, data leaks can cause substantial risk to the parties involved. While {% data variables.product.prodname_dotcom %} takes measures to help protect you against data leaks, you are also responsible for administering your organization to harden security.
@@ -45,6 +49,10 @@ As an organization owner, you should limit and review access as appropriate for 
 
 Recommendation | More information
 ------------------ | -----------------
+
+<!-- English Revision: 10d80f43b7658dc684197a2b0e184d374a2ecb8e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Disable the ability to fork repositories. | [AUTOTITLE](/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-forking-policy-for-your-repository)
 Disable changing repository visibility. | [AUTOTITLE](/organizations/managing-organization-settings/restricting-repository-visibility-changes-in-your-organization)
 Restrict repository creation to private or internal. |  [AUTOTITLE](/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization)

@@ -20,6 +20,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: a6d0c0010315ae1e01b41dc6516304c4e24bd607 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can access additional features and workflows on {% data variables.location.product_location %} by enabling {% data variables.product.prodname_github_connect %}. See [AUTOTITLE](/admin/configuration/configuring-github-connect/about-github-connect).
 
 ## What happens when {% data variables.product.prodname_github_connect %} is enabled?

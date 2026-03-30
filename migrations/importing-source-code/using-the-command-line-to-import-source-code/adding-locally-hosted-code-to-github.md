@@ -17,6 +17,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 35266c3e17a181dcfb6b5f4334ce54e2f5e9a1ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About importing source code
 
 {% data reusables.repositories.importing-context %}

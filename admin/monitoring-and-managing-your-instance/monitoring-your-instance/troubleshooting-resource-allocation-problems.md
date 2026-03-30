@@ -11,6 +11,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: c22abfc673e644db451fae0091fcea63e1f7938e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting common resource allocation problems on your appliance
 
 > [!NOTE]

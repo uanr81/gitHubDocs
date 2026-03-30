@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: bb9d1ff3c8edd15d4d0e9eee4a7488ee7a86aa06 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Here are some quick links to get you up and running with the GraphQL API:

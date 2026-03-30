@@ -10,6 +10,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 03a1da8689e29be1d3ff4a55d26ecabfffd9c08e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from LDAP to SAML and SCIM
 
 If your {% data variables.product.prodname_ghe_server %} instance currently uses LDAP authentication, you can migrate to SAML single sign-on (SSO) with SCIM provisioning for enhanced user lifecycle management capabilities. This migration allows you to automatically provision, update, and deprovision user accounts from your identity provider (IdP).

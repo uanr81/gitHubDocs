@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 35d937646649d7e2078dacdc60d1bf12c4cb427e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use labels to locate a particular type of issue. The examples below show some commonly used labels that can help you get started. Each label links to a filtered list of open issues in the github/docs repository.
 
 | Label | Description |

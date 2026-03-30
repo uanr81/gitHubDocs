@@ -15,6 +15,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: 4eda4049a15b7406f9f039c722b50efd36eafe07 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.navigate-site-repo %}
 {% data reusables.pages.navigate-publishing-source %}
 {% data reusables.files.add-file %}

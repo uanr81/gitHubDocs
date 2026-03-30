@@ -18,6 +18,10 @@ shortTitle: Configure 2FA recovery
 category:
   - Set up two-factor authentication
 ---
+
+<!-- English Revision: 28cdeb20616bdb7c4770e340e3d5fcf5d62c022b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 In addition to securely storing your two-factor authentication (2FA) recovery codes, we strongly recommend configuring two or more authentication methods to avoid losing access to your account. For more information, see [AUTOTITLE](/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication#configuring-two-factor-authentication-using-a-security-key).
 
 As well as configuring authentication methods, we'd also strongly suggest setting up some 2FA recovery methods which may be helpful if you were ever to lose your authentication methods. Recovery methods available to be configured include: the account's recovery codes file, SSH key(s), {% data variables.product.pat_generic_caps_plural %} (PATs) and verified device(s).

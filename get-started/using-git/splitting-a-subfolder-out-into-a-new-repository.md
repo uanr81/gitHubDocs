@@ -16,6 +16,10 @@ category:
   - Work with Git
 ---
 
+<!-- English Revision: c29a0a3be800cc85ef3f104f89fb0cd06eac4b12 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > You need Git version 2.22.0 or later to follow these instructions, otherwise `git filter-repo` will not work.
 

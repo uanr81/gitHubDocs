@@ -21,3 +21,7 @@ children:
   - /using-the-command-line-to-import-source-code
 shortTitle: Import source code
 ---
+
+<!-- English Revision: 65d5d27bd095813355955bf00fcdee19419375da $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

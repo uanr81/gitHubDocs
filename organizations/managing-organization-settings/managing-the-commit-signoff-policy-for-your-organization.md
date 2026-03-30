@@ -11,6 +11,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 660c00eff4485bbf303b0a6b06614a2bec2e8f98 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About commit signoffs
 
 To affirm that a commit complies with the rules and licensing governing a repository, many organizations require developers to sign off on every commit. If your organization requires commit signoffs, you can make signing off a seamless part of the commit process by enabling compulsory commit signoffs for users committing through {% data variables.product.github %}'s web interface. After you enable compulsory commit signoffs for an organization, every commit made to repositories in that organization through the web interface will automatically be signed off on by the commit author.

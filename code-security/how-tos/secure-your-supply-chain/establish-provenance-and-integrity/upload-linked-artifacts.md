@@ -9,6 +9,10 @@ permissions: Anyone with write access to an organization-owned repository
 shortTitle: Upload linked artifacts
 ---
 
+<!-- English Revision: 8741c985d928adc4767031bc5c668b14feb2a24d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.virtual_registry %} includes storage records and deployment records for artifacts that you build in your organization. Metadata for each artifact is provided by your organization using one of the following methods:
 
 * A workflow containing one of {% data variables.product.company_short %}'s actions for **artifact attestations**

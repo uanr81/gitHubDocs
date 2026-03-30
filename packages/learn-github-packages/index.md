@@ -22,4 +22,8 @@ children:
   - /installing-a-package
   - /deleting-and-restoring-a-package
 ---
+
+<!-- English Revision: 14e51d891a695fe347bd64b8ad5d82cd26df443c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.package_registry.packages-ghes-release-stage %}

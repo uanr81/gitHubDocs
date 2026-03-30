@@ -15,6 +15,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 9418fd21a47a3636cd65f6d54ae2d43908431c01 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_oauth_apps %} and OAuth authorizations of {% data variables.product.prodname_github_apps %}
 
 You can use these endpoints to manage the OAuth tokens that {% data variables.product.prodname_oauth_apps %} or {% data variables.product.prodname_github_apps %} use to access people's accounts on {% data variables.product.github %}.

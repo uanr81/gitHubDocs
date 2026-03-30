@@ -10,6 +10,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: d093e4dd82159c13d7c79f363601b5c34cf71f58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workflow artifacts
 
 An artifact is a file or collection of files produced during a workflow run. Artifacts allow you to persist data after a job has completed, and share that data with another job in the same workflow. For example, you can use artifacts to save your build and test output after a workflow run has ended.

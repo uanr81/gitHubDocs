@@ -8,6 +8,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: a8823cafac99426ab599b52521ce1fad34a2e380 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About disabling webhooks
 
 {% ifversion fpt %}You can disable a webhook that was previously enabled for a repository, organization, {% data variables.product.prodname_marketplace %} account, {% data variables.product.prodname_sponsors %} account, or {% data variables.product.prodname_github_app %}.{% endif %}

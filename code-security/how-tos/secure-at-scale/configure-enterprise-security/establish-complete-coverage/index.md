@@ -13,3 +13,7 @@ children:
   - /applying-a-custom-security-configuration-to-your-enterprise
   - /configuring-additional-secret-scanning-settings-for-your-enterprise
 ---
+
+<!-- English Revision: 78dece7a74c0fcdf7b6ee38473a48a37280b77de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

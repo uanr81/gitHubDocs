@@ -13,6 +13,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: c27a3943aa112a7c8582455508751ab3795b77b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Email already in use
 
 If you see the error message `Error adding EMAIL: email is already in use`, it means the email address is already linked to another {% data variables.product.prodname_dotcom %} account. An email address can only be associated with one {% data variables.product.prodname_dotcom %} account at a time.

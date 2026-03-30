@@ -25,6 +25,10 @@ versions:
 shortTitle: View subscriptions
 contentType: how-tos
 ---
+
+<!-- English Revision: c58116cfb0397847440f7d27643af8d1577b81cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You receive notifications for your subscriptions of ongoing activity on {% data variables.product.github %}. There are many reasons you can be subscribed to a conversation. For more information, see [AUTOTITLE](/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications#notifications-and-subscriptions).
 
 We recommend auditing and unsubscribing from your subscriptions as a part of a healthy notifications workflow. For more information about your options for unsubscribing, see [AUTOTITLE](/account-and-profile/managing-subscriptions-and-notifications-on-github/managing-subscriptions-for-activity-on-github/managing-your-subscriptions).

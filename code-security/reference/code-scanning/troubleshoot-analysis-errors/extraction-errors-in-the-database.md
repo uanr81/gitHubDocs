@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 69d07f33d52286ef4d90558e8ca2d62f2f865383 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-action-version-ghes %}
 
 The {% data variables.product.prodname_codeql %} team constantly works on critical extraction errors to make sure that all source files can be scanned. However, the {% data variables.product.prodname_codeql %} extractors do occasionally generate errors during database creation. {% data variables.product.prodname_codeql %} provides information about extraction errors and warnings generated during database creation in a log file.

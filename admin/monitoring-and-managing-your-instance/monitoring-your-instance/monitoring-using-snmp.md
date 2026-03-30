@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Monitor and audit your enterprise
 ---
+
+<!-- English Revision: 2b5a7995fe3d770d3f78e2a1982c5ab86379e376 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 SNMP is a common standard for monitoring devices over a network. We strongly recommend enabling SNMP so you can monitor the health of {% data variables.location.product_location %} and know when to add more memory, storage, or processor power to the host machine.
 
 {% data variables.product.prodname_enterprise %} has a standard SNMP installation, so you can take advantage of the [many plugins](https://nagios-plugins.org/doc/man/check_snmp.html) available for Nagios or for any other monitoring system.

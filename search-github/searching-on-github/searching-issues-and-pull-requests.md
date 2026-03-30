@@ -14,6 +14,10 @@ shortTitle: Search issues & PRs
 category:
   - Search for work and community content
 ---
+
+<!-- English Revision: 257c35d72a2af86cee4899fb1f2297604edfcf07 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search for issues and pull requests globally across all of {% data variables.product.github %}, or search for issues and pull requests within a particular organization. For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).
 
 > [!TIP]

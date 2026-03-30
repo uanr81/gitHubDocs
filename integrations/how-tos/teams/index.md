@@ -13,3 +13,7 @@ children:
     - /schedule-reminders
 contentType: how-tos
 ---
+
+<!-- English Revision: d246769f59d8648e1ae0f6ac4d832d402ad62a0b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

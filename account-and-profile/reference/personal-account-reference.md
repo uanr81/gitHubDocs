@@ -11,6 +11,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: 2282524984293f9b8dedec2084fe3098a45ad77a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Side effects of account deletion
 
 * {% ifversion fpt or ghec %} All repositories, forks of private repositories, wikis, issues, pull requests and {% data variables.product.prodname_pages %} sites owned by your account will be deleted. Your billing will end immediately. Your username will be available for anyone to use after 90 days.{% else %}

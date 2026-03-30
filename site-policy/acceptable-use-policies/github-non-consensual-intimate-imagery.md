@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-ncii
 ---
 
+<!-- English Revision: bd74959b10fb524e086922788a397a3603f68702 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 GitHub does not tolerate the distribution of non-consensual intimate imagery (NCII). This includes, but is not limited to:
 
 * Private or intimate images or videos shared without the consent of all individuals depicted

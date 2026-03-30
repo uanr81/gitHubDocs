@@ -11,6 +11,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 052ed7701953b07ee5791c568ff78b415ad48d28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About problems with {% data variables.enterprise.management_console %} access
 
 If you experience problems accessing the Management Console, you can try the following troubleshooting steps.

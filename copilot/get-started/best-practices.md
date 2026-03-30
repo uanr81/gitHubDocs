@@ -12,6 +12,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: fd16e744a0cbb20ae8ce8f68bdf50877b8176b9b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Understand {% data variables.product.prodname_copilot_short %}'s strengths and weaknesses
 
 {% data variables.product.prodname_copilot %} is an AI coding assistant that helps you write code faster and with less effort, allowing you to focus more energy on problem solving and collaboration. Before you start working with {% data variables.product.prodname_copilot_short %}, it's important to understand when you should and shouldn't use it.

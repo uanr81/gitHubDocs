@@ -25,6 +25,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 9dcacf67e675efed4dbc86c126916396936cab61 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Software developers and security researchers can secure their code
 using {% data variables.product.prodname_codeql %} analysis. For more information about {% data variables.product.prodname_codeql %}, see [AUTOTITLE](/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql#about-codeql).
 

@@ -14,6 +14,10 @@ shortTitle: View a PR review
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: 45c51d2598687106ac41efed62ebb9e9e8bf6c8c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.search.requested_reviews_search %}
 
 When you view a full review, you'll see the same version of the pull request as the reviewer did at the time of the review.

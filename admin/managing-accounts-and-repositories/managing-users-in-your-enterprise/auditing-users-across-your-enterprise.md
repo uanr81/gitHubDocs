@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: 05318ec0a6014b6ab290842808127ef70c0bd0ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Accessing the audit log
 
 The audit log dashboard gives you a visual display of audit data across your enterprise.

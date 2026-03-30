@@ -17,3 +17,7 @@ children:
   - /setting-up-your-python-project-for-codespaces
 ---
 
+<!-- English Revision: 954f54803173752806489975d1e70fc93166cf16 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

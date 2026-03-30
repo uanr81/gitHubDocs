@@ -13,6 +13,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 6ad6f94e30f2a02d9a46c2883be9b81105df4ad6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codeql %} packs and the {% data variables.product.prodname_codeql_cli %}
 
 {% data reusables.code-scanning.codeql-cli-version-ghes %}

@@ -7,6 +7,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 929fb82017855423779c854777df72de691845c5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This guide will walk you through setting up, configuring and managing {% data variables.location.product_location %} as an enterprise administrator.
 
 {% data variables.product.github %} provides two ways to deploy {% data variables.product.prodname_enterprise %}.

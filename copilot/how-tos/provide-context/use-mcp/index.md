@@ -17,3 +17,7 @@ redirect_from:
   - /copilot/how-tos/context/use-mcp
 contentType: how-tos
 ---
+
+<!-- English Revision: cc08d4230c7383795123a6646865badbe80881ad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

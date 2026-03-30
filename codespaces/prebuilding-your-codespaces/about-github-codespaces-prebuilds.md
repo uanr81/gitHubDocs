@@ -10,6 +10,10 @@ redirect_from:
 product: 'You create and configure prebuilds in your repository''s settings. {% data reusables.gated-features.codespaces-repo %}'
 ---
 
+<!-- English Revision: 0ac8cc7e50d5f6a35200adb909b7f77142d9befe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 {% data reusables.codespaces.prebuilds-definition %}

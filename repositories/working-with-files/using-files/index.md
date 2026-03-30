@@ -12,3 +12,7 @@ children:
   - /downloading-source-code-archives
   - /working-with-non-code-files
 ---
+
+<!-- English Revision: 0d1726ad2cbe3cf0e1f0129d27ef7717ac0ee657 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

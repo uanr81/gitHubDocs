@@ -9,6 +9,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: 8bfab7ba150e5685361a531ec4fe8e0ee2f5bf08 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Enterprise-installed {% data variables.product.prodname_github_apps %} are in {% data variables.release-phases.public_preview %} and subject to change.
 

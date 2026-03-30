@@ -9,6 +9,10 @@ redirect_from:
   - /codespaces/managing-your-codespaces/reviewing-your-security-logs-for-codespaces
 ---
 
+<!-- English Revision: 1bcb1e9a9599324aefc3d65c66dd3930b894769c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About security logs for {% data variables.product.prodname_github_codespaces %}
 
 When you perform an action related to {% data variables.product.prodname_github_codespaces %} in repositories owned by your personal account, you can review the actions in the security log. For information about accessing the log, see [AUTOTITLE](/authentication/keeping-your-account-and-data-secure/reviewing-your-security-log#accessing-your-security-log).

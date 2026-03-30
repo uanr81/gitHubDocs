@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: ae8ef26126f00fc32a2ea29ff4d52b49ed95e915 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About starring
 
 You can use the REST API to star (bookmark) a repository. Stars are shown next to repositories to show an approximate level of interest. Stars have no effect on notifications or the activity feed. For more information, see [AUTOTITLE](/get-started/exploring-projects-on-github/saving-repositories-with-stars).

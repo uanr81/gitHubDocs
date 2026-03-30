@@ -16,6 +16,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: bf58ee1f2f57f13000b0e02a65c29a1bc53e4333 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About testing webhooks
 
 You can test webhook delivery. This will let you verify that {% data variables.product.company_short %} sends a webhook delivery in response to an event that you expect to trigger a webhook delivery.

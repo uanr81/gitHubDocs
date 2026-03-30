@@ -9,6 +9,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 5403e67d869434585ac00f79baadf2543599f80b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 GitHub account names are available on a first-come, first-served basis, and are intended for immediate and active use.
 
 ## What if the username I want is already taken?

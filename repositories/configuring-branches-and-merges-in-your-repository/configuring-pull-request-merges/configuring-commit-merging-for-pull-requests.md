@@ -9,6 +9,10 @@ shortTitle: Configure commit merging
 category:
   - Configure merges and pull requests
 ---
+
+<!-- English Revision: a5c9f32d0c217b0d5d35c3d0c7a693a14c24d5a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.pull_requests.configure_pull_request_merges_intro %}
 
 {% data reusables.repositories.navigate-to-repo %}

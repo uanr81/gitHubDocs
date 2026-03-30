@@ -15,6 +15,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: fe61f99ca616e291b7f2ce510dbdfc3c0dec646e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.essp-intro %}
 
 ## 1. Identify barriers to success

@@ -9,6 +9,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: cfcb758a9ed61f0d637079d0a3dd80e90a499ad3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Automation on {% data variables.product.github %} typically involves multiple components working together. The most important {% data variables.product.github %} native components are:
 
 * **{% data variables.product.prodname_actions %} workflows**, which provide a runtime for executing automation logic. Out of the box, they work within a single repository, but they can be extended to automate across or even outside of repositories.

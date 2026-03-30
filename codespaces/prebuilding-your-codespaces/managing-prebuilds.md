@@ -9,6 +9,10 @@ product: '{% data reusables.gated-features.codespaces-repo %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 60db732b331142baa1bb7676a4d3a2f1102c1bbc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About managing prebuilds
 
 The prebuilds that you configure for a repository are created and updated using a {% data variables.product.prodname_actions %} workflow, managed by the {% data variables.product.prodname_github_codespaces %} service.

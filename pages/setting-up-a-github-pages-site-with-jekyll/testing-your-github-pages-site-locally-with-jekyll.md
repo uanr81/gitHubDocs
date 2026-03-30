@@ -16,6 +16,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: c8348f410a65c1b1bf2199c0dd532875e3fd592b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Anyone with read permissions for a repository can test a {% data variables.product.prodname_pages %} site locally.
 
 ## Prerequisites

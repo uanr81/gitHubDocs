@@ -15,6 +15,10 @@ shortTitle: Git rebase
 category:
   - Work with Git
 ---
+
+<!-- English Revision: 3a9cf64cc7b53920d7a676150f73e0d7e5024e96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Using Git rebase
 
 In this example, we will cover all of the `git rebase` commands available, except for `exec`.

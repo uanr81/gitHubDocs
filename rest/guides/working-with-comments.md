@@ -12,6 +12,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 6aadd77186ab8655123f9bbf0b94b37d68ebba94 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 For any Pull Request, {% data variables.product.github %} provides three kinds of comment views:

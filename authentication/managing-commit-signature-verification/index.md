@@ -35,3 +35,7 @@ children:
   - /displaying-verification-statuses-for-all-of-your-commits
 shortTitle: Verify commit signatures
 ---
+
+<!-- English Revision: 15c2aec192deabd396fda0edec472be008629d9a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

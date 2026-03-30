@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: 93aedde7478015ecccf3806f5117b5b2e5dcb7ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 This prompt file creates professional, comprehensive README files by analyzing your entire project structure and codebase.
@@ -21,9 +25,17 @@ This prompt file creates professional, comprehensive README files by analyzing y
 
 ```text copy
 ---
+
+<!-- English Revision: 93aedde7478015ecccf3806f5117b5b2e5dcb7ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Create a comprehensive README.md file for the project'
 ---
+
+<!-- English Revision: 93aedde7478015ecccf3806f5117b5b2e5dcb7ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Role
 

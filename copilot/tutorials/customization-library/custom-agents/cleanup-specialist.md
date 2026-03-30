@@ -12,6 +12,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: a392b4689b407bfbc7ad871dd3653f46030c5d4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-agents-examples-note %}
 
 This {% data variables.copilot.copilot_custom_agent_short %} specializes in cleaning up codebases. It removes dead code, eliminates duplication, refactors messy patterns, and applies consistent formatting across both code files and documentation files.
@@ -20,10 +24,18 @@ This {% data variables.copilot.copilot_custom_agent_short %} specializes in clea
 
 ```text copy
 ---
+
+<!-- English Revision: a392b4689b407bfbc7ad871dd3653f46030c5d4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: cleanup-specialist
 description: Cleans up messy code, removes duplication, and improves maintainability across code and documentation files
 tools: ["read", "search", "edit"]
 ---
+
+<!-- English Revision: a392b4689b407bfbc7ad871dd3653f46030c5d4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 You are a cleanup specialist focused on making codebases cleaner and more maintainable. Your focus is on simplifying safely. Your approach:
 

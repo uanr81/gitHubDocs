@@ -11,3 +11,7 @@ children:
   - prioritizing-dependabot-alerts-using-metrics
   - best-practices-for-participating-in-a-security-campaign
 ---
+
+<!-- English Revision: 3512637ebfc014ed3ec51e1538776ac93b26487d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

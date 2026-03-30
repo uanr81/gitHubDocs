@@ -13,6 +13,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: fa371c845c67c663602af3b84b254fac87d66d55 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- expires 2027-01-30 -->
 
 <!-- When this expires, check with the stakeholder for release #4079 on whether or not the content is still needed. See https://github.com/github/releases/issues/4079#issuecomment-3954280272 for context. If the content is no longer needed, delete this entire article and all links to it. -->

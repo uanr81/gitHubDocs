@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 2e2dd2a7feba8cf3e549e612f39f5b8e0214d1e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 By default, codespaces time out after 30 minutes of inactivity. When a codespace times out it is stopped and will no longer incur charges for compute usage.

@@ -12,6 +12,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: 89c4951e9dfc1caf1691828c277c276910c5758e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Changing your profile's privacy settings
 
 {% data reusables.user-settings.access_settings %}

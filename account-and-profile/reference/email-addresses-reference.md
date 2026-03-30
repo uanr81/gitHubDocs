@@ -11,6 +11,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: ab49c2d7db80535d94e0d830f03f7c07d6233a80 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Email verification restrictions
 
 {% data reusables.user-settings.no-verification-disposable-emails %}

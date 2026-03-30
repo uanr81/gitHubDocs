@@ -9,6 +9,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 654243a1bca108fef633f7b1134886bda07435b5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 To automate a process securely, you can create a {% data variables.product.prodname_github_app %} owned by an enterprise account, then install the app in the enterprise or organization where the automation will take place.

@@ -9,6 +9,10 @@ versions:
 contentType: get-started
 shortTitle: Secure organization quickstart
 ---
+
+<!-- English Revision: 923a801e1e04413297b49d9883f8f293d37f6572 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Reminder that this article describes the process for older versions of GHES. GHES 3.12 - 3.14 only. All other versions see "Securing your organization" instead.-->
 
 ## Introduction

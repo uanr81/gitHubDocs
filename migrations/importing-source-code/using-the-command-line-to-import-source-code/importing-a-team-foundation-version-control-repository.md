@@ -10,6 +10,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 2bd9aa07d40c7450b63d2844ebbcc941e2c19a8b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About imports from Team Foundation Version Control
 
 We recommend using Azure Repos to convert your Team Foundation Version Control (TFVC) repository to Git. However, Azure Repos only migrates up to 180 days of history. If you wish to retain more history, you can use `git-tfs` instead.

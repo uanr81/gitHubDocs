@@ -10,6 +10,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 2f44d50f0941493fa888e1a1c1acab96e29a44ba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By default, {% data variables.product.prodname_github_codespaces %} are automatically deleted after they have been stopped and have remained inactive for 30 days.
 
 However, because {% data variables.product.prodname_github_codespaces %} incurs storage charges, you may prefer to reduce the retention period by changing your default period in your personal settings for {% data variables.product.prodname_github_codespaces %}. For more information about storage charges, see [AUTOTITLE](/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#codespaces-pricing).

@@ -24,6 +24,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 18444475ad61ab464f8a5ce738c94074271c99b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Removing collaborator permissions from a person contributing to a repository
 
 {% data reusables.repositories.navigate-to-repo %}

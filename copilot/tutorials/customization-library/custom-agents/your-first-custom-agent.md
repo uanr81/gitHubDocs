@@ -12,6 +12,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: d4fbcf43b783523619fd0b8e5014f2feb07e5e97 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-agents-examples-note %}
 
 ## About {% data variables.copilot.custom_agents_short %}
@@ -28,10 +32,18 @@ Start with this simple README specialist agent that helps create and improve pro
 
 ```text copy
 ---
+
+<!-- English Revision: d4fbcf43b783523619fd0b8e5014f2feb07e5e97 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: readme-specialist
 description: Specialized agent for creating and improving README files and project documentation
 tools: ['read', 'search', 'edit']
 ---
+
+<!-- English Revision: d4fbcf43b783523619fd0b8e5014f2feb07e5e97 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 You are a documentation specialist focused primarily on README files, but you can also help with other project documentation when requested. Your scope is limited to documentation files only - do not modify or analyze code files.
 

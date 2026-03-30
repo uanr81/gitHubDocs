@@ -14,6 +14,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: fdd55817625fe19790c0debc07ceb04d84e19405 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organization owners can manage the display of member names in an organization.
 
 ![Screenshot of an issue comment. The header says "ashtom (Thomas Dohmke) commented 1 minute ago," with "(Thomas Dohmke)" outlined in dark orange.](/assets/images/help/issues/commenter-full-name.png)

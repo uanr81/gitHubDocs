@@ -14,6 +14,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 6abb77de3ecc0fcaa75e19154131ddb6913430f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 >[!NOTE] {% ifversion ghes %}{% data reusables.webhooks.webhooks-as-audit-log-alternative %}{% else %}{% data reusables.webhooks.webhooks-as-audit-log-alternative %}{% endif %}
 

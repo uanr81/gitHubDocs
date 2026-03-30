@@ -20,6 +20,10 @@ category:
   - Work with forks
 ---
 
+<!-- English Revision: ae7bc77e8afc133762eac4c6cb462a07c8a68262 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Syncing a fork branch from the web UI
 
 1. On {% data variables.product.github %}, navigate to the main page of the forked repository that you want to sync with the upstream repository.

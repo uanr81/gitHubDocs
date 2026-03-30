@@ -14,6 +14,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 359d27aa98dc9a5683aa0cc5bedef88b7a394f75 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The new billing platform provides you with the tools to:
 
 * **Get insights** into usage trends to understand how your resources are being used.

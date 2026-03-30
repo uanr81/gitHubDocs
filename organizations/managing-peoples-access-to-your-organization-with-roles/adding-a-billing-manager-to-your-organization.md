@@ -12,6 +12,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 1d5300c2169f9de2a8739d9f77b0e8bc1c860514 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Members of your organization's Owners team can give _billing manager_ permissions to people. Once a person accepts their invitation to become a billing manager for your organization, they can invite additional people to be billing managers.
 
 > [!NOTE]

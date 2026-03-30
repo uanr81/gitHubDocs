@@ -16,6 +16,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: d04036d1ebd784f75079263ba2abcd9a0dd84250 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This article tells you how to set up {% data variables.copilot.copilot_code-review_short %} to review pull requests automatically. For an overview of automatic pull request reviews, see [AUTOTITLE](/copilot/concepts/code-review#about-automatic-pull-request-reviews).

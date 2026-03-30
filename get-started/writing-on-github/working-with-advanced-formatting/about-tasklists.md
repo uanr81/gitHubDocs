@@ -17,6 +17,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: 9630e014570645f360772c2a28f77e70395bc59c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About tasklists
 
 > [!IMPORTANT]

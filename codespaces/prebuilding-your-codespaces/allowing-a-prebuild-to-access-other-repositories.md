@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-repo %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 8895ec55dc1a8993233cff83dda41959d65acb4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By default, the {% data variables.product.prodname_actions %} workflow for a prebuild configuration can only access its own repository contents. Your project may use additional resources, located elsewhere, to build the development environment.
 
 ## Allowing a prebuild read access to external resources

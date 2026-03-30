@@ -10,6 +10,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 327bf4c1ae8c12884619ca561438f5da7eb4d411 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About default environment variables
 
 {% data variables.product.prodname_dotcom %} sets default environment variables for every codespace. Commands run in codespaces can create, read, and modify environment variables.

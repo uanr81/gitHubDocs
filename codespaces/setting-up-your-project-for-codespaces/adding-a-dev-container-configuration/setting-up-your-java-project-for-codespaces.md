@@ -12,6 +12,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: b195dffb695fcd54df2e8b1559775c479799260a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to set up an example Java project {% data reusables.codespaces.setting-up-project-intro %}

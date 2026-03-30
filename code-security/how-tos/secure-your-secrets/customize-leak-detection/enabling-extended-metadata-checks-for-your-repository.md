@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/secret-scanning/enabling-secret-scanning-features/enabling-extended-metadata-checks-for-your-repository
 ---
 
+<!-- English Revision: bca36230bffb84fc01a86a2265d751bfaff09f25 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.secret-scanning.metadata-checks-public-preview %}
 
 {% data reusables.secret-scanning.extended-metadata-checks-note %}

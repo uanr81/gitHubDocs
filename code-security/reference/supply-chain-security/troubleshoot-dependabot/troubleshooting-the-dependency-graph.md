@@ -13,6 +13,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 153ed1c524aec76ea984d01c479eca509d8d760a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.result-discrepancy %}
 
 ## Does the dependency graph only find dependencies in manifests and lockfiles?

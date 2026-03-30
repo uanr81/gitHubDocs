@@ -10,6 +10,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: b225c10f309a96beb10f0f459b255b79d2595cab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About domain verification for GitHub Pages
 
 When you verify a custom domain for your personal account, only repositories owned by your personal account may be used to publish a {% data variables.product.prodname_pages %} site to the verified custom domain or the domain's immediate subdomains. Similarly, when you verify a custom domain for your organization, only repositories owned by that organization may be used to publish a {% data variables.product.prodname_pages %} site to the verified custom domain or the domain's immediate subdomains.

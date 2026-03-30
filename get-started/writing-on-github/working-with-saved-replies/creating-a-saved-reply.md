@@ -12,6 +12,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: 1de3b078937ee1612db37f2d9ba7f7cbb63d9468 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.saved_replies %}
 1. Under "Add a saved reply", add a title for your saved reply.

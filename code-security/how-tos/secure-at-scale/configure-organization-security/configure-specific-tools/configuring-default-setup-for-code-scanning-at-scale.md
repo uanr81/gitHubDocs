@@ -15,6 +15,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 61705c15d4c8a522f2a0f772baf3ad69b25239a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 With default setup for {% data variables.product.prodname_code_scanning %}, you can quickly secure code in repositories across your organization. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/setup-types).
 
 For repositories that are not suitable for default setup, you can configure advanced setup at the repository level, or at the organization level using a script.

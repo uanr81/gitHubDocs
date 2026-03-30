@@ -13,6 +13,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: ff2a52050edb76fe76b9a3baa37d2f590b9deab4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_chat %} can help you create tables for various purposes, such as organizing data, comparing options, or summarizing information. By using tables, you can present information in a clear and structured way that is easy to read and understand. You can ask {% data variables.copilot.copilot_chat_short %} to generate tables based on existing data or to create empty tables based on your specific requirements.
 
 ## Example scenario

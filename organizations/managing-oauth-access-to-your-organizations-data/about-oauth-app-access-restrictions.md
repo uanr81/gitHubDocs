@@ -14,6 +14,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: bd62ccfe5191d8d4f32075fee434bae8c340be33 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_oauth_app %} access restrictions
 
 {% data reusables.apps.oauth-app-access-restrictions %}

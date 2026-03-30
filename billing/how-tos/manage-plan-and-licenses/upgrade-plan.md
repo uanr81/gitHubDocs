@@ -30,6 +30,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 024853a1adfa239b75ec636510f12c114187932c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Upgrading your personal account's plan
 
 You can upgrade your personal account from {% data variables.product.prodname_free_user %} to {% data variables.product.prodname_pro %} to get advanced code review tools on private repositories owned by your personal account.

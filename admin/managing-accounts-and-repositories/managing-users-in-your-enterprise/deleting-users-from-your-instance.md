@@ -10,6 +10,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: f09479a4117f7472456194656a5f8bf94843c5a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What happens when I delete a user account?
 
 Deleting a user account removes all repositories, forks of private repositories, wikis, issues, pull requests, pages, and packages and container images owned by the user account. By deleting a user account, **you may break software projects and workflows that depend on these things.**

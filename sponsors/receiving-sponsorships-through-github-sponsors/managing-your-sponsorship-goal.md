@@ -11,6 +11,10 @@ shortTitle: Manage sponsor goals
 contentType: how-tos
 ---
 
+<!-- English Revision: f7fbf729bde2aed9b9b53f0863591df49db49f68 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsorship goals
 
 You can set a funding goal for your sponsored account and share the goal with your community. Goals help you understand the impact you have in the open source community and build up your presence in the {% data variables.product.prodname_sponsors %} program.

@@ -12,6 +12,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: 279e84958cd446b118c7f176c3b753b15b661b9f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deployment branch policies
 
 You can use the REST API to specify custom name patterns that branches must match in order to deploy to an environment. The `deployment_branch_policy.custom_branch_policies` property for the environment must be set to `true` to use these endpoints. To update the `deployment_branch_policy` for an environment, see [AUTOTITLE](/rest/deployments/environments#create-or-update-an-environment).

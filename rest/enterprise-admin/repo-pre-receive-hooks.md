@@ -12,6 +12,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 238628067304e436876ad31197898104e6382eba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository pre-receive hooks
 
 {% data reusables.user-settings.enterprise-admin-api-classic-pat-only %}

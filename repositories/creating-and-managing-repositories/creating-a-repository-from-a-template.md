@@ -14,6 +14,10 @@ shortTitle: Create from a template
 category:
   - Create and set up a repository
 ---
+
+<!-- English Revision: 5bf06569206df73f05cb63f1667c6193280b184e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About repository templates
 
 {% data reusables.repositories.about-template-repositories %} For more information about creation of a repository template, see [AUTOTITLE](/repositories/creating-and-managing-repositories/creating-a-template-repository).

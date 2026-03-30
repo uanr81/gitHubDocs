@@ -10,6 +10,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: 52c71fbe00669188c0dd10f8ed85db4e62d1da18 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can enable the "Linked pull requests" and "Reviewers" fields on your projects to see information about a pull request, making a project the way to plan and track your issues, pull request, and code.
 
 ## Enabling the Linked pull requests field

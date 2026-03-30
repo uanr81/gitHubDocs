@@ -10,6 +10,10 @@ category:
   - Configure Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 8c6ad21f9c2489c0aff517d398d32edef765ecbd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.copilot_cli_short %} has several configuration options that control what it can access and do on your behalf.

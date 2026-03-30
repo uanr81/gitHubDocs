@@ -12,6 +12,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: d9f507f6cfeeb451912c08ff1121ee4b4c4f532e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.visual_studio.prodname_vss_ghe %} is a combined offering and knowledge of roles in both systems is useful.
 
 ## {% data variables.product.prodname_vs %} roles

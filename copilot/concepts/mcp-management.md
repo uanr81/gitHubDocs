@@ -10,6 +10,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 0851d996cbeab6437a66f9bf57954f13041ee540 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can manage Model Context Protocol (MCP) server usage in your organization or enterprise by configuring a series of MCP policies on {% data variables.product.prodname_dotcom_the_website %}. Through these policies, you can allow or block MCP server usage entirely, or restrict access to a list of servers that you define in an MCP registry.
 
 ## MCP registries

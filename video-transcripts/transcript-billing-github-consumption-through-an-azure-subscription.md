@@ -9,6 +9,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 1229bf5ad5c8e72de957729e449851d683eaa41e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 [Title card: "GitHub consolidated billing on Azure."]
 
 T.J.: Hello, everyone. Thank you for joining us to learn how you can bill your GitHub consumption through Azure.

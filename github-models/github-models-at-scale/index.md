@@ -9,3 +9,7 @@ children:
   - /using-your-own-api-keys-in-github-models
 ---
 
+<!-- English Revision: 17066195cd965a81b1217a7b318b97a7065bbfe6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

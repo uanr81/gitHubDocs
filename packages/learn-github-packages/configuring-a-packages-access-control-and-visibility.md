@@ -11,6 +11,10 @@ versions:
   ghes: '*'
 shortTitle: Access control & visibility
 ---
+
+<!-- English Revision: 32bf21eb728af0edf455fe7eca83c606741f1672 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.package_registry.container-registry-ghes-beta %}
 
 A package can inherit its visibility and access permissions from a repository, or, for registries that support granular permissions, you can set the visibility and permissions of the package separately from a repository.

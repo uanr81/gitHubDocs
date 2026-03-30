@@ -17,6 +17,10 @@ category:
   - Triage and organize issues
 ---
 
+<!-- English Revision: b0116634d2b0016ba7184be132419fd88a0d9d7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-issues %}
 1. In the list of issues, click the issue you'd like to pin.

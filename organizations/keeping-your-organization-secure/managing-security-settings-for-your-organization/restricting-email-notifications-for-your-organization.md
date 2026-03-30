@@ -17,6 +17,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: 73af86de5c14628c6dd475de4293add700ac3f87 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About email restrictions
 
 When restricted email notifications are enabled in an organization, members can only use an email address associated with a verified or approved domain to receive email notifications about organization activity. For more information, see [AUTOTITLE](/organizations/managing-organization-settings/verifying-or-approving-a-domain-for-your-organization).

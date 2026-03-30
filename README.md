@@ -349,6 +349,10 @@ For example, to version a table row, instead of adding liquid versioning for the
 ```
 Column A | Column B | Column C
 ---------|----------|---------
+
+<!-- English Revision: 4c2a3dc2aa1b488b31185f02d8078a1a7aa46387 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 This row is for all versions | B1 | C1{% ifversion ghes %}
 This row is for GHES only | B2 | C2{% endif %}
 This row is for all versions | B3 | C3
@@ -359,6 +363,10 @@ You can include the liquid versioning on its own line and use whitespace control
 ```
 Column A | Column B | Column C
 ---------|----------|---------
+
+<!-- English Revision: 4c2a3dc2aa1b488b31185f02d8078a1a7aa46387 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 This row is for all versions | B1 | C1
 {%- ifversion ghes %}
 This row is for GHES only | B2 | C2

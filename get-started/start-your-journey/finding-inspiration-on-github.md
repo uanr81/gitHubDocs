@@ -18,6 +18,10 @@ category:
   - Explore and contribute
 ---
 
+<!-- English Revision: 52f833bf6db0d6a5fae6387344b93575f0b6150c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% ifversion fpt or ghec %}{% data variables.product.github %} is a vast open-source community. {% endif %}You can explore {% data variables.product.github %} to find interesting repositories, topics, code, people, and organizations that can inspire your own work, or support your own learning.

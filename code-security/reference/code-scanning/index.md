@@ -17,3 +17,7 @@ children:
   - code-scanning-logs
 ---
 
+<!-- English Revision: 62a83e160efca1491966ba0f4d5c28e1c2fa50a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

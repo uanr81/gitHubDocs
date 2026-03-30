@@ -13,3 +13,7 @@ children:
   - /using-the-content-linter
   - /label-reference
 ---
+
+<!-- English Revision: 27cc6559123cdc22fd0a3f540b387efd17f038de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

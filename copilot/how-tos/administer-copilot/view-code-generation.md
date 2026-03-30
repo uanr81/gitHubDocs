@@ -15,6 +15,10 @@ category:
   - Track Copilot usage
 ---
 
+<!-- English Revision: cdcc5789c2709379ffe3a802b09ea47806f3a9bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By comparing user-initiated and agent-initiated activity across models, languages, and modes, you can see how teams are adopting AI-assisted and agent-driven development.
 
 The dashboard shows aggregated code generation activity, including:

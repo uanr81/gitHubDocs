@@ -10,3 +10,7 @@ children:
   - /configuring-charts
 allowTitleToDifferFromFilename: true
 ---
+
+<!-- English Revision: e1cb38ae35e96e5a5140e755ed5f2f139d4c994a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

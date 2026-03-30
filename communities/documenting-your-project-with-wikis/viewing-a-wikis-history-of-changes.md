@@ -15,6 +15,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: 9c950ac7a0be2db6563ddaaab3ba3747b07f2be5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing wiki history
 
 Wiki history includes:

@@ -16,6 +16,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: d0bd8ee0489365e3f4f405932b8cbb2feb6fe7ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Benefits of migrating from {% data variables.product.prodname_oauth_apps %} to {% data variables.product.prodname_github_apps %}
 
 {% data variables.product.prodname_github_apps %} are the recommended way to integrate with {% data variables.product.company_short %}. {% data variables.product.prodname_github_apps %} offer many advantages over {% data variables.product.prodname_oauth_apps %}, including:

@@ -15,6 +15,10 @@ versions:
 category:
   - Search for code
 ---
+
+<!-- English Revision: fad53cc7b275b6c5e39c57a716bcb561026cf3f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion code-search-upgrade %}
 
 > [!NOTE]

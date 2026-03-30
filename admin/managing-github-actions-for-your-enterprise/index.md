@@ -16,4 +16,8 @@ children:
 shortTitle: GitHub Actions
 ---
 
+<!-- English Revision: 4a8592b48b3af226c4fe63a10a7856e77ca72788 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}

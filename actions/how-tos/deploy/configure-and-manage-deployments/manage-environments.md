@@ -24,6 +24,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 30b0e880a5d85c2ec4108ae52cb3516b3c930d1e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 {% ifversion fpt %}

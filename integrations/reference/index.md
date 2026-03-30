@@ -12,3 +12,7 @@ children:
     - /teams-command-reference
 contentType: reference
 ---
+
+<!-- English Revision: 58bcb6e29698e3e147abf5d4843ccd68e7f42c1e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

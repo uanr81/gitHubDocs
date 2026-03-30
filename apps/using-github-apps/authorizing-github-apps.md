@@ -13,6 +13,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: 9dcf011a4aabfdc83a5e03539ba5318b07c80cfb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authorizing {% data variables.product.prodname_github_apps %}
 
 Applications that are not owned by you, your organization, or {% data variables.product.prodname_marketplace %} may need to verify your {% data variables.product.github %} identity or interact with {% data variables.product.github %} on your behalf. These applications can request authorization for a {% data variables.product.prodname_github_app %} to perform these actions. If an application requests authorization, it will redirect you to a {% data variables.product.github %} page prompting you to authorize the app.

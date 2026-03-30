@@ -12,6 +12,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: b2faba6184e8ccd500695db32de5a32a9531d976 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.spark-business-intro %}
 
 > [!NOTE]

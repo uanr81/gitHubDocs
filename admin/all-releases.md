@@ -9,6 +9,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 8bb5c94b80975e624fcec7b0f4d363147667c846 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.constantly-improving %} See [AUTOTITLE](/admin/overview/about-upgrades-to-new-releases).
 
 ## Releases of {% data variables.product.prodname_ghe_server %}

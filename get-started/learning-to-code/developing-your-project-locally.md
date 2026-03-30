@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 9633cd0f6e618c62832a04ffd6f2b59f509c60ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Local development means setting up and **running your project on your own computer** instead of in the cloud or on a remote server. When you develop locally, you can work on your code without an internet connection and experiment without affecting the live application.

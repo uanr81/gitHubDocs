@@ -13,6 +13,10 @@ versions:
 category:
   - Set up GitHub Desktop
 ---
+
+<!-- English Revision: a01a7d0881722b545b5a36bb4f89588f416ef8d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Part 1: Installing {% data variables.product.prodname_desktop %}
 
 You can install {% data variables.product.prodname_desktop %} on any supported operating system. For more information, see [AUTOTITLE](/desktop/overview/supported-operating-systems-for-github-desktop).

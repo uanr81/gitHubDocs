@@ -18,6 +18,10 @@ category:
   - Work with files
 ---
 
+<!-- English Revision: b974afaaa0b0bfbdf9d374d4fa25cf17f0c79403 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Editing files in your repository
 
 > [!TIP]

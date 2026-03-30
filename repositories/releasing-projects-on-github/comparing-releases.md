@@ -12,6 +12,10 @@ redirect_from:
 category:
   - Release software
 ---
+
+<!-- English Revision: 46d3ba86c7e08dd7356160d7c507c22c3754e5a3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.releases %}
 

@@ -13,6 +13,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: 511f7ad8116b64f9a71491ce3c97431b135c5fd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use text fields to include notes or any other freeform text in your project.
 
 Text fields can be used in filters, for example: `field:"exact text"`. Text fields and item titles will also be used if you filter for text without specifying a field.

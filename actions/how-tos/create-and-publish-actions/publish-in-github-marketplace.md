@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d34696277176a72edb91f77e88be7a163bde1aab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 >[!NOTE]

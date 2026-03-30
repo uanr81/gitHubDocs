@@ -10,6 +10,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 144e28d7a325b1aa87fe94957d55969b5052bd23 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.repo-policy-rules-preview %}
 
 {% data reusables.enterprise.repo-policy-rules-intro %}

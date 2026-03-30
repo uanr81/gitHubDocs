@@ -10,6 +10,10 @@ product: Organizations on {% data variables.product.prodname_team %} and {% data
 contentType: how-tos
 ---
 
+<!-- English Revision: 7c315c7e35e3053187ff2cdb42250fb8c9d436e5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 If you're the owner of an organization on a {% data variables.product.prodname_team %} or {% data variables.product.prodname_ghe_cloud %} plan, you can pay for your members' and collaborators' usage of {% data variables.product.prodname_github_codespaces %}. Paying for usage will allow people to use {% data variables.product.prodname_github_codespaces %} to work in your repositories without having to do so at their own expense and will give your organization more control over the codespaces created from your repositories.

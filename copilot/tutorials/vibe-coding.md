@@ -9,6 +9,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 14481d1ac5e9d36719cf533ab4a0c936bd8ef6dd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_copilot_short %} allows you to create a whole new application from scratch, add features, or alter the user interface, without writing a line of code yourself. You can work with {% data variables.product.prodname_copilot_short %}, entering prompts in the chat view—using the AI as your coding partner—and leave all of the actual coding to {% data variables.product.prodname_copilot_short %}.

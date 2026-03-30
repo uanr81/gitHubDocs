@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: eff9ecaf1227cd4ad20fded139a055f3ba9e422e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This guide assumes that you have planned and started a trial of {% data variables.product.prodname_GHAS %} for an existing or trial {% data variables.product.github %} enterprise account, see [AUTOTITLE](/code-security/trialing-github-advanced-security/planning-a-trial-of-ghas).
 
 ## Introduction

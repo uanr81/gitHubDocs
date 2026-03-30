@@ -19,6 +19,10 @@ category:
   - Build and test code
 ---
 
+<!-- English Revision: d3cdce81985b9056821a8125bc542953e1d08824 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to create a workflow that publishes Node.js packages to the {% data variables.product.prodname_registry %} and npm registries after continuous integration (CI) tests pass.

@@ -19,3 +19,7 @@ redirect_from:
   - /code-security/code-scanning/troubleshooting-sarif-uploads
   - /code-security/how-tos/scan-code-for-vulnerabilities/troubleshooting/troubleshooting-sarif-uploads
 ---
+
+<!-- English Revision: 7839fac52337f2f1dc00d140830fa866a0fa96b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -10,6 +10,10 @@ category:
   - Plan your migration
 ---
 
+<!-- English Revision: ceda1a01dd91bb6d5ae7d1b5a0a5e70cac02e490 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migration paths to {% data variables.product.prodname_dotcom %}
 
 {% data reusables.migrations.about-migrations %}

@@ -8,6 +8,10 @@ category:
   - Set up GitHub Classroom
 ---
 
+<!-- English Revision: 03af5b4b0d7f413d3b9f4ffeededba28cbb4ea05 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_classroom %}
 
 {% data variables.product.prodname_classroom %} is a teaching tool that lets teachers and school administrators create and manage digital classrooms and assignments. You can create assignments for individual students or groups of students, set due dates, and track assignments on your teacher dashboard. Additionally, {% data variables.product.prodname_classroom %} has many features that simplify tasks like providing feedback, grading assignments, and integrating your existing teaching tools.

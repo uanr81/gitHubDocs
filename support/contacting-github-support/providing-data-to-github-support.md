@@ -14,6 +14,10 @@ redirect_from:
   - /admin/enterprise-support/receiving-help-from-github-support/providing-data-to-github-support
 ---
 
+<!-- English Revision: eb74fd14a45044560bd2d79d9e0e25a5876cf47b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About diagnostic files and support bundles
 
 To help you troubleshoot issues with a {% data variables.product.prodname_ghe_server %} instance in your environment, {% data variables.contact.github_support %} may request one or more types of data.

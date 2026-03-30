@@ -32,3 +32,7 @@ carousels:
     - /phase-5-migrate-your-repositories-from-azure-devops-to-github
     - /phase-6-follow-up-tasks
 ---
+
+<!-- English Revision: fe1378d1e1d822269f82211a162c51e754c190a3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

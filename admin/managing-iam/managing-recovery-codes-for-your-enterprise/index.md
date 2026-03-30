@@ -11,3 +11,7 @@ redirect_from:
   - /admin/identity-and-access-management/managing-recovery-codes-for-your-enterprise
 ---
 
+<!-- English Revision: 56abdc815ca28e1058388f8389b4abcbc665399b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

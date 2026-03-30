@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/dependabot/dependabot-version-updates/optimizing-pr-creation-version-updates
 ---
 
+<!-- English Revision: b7143366eac86f47bc01f4cc179f33281d4037a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By default, {% data variables.product.prodname_dependabot %} opens a new pull request to update each dependency. When you enable security updates, new pull requests are opened when a vulnerable dependency is found. When you configure version updates for one or more ecosystems, new pull requests are opened when new versions of dependencies are available, with the frequency defined in the `dependabot.yml` file.
 
 If your project has many dependencies, you might find that you have a very large number of {% data variables.product.prodname_dependabot %} pull requests to review and merge, which can quickly become difficult to manage.

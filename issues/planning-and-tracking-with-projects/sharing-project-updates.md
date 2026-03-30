@@ -14,6 +14,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: 8387733ec0946b12353245cf72b8358dc47bc1df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About status updates
 
 You can keep your team up to date and share high-level overviews, which people can use to determine the status of your project. You can set a status, such as "On track" or "At risk", to allow people to quickly determine the current state of the project. You can also set start dates and target dates. Your status update can also contain a message that supports formatting with Markdown.

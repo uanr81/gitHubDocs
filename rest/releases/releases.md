@@ -12,6 +12,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 5a3b06b242122f6455b2a442c7164639500fef81 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > These endpoints replace the endpoints to manage downloads. You can retrieve the download count and browser download URL from these endpoints.
 

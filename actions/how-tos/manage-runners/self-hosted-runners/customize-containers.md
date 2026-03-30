@@ -14,6 +14,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 80039df90b46874d430b2307ae61f25adc2093e7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > This feature is currently in {% data variables.release-phases.public_preview %} and is subject to change.
 

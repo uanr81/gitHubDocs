@@ -18,6 +18,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 7268854f1feed5d61ac1dea71b0639afe627fd51 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About unauthenticated sign-ups
 
 {% data reusables.enterprise_user_management.built-in-authentication-new-accounts %} {% data reusables.enterprise_user_management.unauthenticated-sign-ups %} You can disable unauthenticated sign-ups and require an invitation to create a new user account on your instance.

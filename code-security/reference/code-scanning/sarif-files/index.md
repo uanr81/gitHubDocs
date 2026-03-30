@@ -11,3 +11,7 @@ children:
   - /sarif-support-for-code-scanning
   - /troubleshoot-sarif-uploads
 ---
+
+<!-- English Revision: 7f2b8ce3e570408d682ffe6fcbdc3e20469339f0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

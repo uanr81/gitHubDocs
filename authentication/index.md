@@ -52,3 +52,7 @@ children:
   - /managing-commit-signature-verification
   - /troubleshooting-commit-signature-verification
 ---
+
+<!-- English Revision: 8314aa0e5e7e433a0bd64e184502d0b6303dc814 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

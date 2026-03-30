@@ -7,6 +7,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 3b1db0f8173d273487e3efa13a5ac1eda4c10cf6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About {% data variables.product.prodname_discussions %}
 

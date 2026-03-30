@@ -17,3 +17,7 @@ children:
   - /enabling-validity-checks-for-your-repository
   - /enabling-extended-metadata-checks-for-your-repository
 ---
+
+<!-- English Revision: 5b6354bcd62f0df52c46447ad796eb38e6fd3c5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

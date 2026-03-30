@@ -14,6 +14,10 @@ shortTitle: Methods & functions
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: de7ca8a610f196023b1787dff39c7cb68e802518 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Anyone with read access to a repository can see a summary list of the functions and methods changes in certain files of a pull request.
 
 The summary list of methods and functions is created from these supported file types:

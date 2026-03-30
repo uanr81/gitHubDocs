@@ -10,6 +10,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: d9361150cb2af79487a572ab2de30aa926baa6de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Step 1: Install the {% data variables.product.prodname_ado2gh_cli %}
 
 GitHub Enterprise Importer is a collection of extensions for {% data variables.product.prodname_cli %}. If this is your first migration, you'll need to install {% data variables.product.prodname_cli %} and the {% data variables.product.prodname_ado2gh_cli_short %}.

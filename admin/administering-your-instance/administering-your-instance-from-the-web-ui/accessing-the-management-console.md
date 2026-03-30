@@ -11,6 +11,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 85c04e1fbb6a91f2daba2ccacf047405509ae338 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise_site_admin_settings.management-console-access %}
 
 ## Accessing the {% data variables.enterprise.management_console %}

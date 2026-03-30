@@ -15,6 +15,10 @@ versions:
 shortTitle: RubyGems registry
 ---
 
+<!-- English Revision: b477d7f810334183b5ed6c208fa638e1ebaa249c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 {% data reusables.package_registry.admins-can-configure-package-types %}
@@ -70,6 +74,10 @@ For example, you would create or edit a _~/.gem/credentials_ to include the foll
 
 ```shell
 ---
+
+<!-- English Revision: b477d7f810334183b5ed6c208fa638e1ebaa249c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 :github: Bearer TOKEN
 ```
 

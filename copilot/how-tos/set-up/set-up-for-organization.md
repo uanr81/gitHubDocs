@@ -19,6 +19,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 1ba8d8acfa0b79173ac5620fdf47a2260ac5010b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## 1. Subscribe your organization to {% data variables.product.prodname_copilot %}
 
 Set up a {% data variables.copilot.copilot_business_short %} plan for your organization. See [AUTOTITLE](/copilot/managing-copilot/managing-github-copilot-in-your-organization/subscribing-to-copilot-for-your-organization).

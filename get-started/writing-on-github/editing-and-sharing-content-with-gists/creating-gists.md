@@ -16,6 +16,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: 48fe9adaeb2fed1209dd322e25b231cdd171f799 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About gists
 
 Gists provide a simple way to share code snippets with others. Every gist is a Git repository, which means that it can be forked and cloned. If you are signed in to {% data variables.product.github %} when you create a gist, the gist will be associated with your account and you will see it in your list of gists when you navigate to your {% data variables.gists.gist_homepage %}.

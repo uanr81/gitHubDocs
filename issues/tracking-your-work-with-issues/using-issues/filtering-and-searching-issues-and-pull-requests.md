@@ -44,6 +44,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: ce0e59c35982099358d9f6246bd9284fe79e6f19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.cli.filter-issues-and-pull-requests-tip %}
 
 ## Filtering issues and pull requests

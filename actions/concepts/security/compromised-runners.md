@@ -12,6 +12,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 4ec941c3de2e6eb1e0fa07253259fad4ee36a8ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Potential impact of a compromised runner
 
 These sections consider some of the steps an attacker can take if they're able to run malicious commands on a {% data variables.product.prodname_actions %} runner.

@@ -19,6 +19,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 9717159f6e66438575f3123bc444405417c576fd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview of {% data variables.copilot.copilot_coding_agent %}
 
 With {% data variables.copilot.copilot_coding_agent %}, {% data variables.product.prodname_copilot %} can work independently in the background to complete tasks, just like a human developer.

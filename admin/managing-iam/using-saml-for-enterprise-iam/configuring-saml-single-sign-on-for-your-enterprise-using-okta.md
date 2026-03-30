@@ -17,6 +17,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 9d5c99a1e77a1955a504c9e1e983a197100bf2b2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.emu-saml-note %}
 
 ## About SAML with Okta

@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: b3cacd6574c0e677fc301e39b48b85bf3d1b8beb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.contact.special_events_support %}
 
 When your business is preparing for a major televised event, election, retail launch, or other high-stakes enterprise milestone—whether that means maintaining continuity or supporting seasonal traffic—{% data variables.product.github %}’s {% data variables.contact.special_events_support %} provides dedicated expertise to help you manage increased demands.

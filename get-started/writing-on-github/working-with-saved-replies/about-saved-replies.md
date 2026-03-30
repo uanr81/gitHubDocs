@@ -13,6 +13,10 @@ category:
   - Share and reuse content
 ---
 
+<!-- English Revision: 643908b49acc8176e3601ad25a62f7c7c73a7eae $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Saved replies allow you to create a reusable response to issues and pull requests. Save time by creating a saved reply for the responses you use most frequently.
 
 Once you've added a saved reply, it can be used in issues, pull requests, and discussions. Saved replies are tied to your personal account. Once they're created, you'll be able to use them across repositories and organizations.

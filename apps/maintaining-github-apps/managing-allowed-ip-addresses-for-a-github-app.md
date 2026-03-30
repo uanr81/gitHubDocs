@@ -11,6 +11,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: 4288fcea18a53b6853d672b735a16359d688e341 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About IP address allow lists for {% data variables.product.prodname_github_apps %}
 
 Enterprise and organization owners can restrict access to assets by configuring an IP address allow list. This list specifies the IP addresses that actors can use to access their resources. For more information, see [AUTOTITLE](/admin/policies/enforcing-policies-for-your-enterprise/enforcing-policies-for-security-settings-in-your-enterprise#managing-allowed-ip-addresses-for-organizations-in-your-enterprise).

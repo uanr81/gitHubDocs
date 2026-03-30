@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: b6af6bcf49db47e6c0b6b39af43635f9c09af3e8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 * {% data variables.product.prodname_dependabot %} is installed and enabled.

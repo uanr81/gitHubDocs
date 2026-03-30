@@ -14,6 +14,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: a12783015212ea434ac5bab1071edb0fd79e9c8d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Consider building a {% data variables.product.prodname_github_app %} instead of an {% data variables.product.prodname_oauth_app %}.
 >

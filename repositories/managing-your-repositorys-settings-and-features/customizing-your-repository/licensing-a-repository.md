@@ -13,6 +13,10 @@ versions:
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: e74eaa4851e77760f165ee6fb7706bcd9c29a88d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Choosing the right license
 
 We created [choosealicense.com](https://choosealicense.com), to help you understand how to license your code. A software license tells others what they can and can't do with your source code, so it's important to make an informed decision.
@@ -36,6 +40,10 @@ You can filter repositories based on their license or license family using the `
 
 License | License keyword
 ---  | ---
+
+<!-- English Revision: e74eaa4851e77760f165ee6fb7706bcd9c29a88d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 | Academic Free License v3.0 | `AFL-3.0` |
 | Apache license 2.0 | `Apache-2.0` |
 | Artistic license 2.0 | `Artistic-2.0` |

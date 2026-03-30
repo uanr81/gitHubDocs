@@ -23,3 +23,7 @@ children:
 shortTitle: Set up site with Jekyll
 ---
 
+<!-- English Revision: 01956330d5a78bd10cc5a99887964633c000b840 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

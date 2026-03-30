@@ -19,6 +19,10 @@ versions:
 shortTitle: Container registry
 ---
 
+<!-- English Revision: d59030cf2e18f85445b5b759ce6c399efd45b1be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.container-registry-ghes-beta %}
 
 ## About the {% data variables.product.prodname_container_registry %}
@@ -191,6 +195,10 @@ The following annotation keys are supported in the {% data variables.product.pro
 
 Key | Description
 ------|------------
+
+<!-- English Revision: d59030cf2e18f85445b5b759ce6c399efd45b1be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 | `org.opencontainers.image.source` | The URL of the repository associated with the package. For more information, see [AUTOTITLE](/packages/learn-github-packages/connecting-a-repository-to-a-package#connecting-a-repository-to-a-container-image-using-the-command-line).
 | `org.opencontainers.image.description` | A text-only description limited to 512 characters. This description will appear on the package page, below the name of the package.
 | `org.opencontainers.image.licenses` | An SPDX license identifier such as "MIT," limited to 256 characters. The license will appear on the package page, in the "Details" sidebar. For more information, see [SPDX License List](https://spdx.org/licenses/).

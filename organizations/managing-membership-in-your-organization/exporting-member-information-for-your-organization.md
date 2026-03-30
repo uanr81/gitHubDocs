@@ -10,6 +10,10 @@ category:
   - Manage members
 ---
 
+<!-- English Revision: 6f6846d983dd09c4058e39407ccbccdee9908566 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About export of membership information
 
 You can export aggregated information about your organization's members as a report. For example, you may want to perform an audit of your organization's current members. You can generate a file containing the report from {% data variables.product.prodname_dotcom %}'s web UI.

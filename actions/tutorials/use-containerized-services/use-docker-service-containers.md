@@ -20,6 +20,10 @@ category:
   - Build and test code
 ---
 
+<!-- English Revision: 33268dde3802646cc920120c573c65184cdb40c3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Communicating with Docker service containers
 
 Service containers are Docker containers that provide a simple and portable way for you to host services that you might need to test or operate your application in a workflow. For example, your workflow might need to run integration tests that require access to a database and memory cache.

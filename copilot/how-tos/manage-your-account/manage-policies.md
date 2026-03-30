@@ -18,6 +18,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: f7bbbb6eee34df4b83266a29ace0361bc39a87c5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_copilot %} settings on {% data variables.product.github %}
 
 In addition to the configuration for the {% data variables.product.prodname_copilot %} plugin in your supported IDE, you can configure settings for {% data variables.product.prodname_copilot %} on {% data variables.product.github %}. The settings apply wherever you use {% data variables.product.prodname_copilot %}.

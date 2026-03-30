@@ -27,6 +27,10 @@ shortTitle: Manage remote repositories
 category:
   - Work with Git
 ---
+
+<!-- English Revision: 3d5f84300db2b8964e1c712d0d69b1d0574785d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghec %}
 
 > [!NOTE] {% data reusables.enterprise-data-residency.access-domain %}

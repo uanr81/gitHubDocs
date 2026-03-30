@@ -16,3 +16,7 @@ children:
 shortTitle: Work with your remote repo
 ---
 
+<!-- English Revision: f0690f79356955a3ae5bd25a9bfb81e0af96d4c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

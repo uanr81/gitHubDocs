@@ -10,6 +10,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 5d98949b915e2cfbe8e4b484b6c2597115a305c8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.identify-role-requirements %}
 
 ## Next steps

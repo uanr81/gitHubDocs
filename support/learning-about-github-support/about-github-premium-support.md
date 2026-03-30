@@ -20,6 +20,10 @@ redirect_from:
   - /support/about-github-support/about-github-premium-support
 ---
 
+<!-- English Revision: 05eec2aa734740e4faa2910bb9be6909aa65ab53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * The terms of {% data variables.contact.premium_support %} are subject to change without notice and are effective as of November 2021.
 > * {% data reusables.support.data-protection-and-privacy %}

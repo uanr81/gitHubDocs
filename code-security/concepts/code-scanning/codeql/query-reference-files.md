@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 992a72a7ea50d196b22ea934b8d16c033778cefd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About query reference files
 
 A query reference file is text file that defines the location of one query to test.

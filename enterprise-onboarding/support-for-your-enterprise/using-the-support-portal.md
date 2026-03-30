@@ -8,6 +8,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 39733c3c500b702223bc86372cdeb3da795ec28b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.contact.enterprise_portal %} for enterprises
 
 Anyone can use the {% data variables.contact.contact_landing_page_portal %} to view and manage support tickets about {% data variables.product.prodname_dotcom %}, but there are special steps to follow before using the {% data variables.contact.contact_landing_page_portal %} to create tickets about an enterprise account.

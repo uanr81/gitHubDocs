@@ -12,3 +12,7 @@ redirect_from:
   - /copilot/how-tos/github-flow
 contentType: how-tos
 ---
+
+<!-- English Revision: 53ef0d757e75a043ebd22aeae776a9a8d151c435 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

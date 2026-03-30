@@ -13,4 +13,8 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: cbd6afefa5d9d906912c2dad857edf2ae20878f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 00211839b8aa39e41042db1958650cdbac2ec7aa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.secret-scanning.push-protection-delegate-bypass-beta-note %}
 
 ## About delegated bypass for push protection

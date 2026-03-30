@@ -11,6 +11,10 @@ category:
   - Use integrations
 ---
 
+<!-- English Revision: 3a57aea468bae5b67ace9531287c5dfbae4a103d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating issues with the {% data variables.product.github %} integration in Slack
 
 With the {% data variables.product.github %} integration in Slack, you can create issues in any repository that you have access to directly from Slack. This enables you to quickly capture and track tasks, bugs, or feature requests as they arise during conversations in Slack. You must be connected to your {% data variables.product.github %} account in Slack and have the necessary permissions to create issues in the target repository.

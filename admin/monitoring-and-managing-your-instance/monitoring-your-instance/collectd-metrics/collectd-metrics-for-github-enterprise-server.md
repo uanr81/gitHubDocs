@@ -11,6 +11,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 7ea6e4bd2c3d64d05cbba3f12778a7ccb5574258 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.collectd-metrics-future %}
 
 ## About `collectd` metrics

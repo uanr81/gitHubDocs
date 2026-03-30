@@ -24,6 +24,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 4c41622027ec32a31b2e3fd48fc0b60da106300c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About policies for using security features in your enterprise
 
 You can enforce policies to manage the use of security features within organizations owned by your enterprise. You can allow or disallow people with admin access to a repository to enable or disable the security and analysis features.

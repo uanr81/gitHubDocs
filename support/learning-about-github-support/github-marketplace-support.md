@@ -10,6 +10,10 @@ redirect_from:
   - /github/working-with-github-support/github-marketplace-support
 ---
 
+<!-- English Revision: abfca43b934ca4aaa806a481226551f8499c8508 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Contacting your app's provider for support
 
 Every app in {% data variables.product.prodname_marketplace %} includes a link to contact the app's support team.

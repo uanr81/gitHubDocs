@@ -14,6 +14,10 @@ shortTitle: Commit & review changes
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: 64697dd9960c87f310a36f3102804563f05cee8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About commits
 
 {% data reusables.commits.about-commits %} You can also add a co-author on any commits you collaborate on.

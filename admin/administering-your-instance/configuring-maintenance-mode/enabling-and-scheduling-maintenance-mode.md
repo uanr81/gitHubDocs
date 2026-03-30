@@ -21,6 +21,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: b4b50cad4b4459bbf990c00b952463e686caafe1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About maintenance mode
 
 Some types of operations require that you take {% data variables.location.product_location %} offline and put it into maintenance mode:

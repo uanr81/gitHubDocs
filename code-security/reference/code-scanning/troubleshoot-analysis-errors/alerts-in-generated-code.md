@@ -14,5 +14,9 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 8f17fd0a62595486b1f872b7a048d1555801d22c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-action-version-ghes %}
 {% data reusables.code-scanning.alerts-found-in-generated-code %}

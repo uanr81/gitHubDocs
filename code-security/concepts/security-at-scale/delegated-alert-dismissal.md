@@ -6,6 +6,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 388934bcb15a3f25547aa8545bb4f35e7fc371d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Delegated alert dismissal lets you restrict which users can directly dismiss an alert. When you enable the feature:
 * Users with write access to a repository must request to dismiss alerts in that repository.
 * Organization owners and security managers can approve or deny dismissal requests, as well as dismiss alerts directly themselves.

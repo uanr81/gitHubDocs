@@ -12,3 +12,7 @@ children:
   - /remediating-a-leaked-secret
 ---
 
+<!-- English Revision: 65913202c2e47b6aafb0bd52697e94ff330bd9bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

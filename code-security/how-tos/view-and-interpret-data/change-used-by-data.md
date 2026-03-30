@@ -9,6 +9,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 95331b104d3708c292e6e57dbf7af4b0eeb83ba9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependency-graph.used-by %} For more information, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-the-dependency-graph#dependents-and-used-by-data).
 
 If you have admin permissions to a repository that contains multiple packages, you can choose which package the "Used by" section represents.

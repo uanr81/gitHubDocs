@@ -19,6 +19,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 678034c986057acafd128678eda8bf6887c29d64 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using {% data variables.product.github %}
 
 Become better acquainted with {% data variables.product.github %} through our [AUTOTITLE](/get-started/using-github) articles:

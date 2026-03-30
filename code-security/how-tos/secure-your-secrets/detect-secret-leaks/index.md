@@ -14,3 +14,7 @@ children:
   - /enabling-secret-scanning-for-non-provider-patterns
   - /enabling-ai-powered-generic-secret-detection
 ---
+
+<!-- English Revision: dd82ab9d8350790b0bcaae5118928a075b8a36a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

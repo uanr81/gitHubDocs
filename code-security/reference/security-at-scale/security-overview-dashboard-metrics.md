@@ -8,6 +8,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: ed67859ff6d4bdd41fd295adfc32f59757e7d407 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Dashboard metrics
 
 The overview dashboard of security overview displays security alert metrics for your organization{% ifversion security-overview-dashboard-enterprise %} or enterprise{% endif %}.

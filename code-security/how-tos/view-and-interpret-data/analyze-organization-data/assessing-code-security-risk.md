@@ -15,6 +15,10 @@ redirect_from:
   - /code-security/security-overview/assessing-code-security-risk
 ---
 
+<!-- English Revision: fdc383ee51765552763eb17c3eb4e61599314725 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Exploring the security risks in your code
 
 You can use the different views on your **Security** tab to explore the security risks in your code.

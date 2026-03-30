@@ -12,6 +12,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 4f112a1a3777a30b7793117c17dde436728e61a4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * {% data reusables.spark.preview-note-spark %}
 > * {% data reusables.copilot.spark-data-res %}

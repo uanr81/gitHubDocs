@@ -9,6 +9,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 21413ea7689de0ade53f743bd4f5e5cc43df687b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Priority of grouped security update settings
 
 Settings for grouped {% data variables.product.prodname_dependabot_security_updates %} are applied in the following order, from highest to lowest priority:

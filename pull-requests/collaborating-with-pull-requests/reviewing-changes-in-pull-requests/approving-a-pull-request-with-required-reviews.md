@@ -14,6 +14,10 @@ shortTitle: Required reviews
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: b1a2ebcc3edc17462a9b6732461376a80b9d024b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 For more information about required reviews, see [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-pull-request-reviews-before-merging).
 
 You can comment on a pull request, approve the changes, or request improvements before approving. For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request).

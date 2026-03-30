@@ -11,6 +11,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: 04f12356db96a23ead3320c356fdba31c0edead3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Adding an email address to your {% data variables.product.github %} account
 
 {% data variables.product.github %} allows you to add as many email addresses to your account as you like. For more information, see [AUTOTITLE](/account-and-profile/how-tos/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/adding-an-email-address-to-your-github-account).

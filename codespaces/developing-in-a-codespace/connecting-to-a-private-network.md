@@ -9,6 +9,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: e294c14f7c25c599afcfa3c05e85462fee4a7c80 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About codespace networking
 
 By default, your codespaces have access to all resources on the public internet, including package managers, license servers, databases, and cloud platform APIs, but they have no access to resources on private networks.

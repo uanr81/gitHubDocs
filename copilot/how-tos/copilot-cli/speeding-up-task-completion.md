@@ -10,6 +10,10 @@ category:
   - Build with Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 19a108275a9e72f8ed73d88c712d9ccb66a52106 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Where a task involves multiple operations, some or all of which can be worked on in parallel, the `/fleet` slash command can speed up task completion. When you use this command, {% data variables.product.prodname_copilot_short %} assigns separate parts of the work to subagents.
 
 For more information, see [AUTOTITLE](/copilot/concepts/agents/copilot-cli/fleet).

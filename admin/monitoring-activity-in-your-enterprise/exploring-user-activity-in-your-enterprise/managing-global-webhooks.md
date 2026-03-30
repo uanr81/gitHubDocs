@@ -23,6 +23,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: d42cce89fda4140cba7b316dfcbe61b1dbef23e7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About global webhooks
 
 You can use global webhooks to notify an external web server when events occur within your enterprise. You can configure the server to receive the webhook's payload, then run an application or code that monitors, responds to, or enforces rules for user and organization management for your enterprise. For more information, see [AUTOTITLE](/webhooks-and-events/webhooks).

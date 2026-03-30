@@ -11,6 +11,10 @@ contentType: reference
 category:
   - Enable GitHub features for your enterprise
 ---
+
+<!-- English Revision: b45f479b128383087645a64f4ab78f553ed23222 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Replication or redundancy of your {% data variables.product.prodname_actions %} data
 
 {% data reusables.actions.enterprise-storage-ha-backups %}

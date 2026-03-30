@@ -14,6 +14,10 @@ shortTitle: Non-fast-forward error
 category:
   - Work with Git
 ---
+
+<!-- English Revision: 8fec6d6494c33e23e7b6d8c7dfa8a4463a05668e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If another person has pushed to the same branch as you, Git won't be able to push your changes:
 
 ```shell

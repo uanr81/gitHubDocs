@@ -9,6 +9,10 @@ shortTitle: Manage Actions notifications
 contentType: how-tos
 ---
 
+<!-- English Revision: 99cbb9257a0078b9013f5c685bad593667758b50 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 For repositories that are set up with {% data variables.product.prodname_actions %} and that you are watching, you can choose how you want to receive workflow run updates.
 
 {% ifversion update-notification-settings-22 %}

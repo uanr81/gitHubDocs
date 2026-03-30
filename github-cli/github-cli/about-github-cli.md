@@ -12,6 +12,10 @@ redirect_from:
   - /get-started/using-github/github-cli
 contentType: concepts
 ---
+
+<!-- English Revision: ba2907295ad58bb43642581cc618e29c6c6c2c86 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About {% data variables.product.prodname_cli %}
 
 {% data reusables.cli.about-cli %}

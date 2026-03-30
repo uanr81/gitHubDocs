@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: bfde82cb51ba1ef68d434ecc1a410626d76307bd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 These extra logs are enabled by setting secrets or variables in the repository containing the workflow, so the same permissions requirements will apply:

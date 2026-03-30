@@ -14,6 +14,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 61cf285cc9d366367ef5fa8da4347bfb4811b420 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.organization-rest-api-ghec-deployment-option %}
 
 ## About SCIM
@@ -68,6 +72,10 @@ Ensuring that a user gets properly linked to their SCIM identity in the organiza
 
 Name | Type | Description
 -----|------|--------------
+
+<!-- English Revision: 61cf285cc9d366367ef5fa8da4347bfb4811b420 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `userName`|`string` | The username for the user.
 `name.givenName`|`string` | The first name of the user.
 `name.familyName`|`string` | The last name of the user.

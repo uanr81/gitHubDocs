@@ -11,6 +11,10 @@ contentType: how-tos
 category:
   - Enable GitHub features for your enterprise
 ---
+
+<!-- English Revision: be9994e55693a22cbfc90fd0b636bf706e36364e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 Your enterprise instance includes a number of built-in actions that you can use in your workflows. For more information about the bundled actions, see [AUTOTITLE](/admin/github-actions/managing-access-to-actions-from-githubcom/about-using-actions-in-your-enterprise#official-actions-bundled-with-your-enterprise-instance).

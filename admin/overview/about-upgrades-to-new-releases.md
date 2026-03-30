@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 6251307ed9f1d744d60ef2f8af4052b8b05e128a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.constantly-improving %}
 
 ## Feature releases

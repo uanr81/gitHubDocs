@@ -16,6 +16,10 @@ shortTitle: Delete files
 category:
   - Work with files
 ---
+
+<!-- English Revision: 5925b329a210086aa6d269f0211746e8d5ebbbe1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About file and directory deletion
 
 You can delete an individual file in your repository or an entire directory, including all the files in the directory.

@@ -23,3 +23,7 @@ redirect_from:
   - /code-security/code-scanning/reference/code-ql-built-in-queries
 contentType: reference
 ---
+
+<!-- English Revision: b793c794f39fa36593d692706c0224ff37b9cbca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

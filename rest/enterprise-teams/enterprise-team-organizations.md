@@ -14,6 +14,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: d9147c94241c87368d844a17942c35d6c5247ed9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enterprise team organizations
 
 {% data reusables.enterprise.enterprise-team-api %}

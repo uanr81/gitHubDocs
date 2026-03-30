@@ -6,6 +6,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 852fcfedba4e717b3c5b5018ce7806ae3b02aaff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 GitHub upholds our commitment to ethical business practices, including by prohibiting bribery and corruption. As [Transparency International](https://www.transparency.org/what-is-corruption) explains, the costs of corruption are
 * **political**, by posing a major obstacle to democracy and the rule of law
 * **economic**, by depleting national wealth

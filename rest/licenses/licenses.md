@@ -16,6 +16,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: a09374fdb710d56e9e53f71bbf58ea1a4a977bd9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About licenses
 
 {% data variables.product.company_short %} uses [the open source Ruby Gem Licensee](https://github.com/benbalter/licensee) to attempt to identify the license for a project. Licensee matches the contents of a project's `LICENSE` file (if it exists) against a short list of known licenses. As a result, the API does not take into account the licenses of project dependencies or other means of documenting a project's license such as references to the license name in the documentation.

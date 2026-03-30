@@ -29,3 +29,7 @@ children:
   - /viewing-and-managing-your-sessions
 shortTitle: Account security
 ---
+
+<!-- English Revision: fdc936dcb3e705bb8756a5b826b706602f07df44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

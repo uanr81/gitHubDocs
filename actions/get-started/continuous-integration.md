@@ -21,6 +21,10 @@ category:
   - Get started with GitHub Actions
 ---
 
+<!-- English Revision: 4f9a8d9a6d462cbed4eaab703d45ffc7b2e3a546 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About continuous integration

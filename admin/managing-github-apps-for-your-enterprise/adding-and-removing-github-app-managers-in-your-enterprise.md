@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 0613ae1680e09b332c15e1a905ea34e5e1b0acd8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_app %} managers
 
 Enterprise owners can designate other users in their enterprise as {% data variables.product.prodname_github_app %} managers for apps.

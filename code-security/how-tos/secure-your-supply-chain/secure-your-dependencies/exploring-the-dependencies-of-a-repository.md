@@ -19,6 +19,10 @@ shortTitle: Explore dependencies
 contentType: how-tos
 ---
 
+<!-- English Revision: f91dbd08e00b1e2ceca9f191fc12208a61f7d333 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing the dependency graph
 
 The dependency graph shows the dependencies{% ifversion fpt or ghec %} and dependents{% endif %} of your repository.  {% data reusables.dependency-graph.repository-view-update %} For information about the detection of dependencies and which ecosystems are supported, see [AUTOTITLE](/code-security/supply-chain-security/understanding-your-software-supply-chain/dependency-graph-supported-package-ecosystems).

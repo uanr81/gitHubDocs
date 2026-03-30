@@ -12,3 +12,7 @@ children:
   - /registering-a-github-app-using-url-parameters
 ---
 
+<!-- English Revision: 41d552f5747ba86d498e1a947d19e8aa997e471a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

@@ -6,6 +6,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: aed2694c2e5ea946767dcd5d9800a78ff243552d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About MRVA
 
 With multi-repository variant analysis (MRVA), you can run {% data variables.product.prodname_codeql %} queries on a list of up to 1,000 repositories on {% data variables.product.github %} from {% data variables.product.prodname_vscode %}.

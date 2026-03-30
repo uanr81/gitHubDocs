@@ -12,3 +12,7 @@ children:
 redirect_from:
   - /admin/identity-and-access-management/reconfiguring-iam-for-enterprise-managed-users
 ---
+
+<!-- English Revision: 6d8d454ffedfbbf6bd64f4d7aa28405924a32c36 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

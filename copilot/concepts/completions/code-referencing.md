@@ -11,6 +11,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 17129b3a7110e3c0589bce8f17a87de32411d10c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% jetbrains %}
 
 ## About {% data variables.product.prodname_copilot_short %} code referencing in JetBrains IDEs

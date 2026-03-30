@@ -11,6 +11,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 800c81aa126d3a589abb75f6c5a2edfc52a6e61a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About export of membership information
 
 You can export aggregated information about your enterprise's members as a membership information report. For example, you may want to perform an audit of your enterprise's current members. You can generate a file containing the report from {% data variables.product.prodname_dotcom %}'s web UI.

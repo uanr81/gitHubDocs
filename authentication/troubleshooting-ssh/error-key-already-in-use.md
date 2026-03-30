@@ -12,6 +12,10 @@ versions:
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: a2962cf67dc966b8f672f7b2d1b39bd1134566fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Finding where the key has been used
 
 To determine where the key has already been used, open a terminal and type the `ssh` command. Use the `-i` flag to provide the path to the key you want to check:

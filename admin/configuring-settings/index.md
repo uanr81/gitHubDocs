@@ -17,6 +17,10 @@ children:
   - /configuring-private-networking-for-hosted-compute-products
   - /configuring-github-connect
 ---
+
+<!-- English Revision: d529a163447e639d076514348f0411c1f8a16980 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghes %}
 
 > [!NOTE]

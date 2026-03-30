@@ -17,6 +17,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 49319e436b3cfaa7e5d10639247dc3810acbb040 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## About user provisioning for {% data variables.product.prodname_ghe_server %}

@@ -8,6 +8,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: e2cd9d194ad6428bfc9924443d3be6487e603c52 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling or disabling {% data variables.product.prodname_dependabot %} on standard {% data variables.product.github %}-hosted runners
 
 You can configure {% data variables.product.prodname_dependabot %} on standard {% data variables.product.github %}-hosted runners:

@@ -10,6 +10,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: a1abec192a6361f066697ce7e7080d804415b0c7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_student_short %} access
 
 Verified students on {% data variables.product.prodname_education %} are eligible for **free access to {% data variables.product.prodname_copilot_short %}'s premium features**. See [AUTOTITLE](/copilot/concepts/billing/individual-plans#github-copilot-student).

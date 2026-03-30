@@ -14,6 +14,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 9771afbf16795c4b5af56c086fedfec06ca7752f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.github %} events
 
 {% data variables.product.github %} events power the various activity streams on the site.

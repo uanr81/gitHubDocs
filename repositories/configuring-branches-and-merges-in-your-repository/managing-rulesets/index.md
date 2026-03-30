@@ -12,3 +12,7 @@ children:
   - /troubleshooting-rules
 shortTitle: Manage rulesets
 ---
+
+<!-- English Revision: b6891fe915bba31118816ab748c06192a7886e75 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

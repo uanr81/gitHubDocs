@@ -10,6 +10,10 @@ contentType: how-tos
 shortTitle: Check out source code
 ---
 
+<!-- English Revision: 2e5553894bc904ace74e3949c1f8630683a9e35d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Some users prefer working with {% data variables.product.prodname_codeql %} query sources directly in order to work on or contribute to open source shared queries.
 
 ## 1. Download the {% data variables.product.prodname_codeql_cli %} tar archive

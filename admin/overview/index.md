@@ -19,4 +19,8 @@ children:
   - /accessing-compliance-reports-for-your-enterprise
 ---
 
+<!-- English Revision: b80978c17cd01f260a63ed8c48415049e9bc6119 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 For more information, or to purchase {% data variables.product.prodname_enterprise %}, see [{% data variables.product.prodname_enterprise %}](https://github.com/enterprise).

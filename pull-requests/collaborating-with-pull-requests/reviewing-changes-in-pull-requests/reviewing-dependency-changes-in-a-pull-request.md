@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: 942ff03286225592650498a577adc235d16de279 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From /features/security/software-supply-chain page "Sign up for the dependency review {% data variables.release-phases.public_preview %}" and "Reviewing dependency changes in a pull request".-->
 
 ## About dependency review

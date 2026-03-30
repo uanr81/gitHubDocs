@@ -16,6 +16,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: f70d42e7c41f45ac401985df9b10e2373c34ed42 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About AI agents on {% data variables.product.github %}
 
 Developers in your enterprise may be used to using AI as a pair programming tool. In this model, developers work with AI assistants synchronously and receive code suggestions during the development phase of a project.

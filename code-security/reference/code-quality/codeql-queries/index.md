@@ -17,3 +17,7 @@ children:
 redirect_from:
   - /code-security/code-quality/reference/codeql-queries
 ---
+
+<!-- English Revision: e5859983e61cb9c65ce5698d810b26a798ed147c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

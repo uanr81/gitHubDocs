@@ -10,6 +10,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: f6deb183971f381cc06249834d38d8420516aa66 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.access-insights %}
 1. In the menu on the left, click on the chart you would like to configure.
 1. On the right side of the page, click **Configure**. A panel will open on the right.

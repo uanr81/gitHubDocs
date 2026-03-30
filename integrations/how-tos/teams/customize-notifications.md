@@ -9,6 +9,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1a2423c32e068e2f40cecb4149b5f0191d66efe8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can customize your notifications by subscribing to activity that is relevant to your Microsoft Teams channel, and unsubscribing from activity that is less helpful to your project.
 
 ### Notifications enabled by default

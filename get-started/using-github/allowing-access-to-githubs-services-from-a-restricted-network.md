@@ -9,6 +9,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: c2d12360688f9773a8b3bd983d6443e782f36215 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About access to {% data variables.product.github %} from a restricted network
 
 In rare cases, an institution's network access policy may restrict access to specific domain names for end users. For example, the policy may use DNS filtering to deny access to sites like {% data variables.product.prodname_dotcom %}. If your institution requires this level of control, but you still want to permit access to services on {% data variables.product.prodname_dotcom %}, you can create exceptions in your policy to allow access to the necessary domains.

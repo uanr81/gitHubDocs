@@ -12,6 +12,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 20372118332551b4849ea0ff82cb3370e33a2ff5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.create-enterprise-apps %}
 
 ## Step 4: Installing your {% data variables.product.prodname_github_app %} (if required)

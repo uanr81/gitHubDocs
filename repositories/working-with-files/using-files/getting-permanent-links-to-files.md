@@ -16,6 +16,10 @@ category:
   - Work with files
 ---
 
+<!-- English Revision: 12421e69bb05e59788acc00d1f1b5646026e0b33 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Press "?" on any page in {% data variables.product.github %} to see all available keyboard shortcuts.
 

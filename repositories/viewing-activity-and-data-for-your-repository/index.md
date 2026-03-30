@@ -22,3 +22,7 @@ children:
   - /using-the-activity-view-to-see-changes-to-a-repository
 shortTitle: View activity and data
 ---
+
+<!-- English Revision: 70aa8e88133f272b2a879b8e03cb42aa412d8d30 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 432db4d9928c2bcbcc2ffc98d2e146fac93b47a7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_mobile %}
 
 {% data variables.product.prodname_mobile %} allows people to triage, collaborate, and manage work on {% data variables.location.product_location %} from a mobile device after successful authentication. {% data reusables.mobile.about-mobile %} For more information, see [AUTOTITLE](/get-started/using-github/github-mobile).

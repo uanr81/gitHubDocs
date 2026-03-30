@@ -13,6 +13,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: f56b363edf0fdc0967f4123104f173e48ebd8004 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## Allowing or disallowing users with read access to create discussions
 

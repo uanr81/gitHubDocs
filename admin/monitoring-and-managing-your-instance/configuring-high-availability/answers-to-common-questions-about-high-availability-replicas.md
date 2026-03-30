@@ -9,6 +9,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 90ee56c32f0e0a306746f7bddea9785c0aa7821e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Replica types and capabilities
 
 ### What are the different types of replicas used in a HA deployment?

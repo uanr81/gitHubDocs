@@ -13,6 +13,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: 0d296a845ac62c6a1b2dd26ea6e438babec5fe73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you start, make sure you know:

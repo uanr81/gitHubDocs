@@ -8,6 +8,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 83e0c481b3c9f5f559cb3b38cea80b0adca8b450 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Does backing up or restoring impact performance?
 
 Yes, but minimally—especially for production workloads.

@@ -8,6 +8,10 @@ contentType: how-tos
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: 3aa7e805a269bdeebf41fcbe871d1ab1bf549505 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About the `gh es` extension for {% data variables.product.prodname_cli %}
 
 {% data reusables.cli.about-cli %} For more information about the {% data variables.product.prodname_cli %}, see [AUTOTITLE](/github-cli/github-cli/about-github-cli).

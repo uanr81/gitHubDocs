@@ -14,6 +14,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 98ebd1ef9110ff19e6b41907da2115c4fb6ac3a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_apps %}
 
 {% data reusables.apps.general-apps-restrictions %}

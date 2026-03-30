@@ -9,6 +9,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6786bceee968a4f29078fefac917c8852f67e215 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 During a trial, there are two ways to add organizations to your enterprise.
 
 * **Create** a new organization in your enterprise, or

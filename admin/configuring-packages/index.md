@@ -16,4 +16,8 @@ children:
   - /migrating-your-enterprise-to-the-container-registry-from-the-docker-registry
 shortTitle: Packages
 ---
+
+<!-- English Revision: 808d2de10f5da68d108cf62a914981e1e085f344 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.package_registry.packages-ghes-release-stage %}

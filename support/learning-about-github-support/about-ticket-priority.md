@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 24cc252fb92ea854fd17d915078076415df8a5f9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About ticket priorities
 
 When you contact {% data variables.contact.github_support %}, {% data variables.product.company_short %} will choose a priority for the ticket:

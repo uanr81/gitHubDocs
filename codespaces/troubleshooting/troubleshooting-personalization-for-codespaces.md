@@ -11,6 +11,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 14e7dbce4c93bda04e724b60abad4987775fac29 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can personalize {% data variables.product.prodname_github_codespaces %} by using a `dotfiles` repository on {% data variables.product.github %} or by using Settings Sync. For more information, see [AUTOTITLE](/codespaces/setting-your-user-preferences/personalizing-github-codespaces-for-your-account).
 
 ## Troubleshooting dotfiles

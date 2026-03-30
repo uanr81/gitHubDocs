@@ -13,6 +13,10 @@ shortTitle: Resolve upload failures
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: 5201c2ebd3f0b820221f9d04528eddc086e36130 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The {% data variables.large_files.product_name_short %} integrity check ensures that all referenced {% data variables.large_files.product_name_short %} files in a push have been uploaded properly. If the check detects referenced files that have not been uploaded, you will receive an error message and your push will be blocked.
 
 To resolve the error message, you must reinstall your local {% data variables.large_files.product_name_short %} client to ensure that the referenced {% data variables.large_files.product_name_short %} files can be properly uploaded in the future.

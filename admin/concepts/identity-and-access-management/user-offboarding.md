@@ -9,6 +9,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 12692312fdba0c208993dcb4226aae672372201f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How should I offboard users?
 
 The method for offboarding a user depends on your enterprise type:

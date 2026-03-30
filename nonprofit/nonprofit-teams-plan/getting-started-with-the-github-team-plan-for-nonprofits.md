@@ -6,6 +6,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 45308e69995ed4ac5628d62a7beb5cc8174f4f78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 GitHub for Nonprofits offers free access to the GitHub Team plan to advance collaboration tools for individuals and organizations.

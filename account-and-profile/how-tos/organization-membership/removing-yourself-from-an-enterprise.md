@@ -10,6 +10,10 @@ category:
   - Participate in organizations
 ---
 
+<!-- English Revision: cddffe7157d66617d2bbd47f14c561ddf6743b2e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If your personal {% data variables.product.github %} account is a member of an enterprise, you can leave the enterprise at any time.
 
 After leaving an enterprise, you will no longer be a member of any organization in the enterprise, and you will lose {% data variables.product.prodname_copilot %} licenses and other privileges granted through the enterprise.

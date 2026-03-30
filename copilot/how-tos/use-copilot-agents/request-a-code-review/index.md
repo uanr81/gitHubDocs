@@ -15,4 +15,8 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: af4d5a5f2403c9bb67a0dd3f4d5fb706ce78ca56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 These articles provide instructions on configuring and using {% data variables.copilot.copilot_code-review_short %}. For an introduction to {% data variables.copilot.copilot_code-review_short %}, see [AUTOTITLE](/copilot/concepts/agents/code-review).

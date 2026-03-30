@@ -25,6 +25,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: cac99350273417beb79c72958ed353c2d1f87a90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating secrets for a repository
 
 {% data reusables.actions.permissions-statement-secrets-variables-repository %}

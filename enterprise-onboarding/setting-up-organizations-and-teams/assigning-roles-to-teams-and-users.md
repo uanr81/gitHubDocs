@@ -7,6 +7,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 64a72c89a3b9d228a46a2d3e95855c4389ccbbfa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.assign-roles %}
 
 ## Next steps

@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1e313d66df91fd45e994503e001f6edf8f18af49 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About configuring {% data variables.product.prodname_dependabot %} to only access private registries
 
 {% data reusables.dependabot.private-registry-support %} For more information about private registry support and configuration, see [AUTOTITLE](/code-security/dependabot/working-with-dependabot/configuring-access-to-private-registries-for-dependabot). {% data reusables.dependabot.advanced-private-registry-config-link %}

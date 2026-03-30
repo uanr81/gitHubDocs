@@ -25,6 +25,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: f0953fc28fc2b8be563880424de303279de4a04a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are Enterprise Managed Users in {% data variables.product.github %}?
 
 With {% data variables.product.prodname_emus %}, you manage the lifecycle and authentication of your users on {% data variables.product.prodname_dotcom_the_website %} or {% data variables.enterprise.data_residency_site %} **from an external identity management system, or IdP**:

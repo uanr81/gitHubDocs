@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/secret-scanning/enabling-secret-scanning-features/enabling-push-protection-for-your-repository
 ---
 
+<!-- English Revision: f1c88de49873b62a2c09659b29b57f632cc03bbc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-settings %}
 {% data reusables.repositories.navigate-to-code-security-and-analysis %}{% ifversion ghas-products %}

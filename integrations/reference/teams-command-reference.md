@@ -10,6 +10,10 @@ contentType: reference
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: c5dc473ab11dc0f0989f5432c17502ad3bd3ec50 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Use these commands in a Microsoft Teams channel by prefixing them with `@GitHub Notifications`. In the {% data variables.product.github %} personal app, omit the prefix.
 
 |Command|Description|

@@ -14,6 +14,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: 8aeafdc98922739c4a2c8f1efbacef3e7bd77f08 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About teams
 
 {% data reusables.organizations.team-api %}

@@ -16,6 +16,10 @@ shortTitle: App query parameters
 category:
   - Maintain and share your app
 ---
+
+<!-- English Revision: 2f99fe77fc61cdf6ec866919577ca1d528dc962b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About URL parameters for registering {% data variables.product.prodname_github_apps %}
 
 You can use URL parameters to preselect the configuration settings of a new {% data variables.product.prodname_github_app %} registration and share a custom link with other people. The link will take people to a {% data variables.product.prodname_github_app %} registration page, where the app settings will be pre-filled according to the URL parameters you included in the URL.
@@ -52,6 +56,10 @@ You can use the following query parameters to select a specific configuration fo
 
 Parameter name | Type | Description
 -----|------|-------------
+
+<!-- English Revision: 2f99fe77fc61cdf6ec866919577ca1d528dc962b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `name` | `string` | The name of the {% data variables.product.prodname_github_app %}. Give your app a clear and succinct name. Your app cannot have the same name as an existing {% data variables.product.prodname_dotcom %} user, unless it is your own user or organization name. A slugged version of your app's name will be shown in the user interface when your integration takes an action.
 `description` | `string` | A description of the {% data variables.product.prodname_github_app %}.
 `url` | `string` | The full URL of your {% data variables.product.prodname_github_app %}'s website homepage.

@@ -16,6 +16,10 @@ redirect_from:
 contentType: rai
 ---
 
+<!-- English Revision: 52fa6fb4dfa2a037c5c57042ca4d2842fea3022f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--Note on the versioning above ^. This article is visible to free, pro, team users for transparency. They cannot use the feature so `fpt` is not included in the feature definition.-->
 
 ## About {% data variables.secret-scanning.generic-secret-detection %} with {% data variables.secret-scanning.copilot-secret-scanning %}

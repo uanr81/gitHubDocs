@@ -9,6 +9,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: c67c1ed4a6b00cf0b4a0c4e41e27854a09be67e0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-teams %}
 
 ## Next steps

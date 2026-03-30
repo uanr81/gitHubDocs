@@ -11,6 +11,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 8ca3ab83a2b585f9124436c5818771fefe178216 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Management methods
 
 The best way to control budgets for premium requests in an enterprise is to create cost centers and scope one or more budgets to each center.

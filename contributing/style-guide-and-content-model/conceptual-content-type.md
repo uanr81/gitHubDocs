@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 01644aa69f7ae04fb54ea63239ee50d00c5785d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Conceptual content helps people understand a feature or topic by providing a clear, high-level overview, explanation of how the feature or topic can help them on their journey, and context like use cases or examples.
 
 We create conceptual articles and conceptual sections within other articles. Most major products, features, or subjects have their own conceptual article.

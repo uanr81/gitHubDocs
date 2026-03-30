@@ -54,3 +54,7 @@ children:
   - /managing-git-access-to-your-organizations-repositories
   - /migrating-to-improved-organization-permissions
 ---
+
+<!-- English Revision: 79d058e27f273cb37bbfbaaf4a476db86efba4c8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

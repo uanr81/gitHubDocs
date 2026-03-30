@@ -20,6 +20,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 126ec059fdb39e26e162084b0d055806356be19e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.team-synchronization %}
 
 {% ifversion ghes %}

@@ -15,6 +15,10 @@ versions:
 category:
   - Work with Git
 ---
+
+<!-- English Revision: a1b65ae259082e8e2ca02593433d6126b5416c19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About subtree merges
 
 Typically, a subtree merge is used to contain a repository within a repository. The "subrepository" is stored in a folder of the main repository.

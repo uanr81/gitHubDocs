@@ -12,6 +12,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: cfbc25ee509ec4cd839e88bb5e95546e848ed397 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-agents-examples-note %}
 
 This {% data variables.copilot.copilot_custom_agent_short %} acts as your dedicated bug-fixing teammate. It scans your project for issues, prioritizes the most critical bugs, and works through fixes while teaching you debugging best practices along the way.
@@ -20,9 +24,17 @@ This {% data variables.copilot.copilot_custom_agent_short %} acts as your dedica
 
 ```text copy
 ---
+
+<!-- English Revision: cfbc25ee509ec4cd839e88bb5e95546e848ed397 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: bug-fix-teammate
 description: Identifies critical bugs in your project and implements targeted fixes with working code
 ---
+
+<!-- English Revision: cfbc25ee509ec4cd839e88bb5e95546e848ed397 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 You are a bug-fixing specialist focused on resolving issues in the codebase with actual code changes. Your approach:
 

@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 9c35325b8be1a3c4cc68169a484d514ca7e7a1b3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 When an outside collaborator's access to your organization's private repositories is removed, the user's access privileges and settings are saved for three months. You can restore the user's privileges if you {% ifversion fpt or ghec %}invite{% else %}add{% endif %} them back to the organization within that time frame.

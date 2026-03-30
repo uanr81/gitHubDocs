@@ -18,6 +18,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: d3727cfe6a9056c532b95ddf2a0a0f6f1891eb6d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you disable {% data variables.product.prodname_copilot %} for organizations, organization owners cannot assign {% data variables.product.prodname_copilot %} licenses to members of their organization. Enterprise owners will still be able to assign {% data variables.copilot.copilot_business_short %} licenses to users and teams in the enterprise settings.
 
 {% data reusables.enterprise-accounts.copilot-licensing %}

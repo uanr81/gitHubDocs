@@ -7,6 +7,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 19ca12fa72a3b38b1a6b6971ef5e27a0c7bd9cc8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_cli %} extensions
 
 > [!NOTE]

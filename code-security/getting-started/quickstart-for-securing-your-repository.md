@@ -14,6 +14,10 @@ contentType: get-started
 shortTitle: Secure repository quickstart
 ---
 
+<!-- English Revision: 2b52f2c0105a0d22b692f82fda83903f88650a09 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to configure security features for a repository.

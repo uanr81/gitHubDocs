@@ -19,3 +19,7 @@ children:
   - /collaborating-on-github-docs
   - /setting-up-your-environment-to-work-on-github-docs
 ---
+
+<!-- English Revision: 380738e37f351a79c363ddae4fe2c5e4be087692 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

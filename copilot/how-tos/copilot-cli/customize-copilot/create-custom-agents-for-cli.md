@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 2fbb6f8c3c3027d49cefb74a771df7a04750b62c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.custom_agents_caps_short %} allow you to tailor {% data variables.product.prodname_copilot_short %}'s expertise for specific tasks.

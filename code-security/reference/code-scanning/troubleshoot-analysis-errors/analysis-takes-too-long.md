@@ -14,6 +14,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 459b16e7601d5ceca1ca7bfae5445ce961f82a84 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-action-version-ghes %}
 
 There are several approaches you can try to reduce the build time in a {% data variables.product.prodname_code_scanning %} analysis.

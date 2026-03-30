@@ -10,6 +10,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: f9b8cdb11e1a3c0918bd4c4db2e45249052406d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Restricting access by {% data variables.product.pat_generic_plural %}
 
 Organization owners can prevent {% data variables.product.pat_generic_plural %} from accessing resources owned by the organization with the following options:

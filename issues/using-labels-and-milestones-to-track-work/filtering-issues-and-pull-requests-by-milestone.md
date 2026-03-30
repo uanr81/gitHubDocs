@@ -14,6 +14,10 @@ category:
   - Triage and organize issues
 ---
 
+<!-- English Revision: 65743effd3d882b6349cc110955dad05fc16e85b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > * If you'd rather filter issues and pull requests using the Search bar, you can use the milestone search syntax. For a milestone called My Milestone, the search syntax would be: `milestone:"My Milestone"`.
 > * To clear your filter selection, click **Clear current search query, filters, and sorts**.

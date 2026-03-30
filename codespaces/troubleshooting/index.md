@@ -25,3 +25,7 @@ children:
   - /working-with-support-for-github-codespaces
 ---
 
+<!-- English Revision: a56eb6e7ea9a7fd7f414d6c5c000ec2a0958a16d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

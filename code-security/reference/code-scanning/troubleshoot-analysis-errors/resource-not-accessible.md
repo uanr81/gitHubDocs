@@ -13,6 +13,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 39a24efd309249e02d2bea3000c64bab75a66c81 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE]
 >This troubleshooting article is _only_ relevant if you're seeing this error with {% data variables.product.prodname_dependabot %}. If you see this error with other {% data variables.product.company_short %} products and have difficulty troubleshooting it, you can contact {% data variables.contact.github_support %}. For more information, see [AUTOTITLE](/support/contacting-github-support).
 

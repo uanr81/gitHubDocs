@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-synthetic-media-and-ai-tools
 ---
 
+<!-- English Revision: db89d1c755b25a67df354e30a5c1a3e26db12e66 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 GitHub does not allow any projects that are designed for, encourage, promote, support, or suggest in any way the use of large language models or any other synthetic or manipulated media tools for the creation of:
 
 * Sexual material involving minors or any other content that would constitute [Child Sexual Abuse Material](/site-policy/acceptable-use-policies/github-child-sexual-exploitation-or-abuse) under our policies

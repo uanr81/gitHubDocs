@@ -14,6 +14,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: e51940452795d5598458cdad8145cadd841f914d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 * The query help (`.qhelp`) files must have accompanying query (`.ql`) files with identical base names.

@@ -13,6 +13,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: 6abf796f5cefd8591d7a0d9aef34e704275fefff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Checking the health of {% data variables.product.prodname_actions %}
 
 You can check the health of {% data variables.product.prodname_actions %} on {% data variables.location.product_location %} with the `ghe-actions-check` command-line utility. For more information, see [AUTOTITLE](/admin/configuration/configuring-your-enterprise/command-line-utilities#ghe-actions-check) and [AUTOTITLE](/admin/configuration/configuring-your-enterprise/accessing-the-administrative-shell-ssh).

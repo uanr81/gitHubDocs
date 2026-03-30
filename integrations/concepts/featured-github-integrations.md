@@ -19,6 +19,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: ffecb6467620fb437335046014899fa254431833 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt or ghec %}
 
 ## Editor tools

@@ -15,6 +15,10 @@ versions:
 category:
   - Work with Git
 ---
+
+<!-- English Revision: 14991a4bd39d23ce8832c9daee809d39bdc9f5d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Typically, you would use `git rebase` to:
 
 * Edit previous commit messages

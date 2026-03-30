@@ -13,6 +13,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: acf13b6d37463b37022f899c6d90c9fa5c0da5cc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-cli-version-ghes %}
 
 You can create query suites for the queries that you want to frequently use in your {% data variables.product.prodname_codeql %} analyses. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/codeql/codeql-query-suites).

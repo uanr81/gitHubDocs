@@ -10,6 +10,10 @@ category:
   - Work with forks
 ---
 
+<!-- English Revision: cc9f250fec2bf9cfdcb61f370986fe59208adb2b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About permissions for creating forks
 
 {% data reusables.repositories.you-can-fork %}

@@ -14,6 +14,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: d3935603827a5dc010a27a142912ed4c8853f34d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_dependabot %} secrets
 
 You can create, update, delete, and retrieve information about encrypted secrets using the REST API. {% data reusables.actions.about-secrets %} For more information, see [AUTOTITLE](/code-security/dependabot/working-with-dependabot/configuring-access-to-private-registries-for-dependabot#storing-credentials-for-dependabot-to-use).

@@ -17,6 +17,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 6cfcaef15fb55ae2d2392cd99b04c45ceaa9f8d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When an organization owner assigns a {% data variables.product.prodname_copilot_short %} license to a member of their organization, the availability of features and models is controlled by policies.
 
 ## Defining policies for your enterprise

@@ -15,6 +15,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 1523b2e68c72180bca12ed54e4f09346d867d3ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 The Actions Runner Controller (ARC) project [was adopted by GitHub](https://github.com/actions/actions-runner-controller/discussions/2072) to release as a new GitHub product. As a result, there are currently two ARC releases: the legacy community-maintained ARC and GitHub's Autoscaling Runner Sets.

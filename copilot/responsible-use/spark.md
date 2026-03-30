@@ -12,6 +12,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: fd1b91845edbfb5bdcfba622e48c34ce0ebf76ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.rai.spark-preview-note %}
 
 ## About {% data variables.product.prodname_spark %}

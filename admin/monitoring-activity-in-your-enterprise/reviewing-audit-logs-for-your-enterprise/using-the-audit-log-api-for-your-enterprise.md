@@ -11,6 +11,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: ece35061c04d588e0fce8a5541976b8929ace712 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE] {% data reusables.webhooks.webhooks-as-audit-log-alternative %}
 
 Maintain compliance and secure intellectual property with endpoints relating to the audit log. See [AUTOTITLE](/rest/enterprise-admin/audit-log) and [AUTOTITLE](/rest/orgs#get-the-audit-log-for-an-organization).

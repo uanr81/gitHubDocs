@@ -14,6 +14,10 @@ shortTitle: Review proposed changes
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: 8da6f061f447e6d8b369550f5600743f85844f37 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About reviewing pull requests
 
 It's best to review changes in a pull request one file at a time:

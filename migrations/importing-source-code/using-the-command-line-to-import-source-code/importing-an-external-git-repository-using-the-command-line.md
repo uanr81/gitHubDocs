@@ -15,6 +15,10 @@ shortTitle: External Git repo
 category:
   - Import source code
 ---
+
+<!-- English Revision: f12f3235de1c367750019a966e895e828276cafa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Before you start, make sure you know:
 
 * Your {% data variables.product.github %} username

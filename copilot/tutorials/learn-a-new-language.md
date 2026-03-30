@@ -12,6 +12,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 26ee9c4b03260971fe0ee1ea5f89427d0a9ac685 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_copilot %} can help you learn how to code: whether you have no prior programming experience, or when you are learning an additional programming language. This guide is all about the latter use case: you already have a good knowledge of how to code in one or more programming languages, but now you want to learn a new language.

@@ -14,6 +14,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 6f98243e010ffd8368ebf18e26c629ee2912cba6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About analyzing databases with the {% data variables.product.prodname_codeql_cli %}
 
 {% data reusables.code-scanning.codeql-cli-version-ghes %}

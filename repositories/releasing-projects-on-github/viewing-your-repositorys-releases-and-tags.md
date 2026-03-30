@@ -16,6 +16,10 @@ category:
   - Release software
 ---
 
+<!-- English Revision: fa9747e8a304ad448779c8a40576433a0a00bf38 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > You can also view a release using the {% data variables.product.prodname_cli %}. For more information, see [`gh release view`](https://cli.github.com/manual/gh_release_view) in the {% data variables.product.prodname_cli %} documentation.
 

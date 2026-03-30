@@ -17,6 +17,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: c4d84b8086dc3dc5a1e772bf0ca2d6a0a985e34e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_code_scanning %} with a containerized build
 
 If you're configuring {% data variables.product.prodname_code_scanning %} for a compiled language, and you're building the code in a containerized environment, the analysis may fail with the error message "No source code was seen during the build." This indicates that {% data variables.product.prodname_codeql %} was unable to monitor your code as it was compiled.

@@ -32,3 +32,7 @@ children:
   - /finding-and-fixing-your-first-code-vulnerability
   - /finding-and-fixing-your-first-dependency-vulnerability
 ---
+
+<!-- English Revision: 2ce8da0d41a18a92f80971e167b4778c68543754 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

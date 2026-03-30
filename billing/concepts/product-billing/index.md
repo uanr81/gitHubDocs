@@ -19,3 +19,7 @@ children:
   - /github-spark
 contentType: concepts
 ---
+
+<!-- English Revision: 0a619dd57bcd3e4ae902827fae2d856e7686ccad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

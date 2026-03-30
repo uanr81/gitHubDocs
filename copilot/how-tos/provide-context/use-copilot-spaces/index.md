@@ -15,6 +15,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 80315fc609d3745dd65e00577c7eadcd7096dbdd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 These articles provide how-to information for creating and using {% data variables.copilot.copilot_spaces %}.
 
 For an overview, see [AUTOTITLE](/copilot/concepts/context/spaces). To learn how to use {% data variables.copilot.copilot_spaces_short %} to help with development work, see [AUTOTITLE](/copilot/tutorials/speed-up-development-work).

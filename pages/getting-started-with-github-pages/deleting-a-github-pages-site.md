@@ -12,6 +12,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: a43ad33842cf457f07c18eebaf7ad6b26661af5d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Deleting your site
 
 You can delete your site in two ways:

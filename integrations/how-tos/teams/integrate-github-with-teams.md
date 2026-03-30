@@ -9,6 +9,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3c0ea16c5a5080d89c4b1322cfe654024ee2602f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.product.github %} integration for Teams
 
 The {% data variables.product.github %} integration for Microsoft Teams gives you and your teams visibility into your {% data variables.product.github %} projects directly in Teams channels. You can triage issues, collaborate on pull requests, and keep track of changes without leaving Teams.

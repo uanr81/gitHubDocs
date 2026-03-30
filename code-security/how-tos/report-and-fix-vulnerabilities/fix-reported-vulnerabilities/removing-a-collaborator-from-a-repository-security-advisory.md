@@ -15,6 +15,10 @@ contentType: how-tos
 shortTitle: Remove collaborators
 ---
 
+<!-- English Revision: c6f8817315938442e1a3cca9de54ee48bec82649 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.repository-level-advisory-note %}
 
 ## Removing a collaborator from a security advisory

@@ -14,3 +14,7 @@ children:
 redirect_from:
   - /code-security/code-quality/how-tos
 ---
+
+<!-- English Revision: bc9edf9f5fcf3547d093b7b644e837ed1bfe8f51 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

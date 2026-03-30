@@ -12,6 +12,10 @@ category:
   - Participate in campus and community programs
 ---
 
+<!-- English Revision: 99fa31b122b8545b0447911b1af8806c95f63125 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_community_exchange %}
 
 {% data reusables.education.about-github-community-exchange-intro %}

@@ -18,6 +18,10 @@ shortTitle: Repository languages
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: c9e0cf26e4d593c982cda39d166839e2fdde88a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data variables.product.github %} uses the open source [Linguist library](https://github.com/github-linguist/linguist) to
 determine file languages for syntax highlighting and repository statistics. Language statistics will update after you push changes to your default branch.
 

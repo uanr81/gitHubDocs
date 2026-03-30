@@ -13,6 +13,10 @@ shortTitle: Troubleshoot service hooks
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: b71641a9f590118d2dfdae27e14b1f7f4ef139e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Getting information on deliveries
 
 You can find information for the last response of all service hooks deliveries on any repository.

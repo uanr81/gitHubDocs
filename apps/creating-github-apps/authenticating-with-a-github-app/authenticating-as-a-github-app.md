@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: 6790e30f6c6a79832419f12dceace523ce3aa92f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authentication as a {% data variables.product.prodname_github_app %}
 
 You must authenticate as a {% data variables.product.prodname_github_app %} in order to make REST API requests as the application. For example, if you want to use the API to generate an installation access token for accessing organization{% ifversion enterprise-installed-apps %} or enterprise{% endif %} resources, list installations across accounts for your app, or suspend an app installation, you must authenticate as an app.

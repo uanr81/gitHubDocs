@@ -14,6 +14,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: e0815c7b2a25ab9a27682691378bb1c543ae5e61 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 Migrating a project to a new programming language can be a difficult and time-consuming task. {% data variables.product.prodname_copilot %} can help you with this process by explaining the changes you need to make and suggesting replacement code in the new language.

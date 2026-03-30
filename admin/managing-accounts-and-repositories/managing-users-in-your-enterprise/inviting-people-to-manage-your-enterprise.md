@@ -18,6 +18,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 97d7ccc2bcbfe13c726124dafd7437a9d3236838 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About administrator management
 
 {% ifversion ghec %}If you do not use {% data variables.product.prodname_emus %}, you{% else %}You{% endif %} can add or remove enterprise owners{% ifversion ghec %} and billing managers{% endif %} in your enterprise. For more information about the privileges that come with each enterprise role, see [AUTOTITLE](/admin/user-management/managing-users-in-your-enterprise/roles-in-an-enterprise).

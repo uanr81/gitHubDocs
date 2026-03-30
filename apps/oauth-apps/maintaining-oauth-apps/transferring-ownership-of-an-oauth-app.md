@@ -14,6 +14,10 @@ shortTitle: Transfer ownership
 category:
   - Build and manage OAuth apps
 ---
+
+<!-- English Revision: 1693020402b65a848e556d0ab5414a2c5c9eace3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.developer_settings %}
 {% data reusables.user-settings.oauth_apps %}

@@ -13,6 +13,10 @@ category:
   - Use Codespaces
 ---
 
+<!-- English Revision: f36735a2738bd0705d16f0fab594c5a9ee71893d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > These endpoints are currently in {% data variables.release-phases.public_preview %} and subject to change.
 

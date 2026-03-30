@@ -11,6 +11,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: 95db967374818cfe504b7cd56d9946d3d47970cc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you're a member of an organization that has migrated from Azure DevOps to {% data variables.product.github %}, this guide will explain the changes in your workflows to make the migration as smooth as possible.
 
 ## Structure

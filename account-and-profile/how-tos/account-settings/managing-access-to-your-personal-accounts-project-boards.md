@@ -19,6 +19,10 @@ contentType: how-tos
 category:
   - Configure account settings
 ---
+
+<!-- English Revision: 59bf66be3b8329aae3326b9b3d1b5026f9ecc6f0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 A collaborator is a person who has permissions to a {% data variables.projects.projects_v1_board %} you own. A collaborator's permissions will default to read access. For more information, see [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-user-account-settings/permission-levels-for-a-project-board-owned-by-a-personal-account).
 
 ## Inviting collaborators to a user-owned {% data variables.projects.projects_v1_board %}

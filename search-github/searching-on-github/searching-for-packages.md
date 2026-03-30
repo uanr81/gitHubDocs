@@ -13,6 +13,10 @@ redirect_from:
 category:
   - Find repositories and resources
 ---
+
+<!-- English Revision: f84aefe646814986417bc69c4c211d12c3bc06ec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About searching for packages

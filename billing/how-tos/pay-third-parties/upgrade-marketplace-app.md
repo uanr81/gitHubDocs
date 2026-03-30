@@ -18,6 +18,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: ea66385f0bf426389d7d3f37d80628f678226eb6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion fpt %}{% data reusables.marketplace.marketplace-app-page %}{% endif %}
 
 **When you upgrade an app, your payment method is charged a prorated amount based on the time remaining until your next billing date**. For more information, see [AUTOTITLE](/billing/managing-billing-for-github-marketplace-apps/about-billing-for-github-marketplace).

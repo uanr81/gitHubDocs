@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/secret-scanning/managing-alerts-from-secret-scanning/resolving-alerts
 ---
 
+<!-- English Revision: 205499ad72d65fa5e0061ffee54e45608691b78e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Fixing alerts
 
 Once a secret has been committed to a repository, you should consider the secret compromised. {% data variables.product.github %} recommends the following actions for compromised secrets:

@@ -11,3 +11,7 @@ children:
   - /setting-up-a-template-repository-for-github-codespaces
 ---
 
+<!-- English Revision: 30f46e7c91474ab2a398f4572bb803e986d17a71 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

@@ -12,6 +12,10 @@ shortTitle: Authentication to GitHub
 category:
   - Learn about authentication
 ---
+
+<!-- English Revision: 06740585564e57c7f400ff54df7ee1a5ef035624 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About authentication to {% data variables.product.github %}
 
 To keep your account secure, you must authenticate before you can access certain resources on {% data variables.product.github %}. When you authenticate to {% data variables.product.github %}, you supply or confirm credentials that are unique to you to prove that you are exactly who you declare to be.

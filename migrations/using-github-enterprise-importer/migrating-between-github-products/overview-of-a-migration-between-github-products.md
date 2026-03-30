@@ -14,6 +14,10 @@ category:
   - Understand enterprise migration tools
 ---
 
+<!-- English Revision: 2ac15b94fd38021e474d48939e6fef862baf0bb1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 With {% data variables.product.prodname_importer_proper_name %}, you can migrate to {% data variables.product.prodname_ghe_cloud %}. For more information, see [AUTOTITLE](/migrations/using-github-enterprise-importer/understanding-github-enterprise-importer/about-github-enterprise-importer).

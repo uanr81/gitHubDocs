@@ -13,6 +13,10 @@ shortTitle: View branches
 category:
   - Manage branches and protect code
 ---
+
+<!-- English Revision: 0d68a4f370067bf4df0e7263a81aa1cfa304c23e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.navigate-to-branches %}
 1. Use the navigation at the top of the page to view specific lists of branches:

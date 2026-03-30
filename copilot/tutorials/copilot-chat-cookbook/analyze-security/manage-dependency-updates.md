@@ -16,6 +16,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: a65ed00374412c6c7917c53b60ef375eab9b7cb3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Automate dependency updates
 
 ### Example scenario

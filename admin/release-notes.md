@@ -8,3 +8,7 @@ redirect_from:
   - /admin/overview/github-ae-release-notes
 ---
 
+<!-- English Revision: 5f8a1720297b41a630985b149f9db3922b945753 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

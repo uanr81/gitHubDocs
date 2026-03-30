@@ -15,6 +15,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 945c38df18a46866d9248e03d5b69cc4fbb5e3de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dev containers
 
 Development containers, or dev containers, are Docker containers that are specifically configured to provide a fully featured development environment. Whenever you work in a codespace, you are using a dev container on a virtual machine.

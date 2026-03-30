@@ -13,6 +13,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 8a5fac68dd45092afc09ec0f57df20d3e309b484 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Usually, if someone deletes a repository, it will be available on disk for 90 days and can be restored via the site admin dashboard. After 90 days the repository is purged and deleted forever. If you place a legal hold on a user or organization, repositories they own are available for restore indefinitely.
 
 {% data reusables.enterprise_site_admin_settings.sign-in %}

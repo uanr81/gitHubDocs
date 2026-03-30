@@ -15,3 +15,7 @@ children:
   - resolving-alerts
   - enabling-delegated-alert-dismissal-for-secret-scanning
 ---
+
+<!-- English Revision: 2707a4835d51280ec603428b6d79fb69b63831a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

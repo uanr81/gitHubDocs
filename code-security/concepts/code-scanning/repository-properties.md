@@ -7,6 +7,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 5cb54a25f10803e34b95495edb2d548d574ae643 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 For the repository properties described here to have an effect, you need to have set up {% data variables.product.prodname_code_scanning %}. See [AUTOTITLE](/code-security/concepts/code-scanning/setup-types).

@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/dependabot/dependabot-auto-triage-rules/managing-automatically-dismissed-alerts
 ---
 
+<!-- English Revision: e506a03101894a298d8561daaa3106da66ae66bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing automatically dismissed alerts
 
 > [!NOTE]

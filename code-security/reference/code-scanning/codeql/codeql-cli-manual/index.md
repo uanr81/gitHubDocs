@@ -92,4 +92,8 @@ children:
 contentType: reference
 ---
 
+<!-- English Revision: c7b1da7f29d06fb3ad8e375fa49d3a8c5cb41b89 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.codeql-cli.man-pages-version-note %}

@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 359dd99eb30ace4a54da42bf46d29430d04437f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About the `unknown key type` error
 
 When you generate a new SSH key, you may receive an `unknown key type` error if your SSH client does not support the key type that you specify.{% mac %}To solve this issue on macOS, you can update your SSH client or install a new SSH client.

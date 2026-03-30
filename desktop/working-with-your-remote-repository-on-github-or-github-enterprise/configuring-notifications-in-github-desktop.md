@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: 03a357c4762f2a9ce0544fd71175cf1a60782afc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About notifications in {% data variables.product.prodname_desktop %}
 
 {% data variables.product.prodname_desktop %} will show a system notification for events that occur in the currently selected repository. Notifications will be shown when:

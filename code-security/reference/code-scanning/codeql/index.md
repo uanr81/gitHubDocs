@@ -15,3 +15,7 @@ children:
   - /codeql-cli-manual
   - /codeql-for-vs-code
 ---
+
+<!-- English Revision: 29c8c834cfc3b04cb89160de79f95f484fb32652 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

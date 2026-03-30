@@ -12,6 +12,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 1cb44bd1c603c96d8203b3f9f24a2f9b4dfc799f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To access your enterprise on {% data variables.enterprise.data_residency_site %}, client systems must:
 
 * Trust {% data variables.product.github %}'s SSH key fingerprints

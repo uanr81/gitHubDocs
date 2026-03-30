@@ -11,6 +11,10 @@ versions:
 shortTitle: Form calls with GraphQL
 ---
 
+<!-- English Revision: 8fe4ede2248546ad37e0ecbbd09616996c837ef9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Authenticating with GraphQL
 
 You can authenticate to the GraphQL API using a {% data variables.product.pat_generic %}, {% data variables.product.prodname_github_app %}, or {% data variables.product.prodname_oauth_app %}.

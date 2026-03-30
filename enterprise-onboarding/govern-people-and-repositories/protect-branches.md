@@ -9,6 +9,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 9b8227a316fc90f50bcd0e44f1f4f340c4413403 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.rulesets-intro %}
 
 ## Using ruleset enforcement statuses

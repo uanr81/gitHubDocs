@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 92b4c7fe3079036b22cd92b236b8a30b564f044e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to set up an example Node.js project {% data reusables.codespaces.setting-up-project-intro %}

@@ -13,6 +13,10 @@ versions:
 category:
   - Commit changes
 ---
+
+<!-- English Revision: 19a001e3a0e53a39753abef7b9eae5fba40f359f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Rewriting the most recent commit message
 
 You can change the most recent commit message using the `git commit --amend` command.

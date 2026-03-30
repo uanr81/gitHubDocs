@@ -19,6 +19,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: cb4a097f767967c616ac38e14c36dd99e119a9f0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > If you require more granular access to a repository owned by your personal account, consider transferring the repository to an organization. For more information, see [AUTOTITLE](/repositories/creating-and-managing-repositories/transferring-a-repository#transferring-a-repository-owned-by-your-personal-account).
 

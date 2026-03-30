@@ -18,4 +18,8 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: e93ecc8243e91b93229cb455a371262e307b1864 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

@@ -15,3 +15,7 @@ children:
 shortTitle: Policy with pre-receive hooks
 ---
 
+<!-- English Revision: cf57a58b3ef539afaea239590f561205ae04f6ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

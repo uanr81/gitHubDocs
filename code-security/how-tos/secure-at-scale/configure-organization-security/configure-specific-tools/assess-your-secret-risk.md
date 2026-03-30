@@ -12,6 +12,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 0245d194b62c452f36613e5834dc3cc3242dadfe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Generating an initial {% data variables.product.prodname_secret_risk_assessment %}
 
 {% data reusables.organizations.navigate-to-org %}

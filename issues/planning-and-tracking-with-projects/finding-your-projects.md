@@ -13,6 +13,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: 15bdb6325084cf12f62b0cb347fe7b79230fb689 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Browsing all of your projects
 
 You can browse all of your projects, regardless of where they are located. You can see the projects you have recently viewed and the projects you have created, and apply your own filters.

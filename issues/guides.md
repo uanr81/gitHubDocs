@@ -34,3 +34,7 @@ includeGuides:
 category:
   - Create and work with issues
 ---
+
+<!-- English Revision: fb21208ad6affbd45ed4565f48fcb2f744cedaaf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

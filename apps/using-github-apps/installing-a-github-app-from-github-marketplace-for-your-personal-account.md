@@ -16,6 +16,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: 8ee8960bd0b0c03c9f9700aae8cf80561c277f7a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_marketplace %}
 
 This article applies to installing and purchasing {% data variables.product.prodname_github_apps %} from {% data variables.product.prodname_marketplace %}. For more information on installing {% data variables.product.prodname_github_apps %} from a source other than {% data variables.product.prodname_marketplace %}, see [AUTOTITLE](/apps/using-github-apps/installing-a-github-app-from-a-third-party).

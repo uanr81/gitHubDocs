@@ -13,3 +13,7 @@ children:
 redirect_from:
   - /codespaces/codespaces-reference
 ---
+
+<!-- English Revision: dc25d253d4c0aa4e19d54b8af9ab7fe7f93d7f90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -19,6 +19,10 @@ category:
   - Build and test code
 ---
 
+<!-- English Revision: a883b44129b9e226453944b45218be8695a9d04a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to create a workflow that performs a Docker build, and then publishes Docker images to Docker Hub or {% data variables.product.prodname_registry %}. With a single workflow, you can publish images to a single registry or to multiple registries.

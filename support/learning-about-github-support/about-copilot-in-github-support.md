@@ -9,6 +9,10 @@ shortTitle: About Copilot in GitHub Support
 contentType: rai
 ---
 
+<!-- English Revision: c14651b60c1ebbae7a58b63be848819a15e547a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_in_support %}
 
 {% data variables.copilot.copilot_in_support %} is a new AI search experience on {% data variables.product.prodname_docs %} and a conversational AI tool built to offer immediate assistance within the {% data variables.contact.github_support %} portal, allowing you to tackle issues without waiting for a response from {% data variables.contact.github_support %}. {% data variables.copilot.copilot_in_support %} uses a large language model, trained on publicly available {% data variables.product.prodname_dotcom %} documentation, to provide a conversational way to get help for your {% data variables.product.prodname_dotcom %} inquiries without having to wait for customer support to respond to your inquiry.

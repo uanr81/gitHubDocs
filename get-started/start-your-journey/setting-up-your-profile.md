@@ -13,6 +13,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: ded61518e4c2f4ccc5956b163e439866660e281c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About your profile
 
 Your profile page on {% data variables.product.github %} is a place where people can find out more about you. You can use your profile to:

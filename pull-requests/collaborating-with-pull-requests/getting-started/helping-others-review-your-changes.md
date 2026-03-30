@@ -12,6 +12,10 @@ category:
   - Create pull requests
 ---
 
+<!-- English Revision: 3bdb6e290bc6b0b094c025be1e818b0dca989456 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you create a pull request, you’re asking your team to review your changes and provide feedback. This guide provides best practices for creating pull requests that are easy to review and keep your team informed, so that you can improve collaboration and the quality of reviews.
 
 ## Making your changes easy to review

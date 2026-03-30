@@ -14,6 +14,10 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: 9e0835c4f2f55dee8285f4d89d510065f6fc6b8e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 <!-- The content of this page is rendered as a NextJS page component. -->

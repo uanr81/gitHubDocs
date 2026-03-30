@@ -14,6 +14,10 @@ versions:
 category:
   - Sign your commits
 ---
+
+<!-- English Revision: 6a7759be75361a796b219dd079fe351705b53c60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.gpg.desktop-support-for-commit-signing %}
 
 > [!TIP]

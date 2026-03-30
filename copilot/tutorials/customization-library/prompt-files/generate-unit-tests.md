@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: 05cd2b1a9620827a9d8121f2f7b5769d147b7da1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 This prompt file generates focused unit tests for specific functions or methods, emphasizing practical test cases and maintainable code.
@@ -21,9 +25,17 @@ This prompt file generates focused unit tests for specific functions or methods,
 
 ```text copy
 ---
+
+<!-- English Revision: 05cd2b1a9620827a9d8121f2f7b5769d147b7da1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Generate unit tests for selected functions or methods'
 ---
+
+<!-- English Revision: 05cd2b1a9620827a9d8121f2f7b5769d147b7da1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Task
 

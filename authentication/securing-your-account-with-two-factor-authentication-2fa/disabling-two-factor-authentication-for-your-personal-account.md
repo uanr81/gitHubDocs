@@ -14,6 +14,10 @@ category:
   - Set up two-factor authentication
 ---
 
+<!-- English Revision: d5549c34631fbc280f0b29832ae92741f8abc321 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion mandatory-2fa-dotcom-contributors %}
 {% data reusables.two_fa.mandatory-2fa-contributors-2023 %}
 {% endif %}

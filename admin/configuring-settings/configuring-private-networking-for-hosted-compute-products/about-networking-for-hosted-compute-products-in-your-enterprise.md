@@ -13,6 +13,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 6d7f018ee1624d9867e97370d52f29f3c68755a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About network configurations
 
 {% data reusables.actions.about-network-configurations %}

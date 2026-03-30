@@ -11,6 +11,10 @@ redirect_from:
   - /codespaces/managing-codespaces-for-your-organization/managing-repository-access-for-your-organizations-codespaces
 ---
 
+<!-- English Revision: acbe42331e1fedc238ca4a1de54e39e61e075ca5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 By default, your codespace is assigned a token scoped with `read` permission or `read` and `write` permission to the repository from which it was created. The scope of this token changes automatically in the following circumstances.

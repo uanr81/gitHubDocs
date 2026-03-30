@@ -15,6 +15,10 @@ shortTitle: GitHub Campus Program
 category:
   - Participate in campus and community programs
 ---
+
+<!-- English Revision: bfd0260d966756df43542462212f0cf992c1a88e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data variables.product.prodname_campus_program %} is a package of premium {% data variables.product.prodname_dotcom %} access for teaching-focused institutions that grant degrees, diplomas, or certificates. {% data variables.product.prodname_campus_program %} includes:
 
 * No-cost access to {% data variables.product.prodname_ghe_cloud %} and {% data variables.product.prodname_ghe_server %} for all of your technical and academic departments

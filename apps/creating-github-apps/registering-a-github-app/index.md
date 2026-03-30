@@ -20,3 +20,7 @@ children:
   - /creating-a-custom-badge-for-your-github-app
 ---
 
+<!-- English Revision: 432f54b68cf2a3b369360584a5f314104b6df196 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

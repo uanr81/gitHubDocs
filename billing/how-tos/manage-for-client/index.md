@@ -21,3 +21,7 @@ children:
   - manage-client-org
 contentType: how-tos
 ---
+
+<!-- English Revision: 105d4406442066910fa46869acb7c825d376eef1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

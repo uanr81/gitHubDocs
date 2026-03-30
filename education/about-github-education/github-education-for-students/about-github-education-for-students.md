@@ -16,6 +16,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: c36d83dbbea2985d29830ed5588fcb1dde0ed13e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.education.about-github-education-link %}
 
 Using {% data variables.product.prodname_dotcom %} for your school projects is a practical way to collaborate with others and build a portfolio that showcases real-world experience.

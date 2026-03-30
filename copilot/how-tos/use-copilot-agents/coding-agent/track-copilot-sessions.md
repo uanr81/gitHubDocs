@@ -17,6 +17,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 398016dd66bcfb81e5456b66443c47372b5489dc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 After you give {% data variables.product.prodname_copilot_short %} a task, it works autonomously in the background to complete it. See [AUTOTITLE](/copilot/concepts/about-copilot-coding-agent).

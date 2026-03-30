@@ -6,6 +6,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 548ea6476735e4ca28deef77c09d53ab35ace4f9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 _2018 statement_
 
 According to the International Labour Organization (ILO), [40 million people were victims of modern slavery and 152 million children were subject to child labor](https://www.ilo.org/global/about-the-ilo/newsroom/news/WCMS_574717/lang--en/index.htm) globally in 2016. As the [ILO reports](https://www.ilo.org/topics-and-sectors/forced-labour-modern-slavery-and-trafficking-persons):

@@ -9,6 +9,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: 881e992702b891d0051ec10f90c20aab3b37e13a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > This feature is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

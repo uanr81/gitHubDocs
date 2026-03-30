@@ -12,3 +12,7 @@ children:
   - /configuring-user-display-names-for-your-enterprise
 shortTitle: Manage enterprise account
 ---
+
+<!-- English Revision: 22b3cba1ac0b3e60eb4d9864ac3bf6c8493e60c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

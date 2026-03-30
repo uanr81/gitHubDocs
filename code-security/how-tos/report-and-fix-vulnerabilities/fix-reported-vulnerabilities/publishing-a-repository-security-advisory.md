@@ -16,6 +16,10 @@ versions:
 contentType: how-tos
 shortTitle: Publish repository advisory
 ---
+
+<!-- English Revision: 89a1ea1187a219a0219ac6f32273fa32a3de6369 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From /features/security/software-supply-chain page "Publishing a security advisory".-->
 
 {% data reusables.security-advisory.repository-level-advisory-note %}

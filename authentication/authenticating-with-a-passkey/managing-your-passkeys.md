@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 4317b82ffdce4e83c16fe5051db11dcb4444b76f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.passkeys.ghes-disable %}
 
 ## About managing your passkeys

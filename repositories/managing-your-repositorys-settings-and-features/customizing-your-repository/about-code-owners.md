@@ -15,6 +15,10 @@ versions:
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: 59cb9e1dfed05618952a7e3f9699f55620c27592 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The people you choose as code owners must have write permissions for the repository. When the code owner is a team, that team must be visible and it must have write permissions, even if all the individual members of the team already have write permissions directly, through organization membership, or through another team membership.
 
 ## About code owners

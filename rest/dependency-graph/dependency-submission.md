@@ -12,6 +12,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: ece360e22d9fce3a9db0434d2e093d5f261d3a47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dependency submissions
 
 You can use the REST API to submit dependencies for a project. This enables you to add dependencies, such as those resolved when software is compiled or built, to {% data variables.product.prodname_dotcom %}'s dependency graph feature, providing a more complete picture of all of your project's dependencies.

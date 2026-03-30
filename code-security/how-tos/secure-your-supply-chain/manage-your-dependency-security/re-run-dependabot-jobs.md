@@ -8,6 +8,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 1e4f14880783c978719edd239908911da44a4675 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Re-running a {% data variables.product.prodname_dependabot_version_updates %} job
 
 {% data reusables.repositories.navigate-to-repo %}

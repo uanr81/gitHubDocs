@@ -16,6 +16,10 @@ category:
   - Use Codespaces
 ---
 
+<!-- English Revision: fbb2ccd4d2be10ebc60c19bd1f0a82225b634ab5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codespaces %} repository secrets
 
 You can create, list, and delete secrets (such as access tokens for cloud services) for repositories that the user has access to. These secrets are made available to the codespace at runtime. For more information, see [AUTOTITLE](/codespaces/managing-your-codespaces/managing-your-account-specific-secrets-for-github-codespaces).

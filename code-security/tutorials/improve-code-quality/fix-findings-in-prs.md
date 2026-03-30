@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/code-quality/tutorials/fix-findings-in-prs
 ---
 
+<!-- English Revision: 3698e9fa5c6ab5e3fb408a9a231925961cf37bea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Introduction

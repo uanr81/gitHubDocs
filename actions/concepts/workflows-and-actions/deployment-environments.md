@@ -10,6 +10,10 @@ category:
   - Deploy to environments
 ---
 
+<!-- English Revision: e68041a960f2d843441e957bfcd5a3412d05c0e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.about-environments %}
 
 Each job in a workflow can reference a single environment. Any protection rules configured for the environment must pass before a job referencing the environment is sent to a runner. The job can access the environment's secrets only after the job is sent to a runner.

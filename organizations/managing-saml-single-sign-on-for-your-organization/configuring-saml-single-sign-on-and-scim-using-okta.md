@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 88b870a1419ba781c612fd863de6c902f48b2eb1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SAML and SCIM with Okta
 
 You can control access to your organization on {% data variables.product.prodname_dotcom %} and other web applications from one central interface by configuring the organization to use SAML SSO and SCIM with Okta, an Identity Provider (IdP).

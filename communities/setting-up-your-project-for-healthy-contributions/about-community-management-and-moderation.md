@@ -11,6 +11,10 @@ category:
   - Set up your project for contributions
 ---
 
+<!-- English Revision: 3ee1325f8125adad162aa78e03e8a89294d66c0e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About community management and moderation
 
 {% data reusables.policies.github-community-guidelines-and-terms %}

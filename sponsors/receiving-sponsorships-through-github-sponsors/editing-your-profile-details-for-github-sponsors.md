@@ -12,6 +12,10 @@ shortTitle: Edit profile details
 contentType: how-tos
 ---
 
+<!-- English Revision: 60648c9331c904df545c283c6033dee2b0e5fa3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsor profiles
 
 Your {% data variables.product.prodname_sponsors %} profile tells potential sponsors why they should support you. People see your sponsor profile when they click the **Sponsor** button on your profile. We recommend including the following information.

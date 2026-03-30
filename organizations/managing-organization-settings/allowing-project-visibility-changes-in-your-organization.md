@@ -12,6 +12,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: 472ab9de9a0ce2c359129822e83d18a0dd8cb9b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About visibility changes for projects
 
 You can restrict who has the ability to change the visibility of {% data variables.projects.projects_v2_and_v1 %} in your organization, such as restricting members from changing {% data variables.projects.projects_v2_and_v1 %} from private to public.

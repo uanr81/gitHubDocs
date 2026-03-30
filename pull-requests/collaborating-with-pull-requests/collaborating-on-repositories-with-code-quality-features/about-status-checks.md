@@ -14,6 +14,10 @@ versions:
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 6f313dcd5c63044241c145cc39ef6ea7e9c8b34d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Status checks are based on external processes, such as continuous integration builds, which run for each push you make to a repository. You can see the _pending_, _passing_, or _failing_ state of status checks next to individual commits in your pull request.
 
 ![Screenshot of a list of commits and statuses.](/assets/images/help/pull_requests/commit-list-statuses.png)

@@ -10,6 +10,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/configuring-redirects
 ---
 
+<!-- English Revision: 03c3810c6a8b00da99f42c57244553d136098c6a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About redirects
 
 If a change is made to an article that affects people's ability to find it, we create a redirect from any outdated versions to the current content. We might need to do this if an article's title is changed, a new version is added, or the location of the file is changed.

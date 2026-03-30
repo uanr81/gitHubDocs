@@ -16,6 +16,10 @@ category:
   - Configure account settings
 ---
 
+<!-- English Revision: 36367e8939a0b6b7fec22dd5bca877314461ef69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Changing your cookie preferences
 
 You can customize how non-essential cookies behave on any {% data variables.product.company_short %} enterprise marketing page.  For more information about how {% data variables.product.company_short %} uses cookies, see [AUTOTITLE](/free-pro-team@latest/site-policy/privacy-policies/github-privacy-statement).

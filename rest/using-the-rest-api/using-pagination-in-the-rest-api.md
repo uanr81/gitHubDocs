@@ -15,6 +15,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: df6b508dfab2d091ebe8671f32d8b025636e551d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pagination
 
 When a response from the REST API would include many results, {% data variables.product.company_short %} will paginate the results and return a subset of the results. For example, `GET /repos/octocat/Spoon-Knife/issues` will only return 30 issues from the `octocat/Spoon-Knife` repository even though the repository includes over 1600 open issues. This makes the response easier to handle for servers and for people.

@@ -15,3 +15,7 @@ children:
 redirect_from:
   - /code-security/how-tos/secure-your-supply-chain/troubleshoot-dependency-security
 ---
+
+<!-- English Revision: 095be6d5994bb057100244abb20fcba589f27139 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

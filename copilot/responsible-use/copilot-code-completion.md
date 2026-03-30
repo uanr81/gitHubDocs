@@ -13,6 +13,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: 85d6d26a276ef236a100138f39e24d0d02c2be5c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_copilot %} inline suggestions
 
 {% data variables.product.prodname_copilot_short %} inline suggestions are autocomplete-style suggestions generated inline by {% data variables.product.prodname_copilot %}. {% data variables.product.prodname_copilot_short %} inline suggestions create the experience of working with an AI-powered pair programmer, automatically offering suggestions to complete your code. In addition, it can suggest code comments, tests, and more. It provides these suggestions directly in supported editors while you write your code, and it can work with a broad range of programming languages and frameworks. For more information, see [AUTOTITLE](/copilot/about-github-copilot/what-is-github-copilot).

@@ -8,6 +8,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 7c0c30a16b8d64262bf3dce2eb832e6f9c9f0e04 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Current enforcement limitations
 
 MCP allowlist enforcement currently has the following limitations:

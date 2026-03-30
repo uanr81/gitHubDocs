@@ -10,6 +10,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 7d7fada90b45886fd6c0a575217a9930cd8718a9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!TIP]
 > This article is part of a series on adopting {% data variables.product.prodname_GHAS %} at scale. For the previous article in this series, see [AUTOTITLE](/code-security/adopting-github-advanced-security-at-scale/phase-3-pilot-programs).
 

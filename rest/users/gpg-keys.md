@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 54fcf345ed44338b0d53e56495755fb62d38c281 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user GPG key administration
 
 The data returned in the `public_key` response field is not a GPG formatted key. When a user uploads a GPG key, it is parsed and the cryptographic public key is extracted and stored. This cryptographic key is what the endpoints in this category will return. This key is not suitable for direct use in programs such as GPG.

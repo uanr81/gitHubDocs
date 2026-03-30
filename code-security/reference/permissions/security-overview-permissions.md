@@ -9,6 +9,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 7399defcad2ec4dcba1e37a0dae9d10034a3e29d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The actions you can take in the security overview depend on your permissions for the repositories in your organization or enterprise.
 
 ## Organization-level overview

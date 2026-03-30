@@ -20,6 +20,10 @@ category:
   - Create and set up a repository
 ---
 
+<!-- English Revision: 57bd1fe5b85dde9709f7c504950f52379bb25570 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## HTTPS cloning errors
 
 There are a few common errors when using HTTPS with Git. These errors usually indicate you have an old version of Git, or you don't have access to the repository.

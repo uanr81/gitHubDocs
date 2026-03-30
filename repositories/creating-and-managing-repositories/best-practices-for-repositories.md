@@ -10,6 +10,10 @@ category:
   - Create and set up a repository
 ---
 
+<!-- English Revision: 53cdbafe5274375670512bd58a94ebf83f7e3a54 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Create a README file
 
 To make it easier for people to understand and navigate your work, we recommend that you create a README file for every repository.

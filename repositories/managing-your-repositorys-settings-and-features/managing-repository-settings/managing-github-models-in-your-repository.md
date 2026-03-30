@@ -10,6 +10,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 0b00ed37f30203e56d622f338f6b7a7369d1fd78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.models-preview-note %}
 
 ## About {% data variables.product.prodname_github_models %}

@@ -6,6 +6,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: d87fe67257ecae6a23969cf8d385329e7d861f04 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 GitHub for Nonprofits offers 25% off GitHub Enterprise Cloud to access additional security, administrative, and customization options.

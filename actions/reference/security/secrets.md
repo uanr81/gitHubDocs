@@ -13,6 +13,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: a317b192b2a9131c51ee7b15ccff3df30fb6959e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Naming your secrets
 
 >[!TIP]

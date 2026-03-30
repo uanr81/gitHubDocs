@@ -24,3 +24,7 @@ children:
 
 shortTitle: Monitor your instance
 ---
+
+<!-- English Revision: f92fecc8653bcf144b1ff52d968a9adb4be98ccb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

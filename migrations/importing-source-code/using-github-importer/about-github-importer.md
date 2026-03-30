@@ -18,6 +18,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 4a26f2a2317e5dcd21051327321568d4991f43b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_importer %}
 
 {% data variables.product.prodname_importer %} is a tool that quickly imports Git repositories from other hosting services to {% data variables.product.prodname_dotcom_the_website %}.

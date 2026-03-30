@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: 2eee68e150e038856dd23a05204a3f97d095c7b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 ## About customizations
@@ -30,9 +34,17 @@ Start with this simple prompt file that helps you write clear, well-documented c
 
 ```text copy
 ---
+
+<!-- English Revision: 2eee68e150e038856dd23a05204a3f97d095c7b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Generate a clear code explanation with examples'
 ---
+
+<!-- English Revision: 2eee68e150e038856dd23a05204a3f97d095c7b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 Explain the following code in a clear, beginner-friendly way:
 

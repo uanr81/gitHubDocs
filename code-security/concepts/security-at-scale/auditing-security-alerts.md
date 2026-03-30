@@ -11,6 +11,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 56a4e518c343e4ff6fc06225a75fcecfb478d028 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About security tools for auditors
 
 {% data variables.product.prodname_dotcom %} provides tools for security auditors and developers to review and analyze responses to security alerts within an enterprise or organization. This guide describes the tools, which include historical timelines, security overview, audit logs, the API, and webhooks.

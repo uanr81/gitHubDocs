@@ -11,6 +11,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: 24acd3101e21bddd2707d2fb7d5a08e53585bd9e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About license files
 
 In order to use a {% data variables.product.prodname_ghe_server %} instance, you must upload a license file that {% data variables.product.company_short %} provides when you purchase, renew, or add user licenses to {% data variables.product.prodname_enterprise %}.

@@ -20,6 +20,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 6b3cd73cf8028dd69846694d7b9f64db7f7cb60a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About policies for projects in your enterprise
 
 You can enforce policies to control how enterprise members manage {% data variables.projects.projects_v2_and_v1 %}, or you can allow organization owners to manage policies for {% data variables.projects.projects_v2_and_v1 %} at the organization level.

@@ -18,6 +18,10 @@ category:
   - Get started with search
 ---
 
+<!-- English Revision: 7a749e9247c900291d0fb0f36c7f656a957367e0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About searching on {% data variables.product.prodname_dotcom %}
 
 {% data reusables.search.you-can-search-globally %}

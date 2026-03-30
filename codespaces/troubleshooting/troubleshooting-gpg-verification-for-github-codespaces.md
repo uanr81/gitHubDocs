@@ -8,6 +8,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 72379e930b9c7cefd0023cfe0afaf2de449cfefc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you enable GPG verification, {% data variables.product.prodname_github_codespaces %} automatically signs your commits in codespaces that you create from selected repositories. For more information, see [AUTOTITLE](/codespaces/managing-your-codespaces/managing-gpg-verification-for-github-codespaces).
 
 {% data reusables.codespaces.gpg-in-active-codespaces %}

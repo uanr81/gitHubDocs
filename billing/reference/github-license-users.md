@@ -19,6 +19,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 21ac91792ddaaa3d94ad93bee69091f85473f6b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.billing.about-billing %} For organizations and enterprises, the "plan" component of the bill is based on the number of licensed seats you use.
 
 ## Organizations on {% data variables.product.prodname_team %}

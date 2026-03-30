@@ -15,6 +15,10 @@ versions:
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: eb5b6ab9e30f5805674c3ed2528fc36bd7776f94 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About pushing changes to {% data variables.product.prodname_dotcom %}
 
 When you push changes, you send the committed changes in your local repository to the remote repository on {% data variables.product.prodname_dotcom %}. If you change your project locally and want other people to have access to the changes, you must push the changes to {% data variables.product.prodname_dotcom %}.

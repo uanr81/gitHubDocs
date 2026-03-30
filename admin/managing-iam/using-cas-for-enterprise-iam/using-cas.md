@@ -17,6 +17,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 3b1fd912ccc949f9dc45bc5e76de3a2bb4afc3ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About CAS authentication for {% data variables.product.prodname_ghe_server %}
 
 CAS is a single sign-on (SSO) protocol that centralizes authentication to multiple web applications. For more information, see [Central Authentication Service](https://en.wikipedia.org/wiki/Central_Authentication_Service) on Wikipedia.

@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Secure and govern your enterprise
 ---
+
+<!-- English Revision: 125303041a9c44e448655842066783cc203b9168 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Creating pre-receive hooks
 
 {% data reusables.enterprise-accounts.access-enterprise %}

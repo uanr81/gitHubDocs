@@ -17,3 +17,7 @@ children:
   - /backup-service-settings-reference
   - /understanding-the-snapshot-file-structure
 ---
+
+<!-- English Revision: 7983b5623e20b64feffed28af03a318d7a3fa75a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

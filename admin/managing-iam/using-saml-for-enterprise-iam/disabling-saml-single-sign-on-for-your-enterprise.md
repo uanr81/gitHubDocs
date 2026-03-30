@@ -11,6 +11,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 76ec12b40cd8f6edc3c20cc3f241bb99ed9a9683 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About disabled SAML SSO for your enterprise
 
 After you disable SAML SSO for your enterprise, the following effects apply:

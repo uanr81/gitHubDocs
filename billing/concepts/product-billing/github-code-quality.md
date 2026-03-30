@@ -10,6 +10,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: 041a52ca5f3a79d23ee87b7634d309957cd0b3a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data variables.product.prodname_code_quality %} is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

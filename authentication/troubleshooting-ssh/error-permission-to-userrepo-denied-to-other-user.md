@@ -14,4 +14,8 @@ shortTitle: Permission denied other-user
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 0c2c475b7d7a94f7d70f3ddda436c772972028c2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 To fix this, the owner of the repository (`user`) needs to add your account (`other-user`) as a collaborator on the repository or to a team that has write access to the repository.

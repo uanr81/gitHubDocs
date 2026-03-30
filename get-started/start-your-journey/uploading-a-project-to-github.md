@@ -13,6 +13,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: ddd9b06d48c908cccc9d023831154c50a9192a64 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This tutorial will show you how to upload a group of files to a {% data variables.product.github %} repository.

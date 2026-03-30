@@ -14,6 +14,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: 7b8ab3fde195fd065ccb2a1c640c5da354a2c05d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.oauth_app_restrictions_default %}
 
 Even if you restrict {% data variables.product.prodname_oauth_apps %} access in your organization, users can still authorize privileged {% data variables.product.prodname_oauth_apps %} and use them to access data from the organization. For more information, see [AUTOTITLE](/apps/oauth-apps/using-oauth-apps/privileged-oauth-apps).

@@ -13,6 +13,10 @@ redirect_from:
 shortTitle: Triage your notifications
 contentType: tutorials
 ---
+
+<!-- English Revision: 5e21cf7d47abade4b9b40036642b2b9303d85012 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Starting your inbox triage
 
 Before you start triaging your inbox, consider whether you prefer to first find and respond to the most important updates or to clear your inbox of distracting updates that are easy to remove or triage.

@@ -12,6 +12,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: d04806c2f8d544dd77b19dca4240c8a9f65d7be2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The network settings for {% data variables.product.prodname_copilot %} allow you to connect to {% data variables.product.prodname_dotcom %} through an HTTP proxy and use custom certificates.
 
 ## Proxy settings for {% data variables.product.prodname_copilot_short %}

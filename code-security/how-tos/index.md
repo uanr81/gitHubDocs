@@ -17,3 +17,7 @@ children:
   - /report-and-fix-vulnerabilities
   - /view-and-interpret-data
 ---
+
+<!-- English Revision: 9262ae2c9738263eebe95b0e87baa130b4a0234a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

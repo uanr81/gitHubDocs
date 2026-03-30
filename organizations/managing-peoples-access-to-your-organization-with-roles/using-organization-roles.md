@@ -12,6 +12,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 80a7aa619df980ee97a66b2a013a843bf6abee12 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization roles
 
 You can have more granular, scalable control over the access you grant to your organization's resources using organization roles. Organization roles grant an organization member or team the ability to take specific actions or manage some settings without granting full administrative control of the organization and its repositories.

@@ -14,6 +14,10 @@ shortTitle: Configure basic settings
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: 41328c374b57a3c0d2bf2a4447ce7dc6e10a407d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 {% data reusables.desktop.mac-select-desktop-menu %}

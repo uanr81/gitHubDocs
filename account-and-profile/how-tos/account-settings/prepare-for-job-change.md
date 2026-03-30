@@ -19,6 +19,10 @@ category:
   - Change or close your account
 ---
 
+<!-- English Revision: 7ef4344ba8df5f96a64af2a87ae93649ec3e6637 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Update your personal account information
 
 1. Unverify your company email address by deleting it in your Email settings.

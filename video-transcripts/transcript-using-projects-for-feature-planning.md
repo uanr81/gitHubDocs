@@ -10,6 +10,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 4d30bdb8633922af9eb0afe18e9f3ae072c404f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 [Fast-paced, techy music plays. On a dark background, GitHub's Octocat logo fades into view. Bright neon lines swirl and branch outwards. Each line leads to something different: a button labeled "Convert to issue"; a pull request merge button marked "Ready"; a comment on a pull request, a project board, and a search field. In a green box, text: "GitHub Issues: Using Projects for feature planning." A pixelated cursor clicks: "Let's go!"]
 
 [The narrator shares her screen. She's looking at a table layout in a project on GitHub.]

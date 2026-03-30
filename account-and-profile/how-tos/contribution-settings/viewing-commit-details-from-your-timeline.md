@@ -19,6 +19,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: 7c223ea7c57a8296cb5c60dc2518c008b34b291c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## View commit details
 
 1. In the "Contribution activity" section of your profile, click the number of commits next to a specific repository.

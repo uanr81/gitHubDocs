@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: ec1537676dfe4231970002f1cb3ce6524c127127 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About matrix strategies
 
 {% data reusables.actions.jobs.about-matrix-strategy %}

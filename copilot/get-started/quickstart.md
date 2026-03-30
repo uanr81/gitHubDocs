@@ -22,6 +22,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 917c2c2032c656be4fdcb98bd790fe434e547461 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 <!-- --------------------- -->

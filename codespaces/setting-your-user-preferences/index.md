@@ -12,3 +12,7 @@ children:
   - /configuring-automatic-deletion-of-your-codespaces
   - /choosing-the-stable-or-beta-host-image
 ---
+
+<!-- English Revision: 5ba1c0aa3077ff95758413941945f7ba3cc28955 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

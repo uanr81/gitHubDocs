@@ -20,6 +20,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: eba0732e0b8cc3be3e723161edc1631add768497 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About policies for security settings in your enterprise
 
 You can enforce policies to control the security settings for organizations owned by your enterprise. By default, organization owners can manage security settings.

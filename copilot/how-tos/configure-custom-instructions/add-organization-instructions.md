@@ -15,6 +15,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: c50ec01381c65bc651c27f47e03512c1fabf9697 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-instructions-org-support %}
 
 Organization owners can add instructions for {% data variables.product.prodname_copilot_short %}, to tailor responses to specific needs and preferences across the organization. For an overview of this, and other types of custom instructions for {% data variables.product.prodname_copilot_short %}, see [AUTOTITLE](/copilot/concepts/about-customizing-github-copilot-chat-responses?tool=webui).

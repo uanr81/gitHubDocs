@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/tutorials/secure-your-organization/alerts-in-production-code
 ---
 
+<!-- English Revision: 472a3f03adee6c7bf56a1ae2858e0c5d5df120b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Application Security (AppSec) managers are often overwhelmed by a high volume of alerts, many of which may not represent real risk because the affected code never makes it to production. By associating production context with your alerts, you can filter and prioritize vulnerabilities that impact artifacts actually approved for production environments. This enables your team to focus remediation efforts on the vulnerabilities that matter most, reducing noise and improving your security posture.
 
 ## 1. Associate artifacts with production context

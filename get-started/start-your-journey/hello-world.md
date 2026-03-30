@@ -12,6 +12,10 @@ category:
 contentType: get-started
 ---
 
+<!-- English Revision: 2dd5f24613e042f9823afaba55a15e154f961103 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This tutorial teaches you {% data variables.product.github %} essentials like repositories, branches, commits, and pull requests. You'll create your own Hello World repository and learn {% data variables.product.github %}'s pull request workflow, a popular way to create and review code.

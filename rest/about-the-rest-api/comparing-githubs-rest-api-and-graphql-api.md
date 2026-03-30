@@ -17,6 +17,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: c4ad4f6c28615294eab441df04f406eabcd7da82 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.company_short %}'s APIs
 
 {% data variables.product.company_short %} provides two APIs: a REST API and a GraphQL API. You can interact with both APIs using {% data variables.product.prodname_cli %}, curl, the official Octokit libraries, and third party libraries. Occasionally, a feature may be supported on one API but not the other.

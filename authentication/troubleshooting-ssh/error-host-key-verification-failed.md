@@ -8,6 +8,10 @@ category:
   - Troubleshoot authentication issues
 ---
 
+<!-- English Revision: b0832f7a795edb17770fcfe8818c94ce13d1f9a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This error means that the server to which you're connecting presented a key that doesn't match the keys seen for this server in the past.
 
 You may see this error if the server has changed its keys unexpectedly, in which case you should be able to find an official report from a trustworthy source announcing the change. If {% data variables.product.company_short %} changes its SSH host key, this will be announced on {% data variables.product.prodname_blog %} at [github.blog](https://github.blog/).

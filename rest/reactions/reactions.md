@@ -16,6 +16,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: 76373a4ae2e43562754c491da0c1366350b11330 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reactions
 
 You can create and manage reactions to comments, issues, pull requests, and discussions on {% data variables.product.prodname_dotcom %}. When creating a reaction, the allowed values for the `content` parameter are as follows (with the corresponding emoji for reference):

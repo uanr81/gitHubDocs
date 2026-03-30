@@ -12,6 +12,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: a6cff10d819d5b68b88b54aaaf74dd3ee153948c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About snapshots
 
 A snapshot stores the state of a virtual machine (VM) at a point in time. {% data variables.product.company_short %} highly recommends taking a hypervisor level snapshot before upgrading your VM so that if an upgrade fails, you can revert your VM back to the snapshot.

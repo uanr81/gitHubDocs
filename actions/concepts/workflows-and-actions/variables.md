@@ -10,6 +10,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 57eec8ab176c8c341bb589d85c496a5e4e3971b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About
 
 Variables provide a way to store and reuse non-sensitive configuration information. You can store any configuration data such as compiler flags, usernames, or server names as variables. Variables are interpolated on the runner machine that runs your workflow. Commands that run in actions or workflow steps can create, read, and modify variables.

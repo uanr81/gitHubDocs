@@ -15,6 +15,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: d1ee961adce177934dd4beabc40f16387fb4f192 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About web browser support
 
 We design {% data variables.product.github %} with the latest web browsers in mind. We recommend that you use the latest version of one of the following browsers.

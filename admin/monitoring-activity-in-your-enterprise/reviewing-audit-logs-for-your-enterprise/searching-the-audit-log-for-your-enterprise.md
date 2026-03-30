@@ -17,6 +17,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 5722f2f34780a73bfe811d671faa00e6cd8b3f2b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About search for the enterprise audit log
 
 You can search your enterprise audit log directly from the user interface by using the **Filters** dropdown, or by typing a search query.

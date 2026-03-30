@@ -11,6 +11,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 211ecdd25b805f998b7166d799416b94ec1f0a59 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 # Overview
 
 {% data variables.copilot.copilot_chat %} is the AI-powered chat interface for {% data variables.product.prodname_copilot %}. It allows you to interact with AI models to get coding assistance, explanations, and suggestions in a conversational format.

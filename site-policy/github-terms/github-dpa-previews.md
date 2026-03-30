@@ -5,6 +5,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 247a79539285b6ffa38661dfa007ade24e8a39c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## GitHub DPA-Covered Previews
 
 The pre-release products and features listed below use data handling that is the same as when the software becomes generally available. Under [GitHub’s Pre-Release License Terms](https://gh.io/preview-terms), this software is governed by [the GitHub Data Protection Agreement](https://gh.io/dpa) as of the date listed, and the Customer is the Data Controller beginning on that date (the "DPA Coverage Date"). The software is no longer considered a Preview on the date it becomes generally available (the "GA Date").

@@ -13,6 +13,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: c322687431d48031451883de480946acb094880b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## People who consume a license
 
 A person consumes a license for {% data variables.product.prodname_enterprise %} depending on specific criteria. If a user has not yet accepted an invitation to join your enterprise, the user still consumes a license. For more information about the people in your enterprise who consume a license, see [AUTOTITLE](/billing/managing-the-plan-for-your-github-account/about-per-user-pricing).

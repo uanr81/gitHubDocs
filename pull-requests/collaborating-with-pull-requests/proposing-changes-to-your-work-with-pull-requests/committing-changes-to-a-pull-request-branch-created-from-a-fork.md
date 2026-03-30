@@ -14,6 +14,10 @@ shortTitle: Commit to PR branch from fork
 category:
   - Create pull requests
 ---
+
+<!-- English Revision: 37b282b1c1bc4ae0aef940e6bd3e1e221a2b8202 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can only make commits on pull request branches that:
 * Are opened in a repository that you have push access to and that were created from a fork of that repository
 * Are on a user-owned fork

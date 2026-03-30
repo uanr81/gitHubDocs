@@ -13,6 +13,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: c742fd549e16f8f2b50f28582fbcfcd0db165419 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows custom instructions to guide {% data variables.product.prodname_copilot %} to create detailed pull request descriptions and provide constructive code reviews.

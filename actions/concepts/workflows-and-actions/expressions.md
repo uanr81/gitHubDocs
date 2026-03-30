@@ -10,6 +10,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: d7a1fe9b6f0240167b6e5d9779090742de928425 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About expressions
 
 You can use expressions to programmatically set environment variables in workflow files and access contexts. An expression can be any combination of literal values, references to a context, or functions. You can combine literals, context references, and functions using operators. For more information about contexts, see [AUTOTITLE](/actions/learn-github-actions/contexts).

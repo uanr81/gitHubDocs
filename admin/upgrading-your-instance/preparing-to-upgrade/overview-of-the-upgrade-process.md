@@ -24,6 +24,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 1e6f0ab92e27aecbcdc6451eee0c3a5189c7ac1f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.constantly-improving %} You are responsible for upgrades to your instance. See [AUTOTITLE](/admin/overview/about-upgrades-to-new-releases).
 
 To upgrade an instance, you must:

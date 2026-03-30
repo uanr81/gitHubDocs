@@ -14,6 +14,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: ff1182b9c5dc42f4b12e80050443b39d4df43be1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.profile.access_org %}
 {% data reusables.profile.org_settings %}
 {% data reusables.organizations.oauth_app_access %}

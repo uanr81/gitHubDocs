@@ -11,6 +11,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: b92b8ca130bc25eb5c3122c907b555930f08d45c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data reusables.getting-started.what-is-markdown %} You can use Markdown syntax, along with some additional HTML tags, to format your writing on {% data variables.product.prodname_dotcom %}, in places like repository READMEs and comments on pull requests and issues. In this guide, you'll learn some advanced formatting features by creating or editing a README for your {% data variables.product.prodname_dotcom %} profile.
@@ -179,6 +183,10 @@ Markdown has many other options for formatting your content. Here, you'll add a 
 
 ```markdown
 ---
+
+<!-- English Revision: b92b8ca130bc25eb5c3122c907b555930f08d45c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 > If we pull together and commit ourselves, then we can push through anything.
 
 — Mona the Octocat

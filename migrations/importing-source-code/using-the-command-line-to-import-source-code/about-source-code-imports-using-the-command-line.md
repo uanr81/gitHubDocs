@@ -10,6 +10,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 8399f70de6c8f63a9f00281f9c53fe7a35fad872 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.importing-context %}
 
 {% ifversion fpt or ghec %}

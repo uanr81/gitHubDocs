@@ -11,3 +11,7 @@ children:
   - /applying-a-custom-security-configuration
   - /configuring-global-security-settings-for-your-organization
 ---
+
+<!-- English Revision: 5b6eff0dd6d06060c32aa980ca4da7d86572d412 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

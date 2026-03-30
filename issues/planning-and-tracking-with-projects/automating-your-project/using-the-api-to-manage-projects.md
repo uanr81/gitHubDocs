@@ -14,6 +14,10 @@ category:
   - Automate your project
 ---
 
+<!-- English Revision: b0bbac4bfc5672da5858ffed23d78fe7b4d68401 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article demonstrates how to use the GraphQL API to manage a project. For more information about how to use the API in a {% data variables.product.prodname_actions %} workflow, see [AUTOTITLE](/issues/planning-and-tracking-with-projects/automating-your-project/automating-projects-using-actions). For a full list of the available data types, see [AUTOTITLE](/graphql/reference).
 
 ## Authentication

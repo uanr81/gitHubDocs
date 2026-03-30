@@ -16,3 +16,7 @@ children:
 shortTitle: Make changes in a branch
 ---
 
+<!-- English Revision: 8d39ccac8103867d42908ed05922620cee83e8d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

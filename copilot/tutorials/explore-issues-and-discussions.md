@@ -12,6 +12,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: ee03ff00421188df382510dfd33f7eb8e55bc49e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_copilot_short %} can help you quickly gain context of lengthy discussions and issues on {% data variables.product.github %}. You can ask {% data variables.product.prodname_copilot_short %} to summarize discussions, identify key participants, and provide insights into the status of an issue or discussion.

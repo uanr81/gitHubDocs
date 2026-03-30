@@ -13,6 +13,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: d4de66d4fb15e179783dddd303281664876f5662 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 {% data reusables.actions.enterprise-github-hosted-runners %}

@@ -16,6 +16,10 @@ category:
   - Work with files
 ---
 
+<!-- English Revision: 846da93d3d44c334cf073f8b8696666be3e4dda5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Renaming a file on {% data variables.product.github %}
 
 Renaming a file also gives you the opportunity to [move the file to a new location](/repositories/working-with-files/managing-files/moving-a-file-to-a-new-location).

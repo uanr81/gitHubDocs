@@ -11,6 +11,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: 437cf80f84d3d3f95564d27a53cb7d4965ba174d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_ghe_cloud %} customers can use Azure DevOps without additional costs per user. For customers using Microsoft Entra, users can sign in with the same credentials on {% data variables.product.github %} and Azure DevOps.
 
 No additional setup is required for enterprises hosted on {% data variables.product.prodname_dotcom_the_website %}. {% data variables.product.prodname_enterprise %} users are detected automatically when they sign in to Azure DevOps. See [User and permissions management](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/faq-user-and-permissions-management?view=azure-devops#github-enterprise) in the Microsoft Learn documentation.

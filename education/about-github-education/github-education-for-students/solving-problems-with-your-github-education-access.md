@@ -20,6 +20,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: 7f08acb2b3545725db845e840c2191355f4dfea5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Why wasn't my application approved?
 
 If your application was denied, review these list of common reasons.

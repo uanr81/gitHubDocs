@@ -14,6 +14,10 @@ category:
   - Set up your project for contributions
 ---
 
+<!-- English Revision: 965bd8c1f7537ee8dd109ac44f67b3788c15e4cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About default community health files
 
 Default community health files are a set of predefined files that provide guidance and templates for maintaining a healthy and collaborative open source project. These files help you automate and standardize various aspects of your project's development and community interaction, promoting transparency, good practices, and collaboration.

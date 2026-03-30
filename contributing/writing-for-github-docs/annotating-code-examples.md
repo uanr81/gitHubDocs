@@ -11,6 +11,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/annotating-code-examples
 ---
 
+<!-- English Revision: 97c3bb61b08a393b70278fe3ba4b5dcc9df12d1d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code annotations
 
 Code annotations help explain longer code examples by describing what a code example does and why. The annotations render next to the code example in a two pane layout, so we can write longer annotations without making the code itself difficult to read. We only annotate full code examples, not snippets. Code annotations are not required for every code example and should only be used if there is a clear need for them.

@@ -16,6 +16,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: e3bf0b7b77b3672c3ed22de70284b5bcd2b8db98 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Key functionalities
 
 The billing and licensing pages on {% data variables.product.github %} contain views and options to help you understand and manage the cost of using paid products, plans, and subscriptions. Key tasks you can perform are:

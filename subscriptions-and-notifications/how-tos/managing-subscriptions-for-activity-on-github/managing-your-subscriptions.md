@@ -13,6 +13,10 @@ redirect_from:
 shortTitle: Manage your subscriptions
 contentType: how-tos
 ---
+
+<!-- English Revision: 8262fde9f917afa80cee48b1c9ad566b2098369c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 To help you understand your subscriptions and decide whether to unsubscribe, see [AUTOTITLE](/subscriptions-and-notifications/managing-subscriptions-for-activity-on-github/viewing-your-subscriptions).
 
 > [!NOTE]

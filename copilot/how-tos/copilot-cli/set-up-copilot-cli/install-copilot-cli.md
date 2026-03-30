@@ -21,6 +21,10 @@ category:
   - Configure Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: c4b7f31e777990acd72b3d0c2f0d542ecafc4534 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To find out about {% data variables.copilot.copilot_cli_short %} before you install it, see [AUTOTITLE](/copilot/concepts/agents/about-copilot-cli).
 
 ## Prerequisites

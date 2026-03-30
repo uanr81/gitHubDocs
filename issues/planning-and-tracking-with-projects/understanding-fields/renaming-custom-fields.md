@@ -12,6 +12,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: bd778e65c229851c444c3a55af052b199ee78c3f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project-settings %}
 1. Click the name of the custom field you want to rename.
 1. Under "Field name", type the new name for the field.

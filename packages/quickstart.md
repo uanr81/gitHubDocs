@@ -9,6 +9,10 @@ versions:
 shortTitle: Quickstart
 ---
 
+<!-- English Revision: 5319914dee05a9a66d808257fe3b67ce5b854023 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction

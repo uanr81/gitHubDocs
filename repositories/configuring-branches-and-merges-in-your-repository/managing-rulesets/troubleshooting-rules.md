@@ -11,6 +11,10 @@ category:
   - Manage branches and protect code
 ---
 
+<!-- English Revision: 6eefba01e27237ddd66e1eb3c4316b84abdfa3e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting rulesets
 
 If you cannot perform an action in a repository and want to know why, you can view the active rulesets targeting the branch or tag you're working with. For more information, see [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/managing-rulesets-for-a-repository#viewing-rulesets-for-a-repository).

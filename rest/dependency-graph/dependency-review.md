@@ -12,6 +12,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: 1af4e8b53a4c4240abf9629256646e1236b7fd09 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dependency review
 
 You can use the REST API to view dependency changes, and the security impact of these changes, before you add them to your environment. You can view the diff of dependencies between two commits of a repository, including vulnerability data for any version updates with known vulnerabilities. For more information about dependency review, see [AUTOTITLE](/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review).

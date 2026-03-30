@@ -18,3 +18,7 @@ children:
   - /site-policy-deprecated
 ---
 
+<!-- English Revision: d904faae025d2c7986b6982fb556cf2f8a6ce319 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

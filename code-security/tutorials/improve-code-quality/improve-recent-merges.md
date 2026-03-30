@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/code-quality/tutorials/improve-recent-merges
 ---
 
+<!-- English Revision: 622deac956773f49ae359e458425487f6795d65c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Introduction

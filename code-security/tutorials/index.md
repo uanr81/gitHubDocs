@@ -20,3 +20,7 @@ children:
   - /improve-code-quality
   - /fix-reported-vulnerabilities
 ---
+
+<!-- English Revision: 5f51bc16da54eb2934fbebcd6e5e92fb00176b30 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

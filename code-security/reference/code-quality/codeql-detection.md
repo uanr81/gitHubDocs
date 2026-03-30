@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-detection
 ---
 
+<!-- English Revision: 2394656a62a57af82f27a2ff8d0d6da88a4b5a9c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## {% data variables.product.prodname_codeql %}-powered analysis

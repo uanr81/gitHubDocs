@@ -11,6 +11,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 8ef5c75ebe218919306fbe617ab67ad72fd06ae2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About support entitlements
 
 People with support entitlements for your enterprise account can use the support portal to open, view, and comment on support tickets associated with the enterprise account.

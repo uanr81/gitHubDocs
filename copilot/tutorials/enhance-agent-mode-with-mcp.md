@@ -15,6 +15,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: 880ac2c09557ae30c7d3cc034e4ef41117e72241 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.mcp-availability-and-preview-note %}
 
 ## About {% data variables.product.prodname_copilot_short %}'s agentic capabilities and MCP

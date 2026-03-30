@@ -12,6 +12,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: 5de90bb89b9c06584ef306388d7698555e8a47ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About review requests
 
 Pull request authors and repository owners and collaborators can request a pull request review from anyone with write access to the repository. Each requested reviewer will receive a notification asking them to review the pull request.

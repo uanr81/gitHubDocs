@@ -13,6 +13,10 @@ category:
   - Troubleshooting Copilot
 ---
 
+<!-- English Revision: 16774c0933cc0296c34b9090689642b338b87a37 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the problem
 
 If you or your company uses a firewall, {% data variables.product.prodname_copilot_short %} may not function as expected. {% data variables.product.prodname_copilot_short %} interacts with a remote machine learning model and checks for updates, and a firewall may block important traffic and degrade the user experience.

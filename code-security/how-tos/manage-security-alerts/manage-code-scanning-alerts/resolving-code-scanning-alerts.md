@@ -20,6 +20,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 2fbb4277df5fb13ac94df9426965e6b19711e4c3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion copilot-chat-ghas-alerts %}
 
 ## Asking {% data variables.copilot.copilot_chat %} about {% data variables.product.prodname_code_scanning %} alerts

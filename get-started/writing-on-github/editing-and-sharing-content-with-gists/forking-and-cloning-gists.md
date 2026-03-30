@@ -14,6 +14,10 @@ category:
   - Share and reuse content
 ---
 
+<!-- English Revision: d6251132b94dde2408248a4039e589410100db8d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Forking gists
 
 Each gist indicates which forks have activity, making it easy to find interesting changes from others.

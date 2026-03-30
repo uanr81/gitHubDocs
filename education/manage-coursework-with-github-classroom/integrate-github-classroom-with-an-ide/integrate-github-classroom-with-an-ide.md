@@ -12,6 +12,10 @@ redirect_from:
 category:
   - Integrate GitHub Classroom with an IDE
 ---
+
+<!-- English Revision: 8b27e51079d8bb7d2ab22910586a742bad230ef2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About integration with an IDE
 
 {% data reusables.classroom.about-online-ides %}

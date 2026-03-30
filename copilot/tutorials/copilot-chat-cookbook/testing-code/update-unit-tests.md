@@ -13,6 +13,10 @@ octicon: beaker
 contentType: tutorials
 ---
 
+<!-- English Revision: 4aa3277acf681f3012e18d0cad2b2b319696ea4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you make changes to your code, it's important to update any tests to verify the new behavior and catch any bugs that the new code has introduced. {% data variables.copilot.copilot_chat_short %} can help you quickly update tests to match your code changes, ensuring your test suite stays in sync with your implementation.
 
 ## Example scenario

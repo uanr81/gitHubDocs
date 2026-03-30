@@ -10,6 +10,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 101873ecb60512072de675ad0af2723e6bb8ddb8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the `GITHUB_TOKEN`
 
 At the start of each workflow job, {% data variables.product.prodname_dotcom %} automatically creates a unique `GITHUB_TOKEN` secret to use in your workflow. You can use the `GITHUB_TOKEN` to authenticate in the workflow job.

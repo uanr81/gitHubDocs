@@ -13,6 +13,10 @@ shortTitle: How changed files appear
 category:
   - Work with files
 ---
+
+<!-- English Revision: 068a1ce8ce5d97bbfd0cc71a34073655935c71d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Use a _.gitattributes_ file to mark files that match a given "pattern" with the specified attributes. A _.gitattributes_ file uses the same rules for matching as _.gitignore_ files. For more information, see [PATTERN FORMAT](https://www.git-scm.com/docs/gitignore#_pattern_format) in the Git documentation.
 
 1. Unless the _.gitattributes_ file already exists, create a _.gitattributes_ file in the root of the repository.

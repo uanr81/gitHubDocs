@@ -8,6 +8,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 51a118fdd3b8934d1cb18c54220451258b00026b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Missing webhook deliveries
 
 If you are not receiving the webhook deliveries that you expect, you should identify the point at which the delivery is missing.

@@ -11,6 +11,10 @@ shortTitle: Anonymous Git read access
 category:
   - Manage access and repository policies
 ---
+
+<!-- English Revision: 1cdac0f849c2fe29ee20f2c1e599ce0083e06f1d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Repository administrators can change the anonymous Git read access setting for a specific repository if:
 * A site administrator has enabled private mode and anonymous Git read access.
 * The repository is public on the enterprise and is not a fork.

@@ -16,6 +16,10 @@ redirect_from:
 contentType: rai
 ---
 
+<!-- English Revision: ecade9869cf1a77aea274b7aa84ac21cf4968c3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--Note on the versioning above ^. This article is visible to free, pro, team users for transparency. They cannot use the feature so `fpt` is not included in the feature definition.-->
 
 ## About generating regular expressions with {% data variables.secret-scanning.copilot-secret-scanning %}

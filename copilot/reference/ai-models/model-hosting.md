@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 654403e409cb933f5379070236c6cb66aeb8ba19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_copilot %} can use a variety of AI models. This article explains how these models are hosted and served.
 
 ## OpenAI models

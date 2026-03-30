@@ -14,6 +14,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 9af46383b5428ecba6cf600e18157694c50d16fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About personalizing {% data variables.product.prodname_codespaces %}
 

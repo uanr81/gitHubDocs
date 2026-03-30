@@ -12,3 +12,7 @@ children:
   - managing-automatically-dismissed-alerts
   - enable-delegated-alert-dismissal
 ---
+
+<!-- English Revision: f2fc9a9ffac44ec78a7dc8f4fc5d9f20d5370401 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

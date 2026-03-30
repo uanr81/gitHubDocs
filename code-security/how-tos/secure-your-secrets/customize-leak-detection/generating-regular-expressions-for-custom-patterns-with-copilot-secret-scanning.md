@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/secret-scanning/copilot-secret-scanning/generating-regular-expressions-for-custom-patterns-with-copilot-secret-scanning
 ---
 
+<!-- English Revision: 0cef588bdcc5288a48c4084818e048f4125894d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Generating a regular expression for a repository with {% data variables.secret-scanning.copilot-secret-scanning %}
 
 {% data reusables.secret-scanning.copilot-secret-scanning-expression-generator-subscription-note %}

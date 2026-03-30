@@ -11,6 +11,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 83ee9974b14e9bf550134d9ec7cc80e4e56b2a48 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are custom properties?
 
 Custom properties are structured metadata fields that you can attach to repositories or organizations in {% data variables.location.product_location %}. They allow you to decorate your repositories or organizations with information such as compliance frameworks, data sensitivity, or project details.

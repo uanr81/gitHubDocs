@@ -11,6 +11,10 @@ category:
   - Learn about Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: f8fb455690a823088ffe2b5dba244b07d32aafa6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.copilot_cli_short %}'s `/research` slash command is a powerful tool for deep research and investigation. When you enter `/research` followed by details of what you want to know about, {% data variables.product.prodname_copilot_short %} activates a specialized research agent that gathers and processes information from your codebase, from relevant {% data variables.product.github %} repositories, and from the web. This built-in custom agent produces a comprehensive Markdown report with citations, along with a brief summary in the CLI. You can view the full report and save it as a gist on {% data variables.product.github %}, making it easy to share.

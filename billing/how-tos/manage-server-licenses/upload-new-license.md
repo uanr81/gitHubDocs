@@ -12,6 +12,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: b55fa606e9c458a19d2c70621fd15d8092baf701 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About license files for {% data variables.product.prodname_ghe_server %}
 
 When you purchase or download a new license for {% data variables.product.prodname_ghe_server %} you must upload the new license file to {% data variables.product.prodname_ghe_server %} to unlock your new user licenses.

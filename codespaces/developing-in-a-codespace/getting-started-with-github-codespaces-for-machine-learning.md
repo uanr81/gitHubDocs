@@ -10,6 +10,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 6fd4ef153dc95cc3e6ea5d0cb5d80ee1e9065e0f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide introduces you to machine learning with {% data variables.product.prodname_github_codespaces %}. You’ll build a simple image classifier, learn about some of the tools that come preinstalled in {% data variables.product.prodname_github_codespaces %}, and find out how to open your codespace in JupyterLab.

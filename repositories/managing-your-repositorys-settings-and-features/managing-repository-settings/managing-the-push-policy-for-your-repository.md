@@ -11,6 +11,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: cf51b930fba3f3488ee64dc9afdedc77d7350703 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the push policy
 
 > [!NOTE]

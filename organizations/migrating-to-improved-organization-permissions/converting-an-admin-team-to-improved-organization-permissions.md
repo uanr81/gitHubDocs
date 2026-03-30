@@ -14,6 +14,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 3d32f8b62c0e053ee74514d7ac3273f5c8179acf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can remove the ability for members of legacy admin teams to create repositories by creating a new team for these members, ensuring that the team has necessary access to the organization's repositories, then deleting the legacy admin team.
 
 For more information, see [AUTOTITLE](/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization).

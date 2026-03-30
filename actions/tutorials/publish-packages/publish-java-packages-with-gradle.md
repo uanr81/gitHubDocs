@@ -18,6 +18,10 @@ category:
   - Build and test code
 ---
 
+<!-- English Revision: cfcc8c584313ba3c8f4a2e24ebe6be396d3f4c6f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data reusables.actions.publishing-java-packages-intro %}

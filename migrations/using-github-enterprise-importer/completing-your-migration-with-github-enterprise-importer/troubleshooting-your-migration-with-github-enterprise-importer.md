@@ -13,6 +13,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 8fe5c79b5091102191cf6fa517a334bd6b539bc7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About troubleshooting steps for {% data variables.product.prodname_importer_proper_name %}
 
 If your migration fails or produces unexpected results, try the first steps for troubleshooting below, which commonly resolve a variety of issues. If these first steps do not resolve your issue, check for error messages in the logs for your migration. Then, locate the error message in this article and try the steps for resolution.

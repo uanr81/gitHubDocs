@@ -11,6 +11,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: f04da8c33da4533bc5060c255a098ced3941b307 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Agent skills work with {% data variables.copilot.copilot_coding_agent %}, the {% data variables.copilot.copilot_cli %} and agent mode in {% data variables.product.prodname_vscode %} Insiders. Support in the stable version of {% data variables.product.prodname_vscode_shortname %} is coming soon.
 

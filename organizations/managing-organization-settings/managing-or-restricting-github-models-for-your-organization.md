@@ -10,6 +10,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: d3dcf3fee196a1dea3254b7acfddd35daab1545d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.models-preview-note %}
 
 ## About {% data variables.product.prodname_github_models %}

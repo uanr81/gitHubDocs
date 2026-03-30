@@ -14,3 +14,7 @@ children:
   - fixing-alerts-in-security-campaign
   - review-alert-dismissal-requests
 ---
+
+<!-- English Revision: 39941b61ab43673a5715d05928f73f0519f79d80 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

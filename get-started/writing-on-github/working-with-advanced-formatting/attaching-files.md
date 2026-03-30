@@ -16,6 +16,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: ccf93064991218d8103bdf52aba49af5f5012e0a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > For public repositories, uploaded files can be accessed without authentication. In the case of private and internal repositories, only people with access to the repository can view the uploaded files.
 

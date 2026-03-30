@@ -11,3 +11,7 @@ children:
   - /about-github-classroom
   - /glossary
 ---
+
+<!-- English Revision: f9ebf3af83713118f2414ede2084f726bd624bf9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

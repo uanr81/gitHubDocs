@@ -9,6 +9,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 1b539d1883cc06cf53f8fb783760725688337e42 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Pull requests for security updates
 
 If you've enabled security updates, pull requests for security updates are triggered by a {% data variables.product.prodname_dependabot %} alert for a dependency on your default branch. {% data variables.product.prodname_dependabot %} automatically raises a pull request to update the vulnerable dependency.

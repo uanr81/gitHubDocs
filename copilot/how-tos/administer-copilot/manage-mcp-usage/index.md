@@ -9,3 +9,7 @@ children:
   - /configure-mcp-server-access
 contentType: how-tos
 ---
+
+<!-- English Revision: 1c0723ac6a56f03b74a3734e02a5894e7c3d11bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

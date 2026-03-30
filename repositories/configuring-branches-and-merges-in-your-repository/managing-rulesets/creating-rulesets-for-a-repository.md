@@ -12,6 +12,10 @@ category:
   - Manage branches and protect code
 ---
 
+<!-- English Revision: 2c82d4fa1904002981ee34991036f77d9034db74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 You can create rulesets to control how users can interact with selected branches and tags in a repository. You can control things like who can push commits to a certain branch and how the commits must be formatted, or who can delete or rename a tag. You can also prevent people from renaming repositories.

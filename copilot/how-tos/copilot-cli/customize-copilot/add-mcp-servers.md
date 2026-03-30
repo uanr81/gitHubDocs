@@ -11,6 +11,10 @@ category:
   - Author and optimize with Copilot # Copilot discovery page
 ---
 
+<!-- English Revision: 325c3507a7f6113d48ac4f98da6172cdadf9bc5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The Model Context Protocol (MCP) is an open standard that defines how applications share context with large language models (LLMs). You can connect MCP servers to {% data variables.copilot.copilot_cli %} to give {% data variables.product.prodname_copilot_short %} access to external tools, data sources, and services. For an overview of MCP, see [AUTOTITLE](/copilot/concepts/about-mcp).
 
 ## Adding an MCP server

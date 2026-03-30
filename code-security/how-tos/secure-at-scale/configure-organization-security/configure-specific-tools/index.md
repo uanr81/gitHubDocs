@@ -16,3 +16,7 @@ children:
   - /enforcing-dependency-review-across-an-organization
 ---
 
+<!-- English Revision: bb80b1929d26d6adbb5b097df23426e952d3650e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

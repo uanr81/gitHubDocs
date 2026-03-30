@@ -9,6 +9,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 33b1a62d35cb2b2462a88a4b038532850dbc6a7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organizations support several predefined roles for managing your organization members' access to resources. Assigning predefined roles is the fastest way to assign the permissions someone needs for their responsibilities.
 
 ## About predefined organization roles

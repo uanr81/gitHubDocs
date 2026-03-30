@@ -16,3 +16,7 @@ children:
   - /india-one-time-payments
 contentType: how-tos
 ---
+
+<!-- English Revision: 9ab7b33ef9dc8980cd876e3e2f47b9bad7a4b718 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

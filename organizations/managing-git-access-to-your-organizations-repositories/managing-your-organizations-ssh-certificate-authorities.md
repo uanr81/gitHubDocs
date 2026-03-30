@@ -13,6 +13,10 @@ category:
   - Manage authentication methods
 ---
 
+<!-- English Revision: c6f68a5ed0deeac08e9e68cd641adcd821728c7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can allow members to access your organization's repositories using SSH certificates you provide by adding an SSH CA to your organization. {% data reusables.organizations.can-require-ssh-cert %} For more information, see [AUTOTITLE](/organizations/managing-git-access-to-your-organizations-repositories/about-ssh-certificate-authorities).
 
 {% data reusables.organizations.ssh-ca-ghec-only %}

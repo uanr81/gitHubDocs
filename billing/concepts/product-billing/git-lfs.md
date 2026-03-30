@@ -45,6 +45,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: 5fd79f215050052a9b9d990e4ea54c91465cda43 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How use of {% data variables.large_files.product_name_short %} is measured
 
 Previously, {% data variables.large_files.product_name_short %} billing used pre-paid data packs. These have been removed and replaced with metered billing and you only pay for what you actually use.

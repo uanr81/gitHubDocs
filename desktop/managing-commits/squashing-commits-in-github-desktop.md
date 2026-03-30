@@ -13,6 +13,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: 472a315e97ebd062933129d9b8ad7ebecde65b0a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About squashing a commit
 
 Squashing allows you to combine multiple commits in your branch's history into a single commit. This can help keep your repository's history more readable and understandable.

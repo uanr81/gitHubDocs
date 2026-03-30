@@ -12,6 +12,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 8baf6cd910bc4a06caf3c0485a4486a0029e1b56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you create your Model Context Protocol (MCP) registry, you should understand the functionality and benefits of MCP management for your company. See [AUTOTITLE](/copilot/concepts/mcp-management).

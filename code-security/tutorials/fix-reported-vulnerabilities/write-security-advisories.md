@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities
 ---
 
+<!-- English Revision: 1d21c30ea368edfea0f68a78dfd3f0f3ab7cff5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.security-researcher-cannot-create-advisory %}
 
 ## About security advisories for repositories

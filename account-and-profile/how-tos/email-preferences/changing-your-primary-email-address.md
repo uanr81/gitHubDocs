@@ -18,6 +18,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: dcf4f8e9d5197511d63f72ceec36d1f3bf3497bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 >[!NOTE] This article **does not apply** to {% data variables.enterprise.prodname_managed_users %}. To change your email address as a {% data variables.enterprise.prodname_managed_user %}, contact the administrator for your company's identity provider (IdP). Your primary email address is the first one assigned to you in the IdP.

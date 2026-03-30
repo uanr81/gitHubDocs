@@ -16,6 +16,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: cb3e7e9e5f98275f995274305ec8e1b91f2fea46 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Linking to code
 
 This type of permanent link will render as a code snippet only in the repository it originated in. In other repositories, the permalink code snippet will render as a URL. This does not work in Markdown files, only in comments.

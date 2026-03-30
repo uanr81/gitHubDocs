@@ -15,6 +15,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: ac4457cdf75b7952cc546b245e66d5a881f8a25c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_copilot %} features
 
 ### Inline suggestions

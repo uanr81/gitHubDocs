@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/code-quality
 ---
 
+<!-- English Revision: 3679e8b33c394caba2c46bb758856e1540d71d05 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Overview

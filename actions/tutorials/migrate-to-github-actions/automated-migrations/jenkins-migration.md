@@ -16,6 +16,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: dd2dcc1e3442b64041c5b8264b3569a6311fbe5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from Jenkins with GitHub Actions Importer
 
 The instructions below will guide you through configuring your environment to use {% data variables.product.prodname_actions_importer %} to migrate Jenkins pipelines to {% data variables.product.prodname_actions %}.

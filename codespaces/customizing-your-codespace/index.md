@@ -11,3 +11,7 @@ children:
   - /changing-the-shell-in-a-codespace
   - /changing-the-machine-type-for-your-codespace
 ---
+
+<!-- English Revision: bb5f1dcb6d10d246483e4628a32218b5a52a3913 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

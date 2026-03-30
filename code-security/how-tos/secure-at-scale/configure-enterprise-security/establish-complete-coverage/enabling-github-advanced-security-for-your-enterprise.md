@@ -13,6 +13,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 38f7892fd04f9adfa0b5d7ceec174296734a7084 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enabling {% data variables.product.prodname_GHAS %}{% ifversion ghas-products %} products{% endif %}
 
 {% data reusables.advanced-security.ghas-helps-developers %}

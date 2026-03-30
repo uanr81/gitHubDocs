@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/security-overview/reviewing-requests-to-bypass-push-protection
 ---
 
+<!-- English Revision: 9184b47c4f2e9059e2ed0b66beb0db8feb740e18 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you can review bypass requests, delegated bypass must be enabled for your organization or repositories. See [AUTOTITLE](/code-security/how-tos/secure-your-secrets/manage-bypass-requests/enabling-delegated-bypass-for-push-protection).

@@ -17,6 +17,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 40efd42b65c5f0e6cc1d9414dee9193edd9eb100 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Depending on your configuration, {% data variables.product.prodname_code_scanning %} results may appear as check results and annotations on pull requests. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/about-code-scanning-alerts#about-alerts-in-pull-requests).
 
 ## Viewing results of the {% data variables.product.prodname_code_scanning %} check

@@ -17,3 +17,7 @@ redirect_from:
   - /github/managing-your-work-on-github/tracking-the-progress-of-your-work-with-milestones
 ---
 
+<!-- English Revision: eae8ef72dc2a9415497ef58be64fee6a19b16eaf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

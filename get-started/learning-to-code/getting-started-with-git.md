@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 8b8818b6ef9e2339557774739e81b1b90f2d194e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Have you ever wished you had a time machine for your code? Well, Git is exactly that, and so much more!
 
 If you aren't familiar with Git, it's a **version control** system that helps you keep track of changes to your code. You can save a snapshot of your project at a particular point in time, then make experimental changes without risking your work, since you can always go back to your snapshot.

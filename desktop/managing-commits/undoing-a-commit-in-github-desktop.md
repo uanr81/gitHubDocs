@@ -10,6 +10,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: 3c0ded479e6d82eb3200009cb9f3f981689bb947 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About undoing a commit
 
 If you made a mistake in your changes, you can undo a commit in {% data variables.product.prodname_desktop %}. Undoing a commit restores the changes in the commit to your working directory and resets the branch to the previous commit, so you can make further changes before committing again.

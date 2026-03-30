@@ -9,6 +9,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: a0b9b06f1e705f8ceaea43c6ab2ec31456935e69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-audit-logs %}
 
 ## Next steps

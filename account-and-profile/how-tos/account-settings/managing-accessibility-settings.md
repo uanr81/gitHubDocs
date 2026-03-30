@@ -16,6 +16,10 @@ category:
   - Configure account settings
 ---
 
+<!-- English Revision: 48e48686860793f913cb5e2615737614b7cb1e0f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] This article will help you customize your experience on the {% data variables.product.github %} website as a whole. For information on using specific {% data variables.product.github %} products with screen readers and other assistive technologies, see the [{% data variables.product.github %} Accessibility Documentation](https://accessibility.github.com/documentation).
 
 ## Managing the appearance of links

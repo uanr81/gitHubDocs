@@ -12,6 +12,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 6e5f29a6a18d6e3cc33addb02096b278defff4f3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 This basically allows you to reimplement a lot of Git functionality with the REST API - by creating raw objects directly into the database and updating branch references you could technically do just about anything that Git can do without having Git installed.

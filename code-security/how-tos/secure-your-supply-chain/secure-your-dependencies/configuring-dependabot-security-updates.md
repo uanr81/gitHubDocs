@@ -18,6 +18,10 @@ versions:
   ghes: '*'
 contentType: how-tos
 ---
+
+<!-- English Revision: 013f23bd8eb933e1f072798479ddd9eb7ddf1893 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From home page "Learn more about Dependabot".-->
 
 {% data reusables.dependabot.enterprise-enable-dependabot %}

@@ -14,6 +14,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: cce84c5cf415673098a685ed4e3701c51e74fbd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About mannequins
 
 {% data reusables.enterprise-migration-tool.about-mannequins %}

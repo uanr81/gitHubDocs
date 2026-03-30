@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 643cf1883a400d8279b18f20a3eaa0690872ced1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 When you create a codespace, a development container is automatically created on a remote virtual machine. This dev container is created from a Docker image. The image is effectively a template for Docker containers and it determines many aspects of the resulting environment provided by the codespace. For more information, see [AUTOTITLE](/codespaces/quickstart#introduction).

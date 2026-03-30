@@ -11,6 +11,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: 3a33a5421942bb274302ffa6bdebb4f7a3f41ffe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About base permissions for {% data variables.projects.projects_v2 %}
 
 You can set a project's base permission to control the level of access for all members of your organization. You can then specify individual and team permissions for each project in addition to the base permission. For more information on setting permissions for individual projects, see [AUTOTITLE](/issues/planning-and-tracking-with-projects/managing-your-project/managing-access-to-your-projects).

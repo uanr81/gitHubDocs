@@ -18,6 +18,10 @@ category:
   - Learn about authentication
 ---
 
+<!-- English Revision: 1d33e33de74f68ccd2625d34c03ff0fc228bc03d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can retrieve a list of the IP addresses for your {% data variables.product.github %} environment from the [meta](https://api.github.com/meta) API endpoint. For more information, see [AUTOTITLE](/rest/meta).
 
 > [!NOTE]

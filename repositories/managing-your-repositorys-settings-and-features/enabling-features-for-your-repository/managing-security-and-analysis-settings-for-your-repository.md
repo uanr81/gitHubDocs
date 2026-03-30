@@ -19,6 +19,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: 6c3d2e40eab3f513427eed1f3211b9bae26ccb98 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion dependabot-alerts-enterprise-enablement %}
 
 > [!NOTE]

@@ -15,6 +15,10 @@ category:
   - Track Copilot usage
 ---
 
+<!-- English Revision: ae0b598c3d656687771e7859b918064501b88549 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 After your initial rollout, the {% data variables.product.prodname_copilot_short %} usage metrics dashboard helps you monitor how usage evolves over time. By exploring adoption, feature, model, and language trends, you can see how developers are engaging with {% data variables.product.prodname_copilot_short %} and identify areas where additional enablement or communication may drive deeper value.
 
 ## Prerequisite

@@ -13,15 +13,27 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: 80ec96d214d6327a5c78652b3cc7dc4773b390f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 ## Onboarding plan prompt
 
 ```text copy
 ---
+
+<!-- English Revision: 80ec96d214d6327a5c78652b3cc7dc4773b390f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Help new team members onboard with a phased plan and suggestions for first tasks.'
 ---
+
+<!-- English Revision: 80ec96d214d6327a5c78652b3cc7dc4773b390f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 # Create My Onboarding Plan
 

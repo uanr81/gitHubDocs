@@ -16,6 +16,10 @@ contentType: how-tos
 category:
   - Install and configure your instance
 ---
+
+<!-- English Revision: 44f8eda3a41b6e0128bbe44258307778a1520a95 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About automatic license synchronization
 
 {% data reusables.enterprise-licensing.unique-user-licensing-model %}

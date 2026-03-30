@@ -15,3 +15,7 @@ children:
   - /migrating-organizations-from-githubcom-to-github-enterprise-cloud
 ---
 
+<!-- English Revision: 9c057c2523e7bbd57ec76ebe8153e1312b484f39 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

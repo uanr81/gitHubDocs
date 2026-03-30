@@ -12,6 +12,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: e536f378728a2f887dad383ec49053bfa7600c98 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Copying and pasting cells in a table
 
 You can copy the contents of one cell and paste the contents into multiple other cells in the same field.

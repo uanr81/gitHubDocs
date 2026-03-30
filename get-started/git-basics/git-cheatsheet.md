@@ -14,6 +14,10 @@ intro: This Git cheat sheet is a time saver when you forget a command or don't w
 category:
   - Work with Git
 ---
+
+<!-- English Revision: cf2bdb7fb7476b754b8e6866660013f99fbca1ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Learning all available Git commands at once can be a daunting task. You can use [Git Cheat Sheets](https://training.github.com/) for a quick reference to frequently used commands. The "Using Git" cheat sheet is available in several languages.
 
 In addition, take a look at our [Git and GitHub learning resources](/get-started/start-your-journey/git-and-github-learning-resources) page that links to guides, videos and more.

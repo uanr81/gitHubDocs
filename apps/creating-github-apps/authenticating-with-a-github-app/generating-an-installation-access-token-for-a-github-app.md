@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: d26b676ae2bf118f482505468af398e2acad65c2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About installation access tokens
 
 In order to authenticate as an app installation, you must generate an installation access token. For more information about authenticating as an app installation, see [Authenticating as a GitHub App installation](/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation).

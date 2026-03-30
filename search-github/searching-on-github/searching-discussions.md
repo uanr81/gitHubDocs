@@ -12,6 +12,10 @@ category:
   - Search for work and community content
 ---
 
+<!-- English Revision: 45005b41dee209872fde5da07f2780a6061fd745 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About searching for discussions
 
 You can search for discussions globally across all of {% data variables.product.github %}, or search for discussions within a particular organization or repository. For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).

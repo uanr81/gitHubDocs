@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/codeql-cli/codeql-cli-manual/generate-extensible-predicate-metadata
 contentType: reference
 ---
+
+<!-- English Revision: b430f2f4996332defe9fd166abcb441ffeb32e93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable GHD053 -->
 
 <!-- markdownlint-disable GHD030 -->

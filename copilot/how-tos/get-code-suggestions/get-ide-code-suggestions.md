@@ -15,6 +15,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: af41fd3c02db960c26f342b9b5e4c73d9c9f4bd2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <style>
 .button-container {
     display: flex;

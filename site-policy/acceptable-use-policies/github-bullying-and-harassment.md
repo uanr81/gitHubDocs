@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#bullying-and-harassment
 ---
 
+<!-- English Revision: 4175f54112892aae521290e818c1daebd04db94c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 We do not tolerate harassment, bullying, or abuse of any kind, whether directly or by encouraging others to take part in the prohibited conduct. This includes:
 
 * Targeted personal attacks

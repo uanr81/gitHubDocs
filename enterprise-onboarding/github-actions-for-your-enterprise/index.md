@@ -12,3 +12,7 @@ children:
   - /getting-started-with-github-actions-for-github-enterprise-cloud
 ---
 
+<!-- English Revision: a7c8bf06f17f3ec76e100a2691ab2bec94c22d17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

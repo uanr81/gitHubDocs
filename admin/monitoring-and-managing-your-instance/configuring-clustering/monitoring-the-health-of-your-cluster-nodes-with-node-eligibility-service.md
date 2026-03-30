@@ -14,6 +14,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: e91b2d3e4ff8d6d3f647b411cf454488c919d071 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_nes %}
 
 In a {% data variables.product.prodname_ghe_server %} cluster, an individual node may become unreachable by other nodes due to a hardware or software failure. After time, even if you restore the node's health, the subsequent synchronization of data can negatively impact your instance's performance.

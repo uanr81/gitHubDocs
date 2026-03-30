@@ -16,6 +16,10 @@ category:
   - Configure account settings
 ---
 
+<!-- English Revision: 1a68ffa2c79b7e7e6049624c5965e51fdce18c71 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you feel that tabbed indentation in code rendered on {% data variables.product.github %} takes up too much, or too little space, you can change this in your settings.
 
 {% data reusables.user-settings.access_settings %}

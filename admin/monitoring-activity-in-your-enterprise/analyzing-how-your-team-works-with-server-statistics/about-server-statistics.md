@@ -10,6 +10,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: a1afc50a915214e08608f14e702da49446cf63ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the benefits of {% data variables.product.prodname_server_statistics %}
 
 {% data variables.product.prodname_server_statistics %} can help you anticipate the needs of your organization, understand how your team works, and show the value you get from {% data variables.product.prodname_ghe_server %}.

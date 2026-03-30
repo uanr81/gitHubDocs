@@ -15,6 +15,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: a8f0b79b1a7527d8d788caff6e3376d6e1c12ff2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About upgrades to a {% data variables.product.prodname_ghe_server %} cluster
 
 {% data reusables.enterprise.about-upgrades %}

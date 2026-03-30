@@ -21,6 +21,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: d5c9b7906e5c44eadbe05fef2d6e43c251b0d5e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Inviting a collaborator to a personal repository
 
 You can send an invitation to collaborate in your repository directly to someone on {% data variables.product.prodname_dotcom %}{% ifversion fpt or ghec %}, or to the person's email address{% elsif ghes %}.{% endif %}.

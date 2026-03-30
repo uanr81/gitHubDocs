@@ -27,3 +27,7 @@ children:
   - /disabling-your-github-sponsors-account
   - /unpublishing-your-github-sponsors-profile
 ---
+
+<!-- English Revision: 0f6e303e498806b03af6dfc6c572e7089bd22453 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

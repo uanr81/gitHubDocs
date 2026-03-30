@@ -15,6 +15,10 @@ shortTitle: Recover an account with 2FA
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 7a501bac345a000f347f34a4c3e95592d419c9a7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion fpt or ghec %}
 
 > [!WARNING]

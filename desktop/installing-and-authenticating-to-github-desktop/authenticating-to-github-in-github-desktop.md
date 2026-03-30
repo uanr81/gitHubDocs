@@ -15,6 +15,10 @@ versions:
 category:
   - Set up GitHub Desktop
 ---
+
+<!-- English Revision: 8aee9e978b0c24526a6c3ed2528b9678ff4307e6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About authentication
 
 To keep your account secure, you must authenticate before you can use {% data variables.product.prodname_desktop %} to access resources on {% data variables.product.github %}.

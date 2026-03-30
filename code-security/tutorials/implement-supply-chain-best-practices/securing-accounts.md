@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/supply-chain-security/end-to-end-supply-chain/securing-accounts
 contentType: tutorials
 ---
+
+<!-- English Revision: 4d6d9a19ad690f2dfd1c73ac2370322fa019291b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About this guide
 
 This guide describes the highest impact changes you can make to increase account security. Each section outlines a change you can make to your processes to improve the security. The highest impact changes are listed first.

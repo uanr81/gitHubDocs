@@ -12,3 +12,7 @@ children:
   - /about-locked-repositories
   - /programmatically-importing-repositories
 ---
+
+<!-- English Revision: 49f4a15d8c8e1bdd7df692f740fac569c7307e15 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

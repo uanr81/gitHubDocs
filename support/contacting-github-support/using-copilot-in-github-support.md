@@ -10,6 +10,10 @@ versions:
 shortTitle: Using Copilot in GitHub Support
 ---
 
+<!-- English Revision: 3d7cd4678c6f25a521ed6b6443b505a35262379f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_in_support %}
 
 {% data variables.copilot.copilot_in_support %} is an AI-powered feature within the {% data variables.contact.github_support %} portal that helps you find answers to your support queries before submitting a ticket. {% data variables.copilot.copilot_in_support %} uses a large language model trained on publicly available {% data variables.product.prodname_dotcom %} documentation.

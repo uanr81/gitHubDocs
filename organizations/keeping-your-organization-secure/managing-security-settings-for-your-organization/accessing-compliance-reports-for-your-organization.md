@@ -11,6 +11,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: befd0d8d6ec2a0cd6728d91a7ec32d2cee88c4ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.company_short %}'s compliance reports
 
 You can access {% data variables.product.company_short %}'s compliance reports in your organization settings.

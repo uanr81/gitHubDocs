@@ -9,6 +9,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: c17aa4c0f3c50a544d2dca724a5b05f1fe28f49f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_autofix_short %} is an expansion of {% data variables.product.prodname_code_scanning %} that provides you with targeted recommendations to help you fix {% data variables.product.prodname_code_scanning %} alerts so you can avoid introducing new security vulnerabilities. The potential fixes are generated automatically by large language models (LLMs) using data from the codebase and from {% data variables.product.prodname_code_scanning %} analysis.
 
 ## How {% data variables.copilot.copilot_autofix_short %} works

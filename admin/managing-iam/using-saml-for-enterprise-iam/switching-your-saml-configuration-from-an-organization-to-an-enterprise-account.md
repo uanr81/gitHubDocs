@@ -15,6 +15,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 063337fef72b750fbfa50314e5638f64ca0f3027 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SAML single sign-on for enterprise accounts
 
 {% data reusables.saml.dotcom-saml-explanation %} {% data reusables.saml.about-saml-enterprise-accounts %}

@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 9a1e890f625e1cf06e68327246baeca97f8414ad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About connection of your IdP to your organization
 
 When you enable SAML SSO for your {% data variables.product.github %} organization, you connect your identity provider (IdP) to your organization. For more information, see [AUTOTITLE](/organizations/managing-saml-single-sign-on-for-your-organization/enabling-and-testing-saml-single-sign-on-for-your-organization).

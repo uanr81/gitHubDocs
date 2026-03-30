@@ -13,6 +13,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 8e464b5de448ef2e3389b54e19bb578a11c6eba5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.copilot.copilot_cli %} is a powerful terminal-native AI coding assistant that brings agentic capabilities directly to your command line. The {% data variables.copilot.copilot_cli_short %} offers deep flexibility, {% data variables.product.github %} workflow integration, and the ability to work autonomously on complex tasks while maintaining full user control.

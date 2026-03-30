@@ -14,6 +14,10 @@ category:
   - Add and clone repositories
 ---
 
+<!-- English Revision: b22e09846d46b37551253c5c5ec79c61a165b807 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > You also can use {% data variables.product.prodname_desktop %} to clone repositories that exist on {% data variables.product.prodname_dotcom %}. For more information, see [AUTOTITLE](/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop).
 

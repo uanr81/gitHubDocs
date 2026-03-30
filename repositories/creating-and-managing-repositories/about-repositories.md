@@ -19,6 +19,10 @@ category:
   - Create and set up a repository
 ---
 
+<!-- English Revision: e3a0793db9f1adc64e42e6607c636b5388b63fb8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repositories
 
 A repository is the most basic element of {% data variables.product.prodname_dotcom %}. It's a place where you can store your code, your files, and each file's revision history. Repositories can have multiple collaborators and can be either public{% ifversion ghes or ghec %}, internal,{% endif %} or private.
@@ -33,6 +37,10 @@ Before getting started with repositories, learn these important terms.
 
 Term | Definition |
 ---- | ---------- |
+
+<!-- English Revision: e3a0793db9f1adc64e42e6607c636b5388b63fb8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Branch | A parallel version of your code that is contained within the repository, but does not affect the primary or main branch.
 Clone | To download a full copy of a repository's data from {% data variables.location.product_location %}, including all versions of every file and folder.
 Fork | A new repository that shares code and visibility settings with the original "upstream" repository.

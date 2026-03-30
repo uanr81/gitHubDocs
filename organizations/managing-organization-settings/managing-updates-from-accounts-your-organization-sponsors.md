@@ -12,6 +12,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 0663790b5e60e211e0b5db92626a194ec8a52806 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The developers and organizations that your organization sponsors can send you updates about their work. You can manage the email address that receives these updates.
 
 You can also disable updates from accounts your organization sponsors. For more information, see [AUTOTITLE](/sponsors/sponsoring-open-source-contributors/managing-your-sponsorship#managing-email-updates-for-your-sponsorship).

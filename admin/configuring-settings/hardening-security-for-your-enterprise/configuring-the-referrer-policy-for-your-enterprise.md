@@ -12,6 +12,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 2dcfd509ba55c766a9068e9c198260713929db21 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the referrer policy for your enterprise
 
 The referrer policy controls the information that {% data variables.product.prodname_ghe_server %} transmits in HTTP headers when someone visits a link from {% data variables.location.product_location %} to an external site.

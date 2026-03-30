@@ -11,6 +11,10 @@ category:
   - Build with Copilot CLI 
 ---
 
+<!-- English Revision: d1aa6ea07b157c2385397521c786f9b113cda055 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About agentic code review 
 
 You can use the `/review` slash command to have {% data variables.product.prodname_copilot_short %} analyze code changes without leaving the CLI. This lets you get quick feedback on your changes prior to committing.

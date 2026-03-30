@@ -52,3 +52,7 @@ redirect_from:
   - /v3/integrations
   - /developers/apps
 ---
+
+<!-- English Revision: 63bd4c96a480ee63d59fd35e8246b416de04e936 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

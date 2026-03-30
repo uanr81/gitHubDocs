@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 42df17d53cd1ecc3dd57f38016bb9ac0d385cae6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.custom-deployment-protection-rules-beta-note %}
 
 ## About custom deployment protection rules

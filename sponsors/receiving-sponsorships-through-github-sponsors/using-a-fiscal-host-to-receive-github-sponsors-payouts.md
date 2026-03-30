@@ -8,6 +8,10 @@ shortTitle: Using a fiscal host
 contentType: how-tos
 ---
 
+<!-- English Revision: d5f701cee4c395b703ddbe20eb59f180bd314017 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About using a fiscal host to receive {% data variables.product.prodname_sponsors %} payouts
 
 When you sign up for a {% data variables.product.prodname_sponsors %} profile so that you can be sponsored, you can choose whether to receive your payments in a Stripe Connect account that you control, or via a fiscal host that you already work with.

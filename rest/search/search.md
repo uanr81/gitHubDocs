@@ -16,6 +16,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 030c33b4aa58a16e03c0e35e92e12df29b396cb8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About search
 
 You can use the REST API to search for the specific item you want to find. For example, you can find a user or a specific file in a repository. Think of it the way you think of performing a search on Google. It's designed to help you find the one result you're looking for (or maybe the few results you're looking for). Just like searching on Google, you sometimes want to see a few pages of search results so that you can find the item that best meets your needs. To satisfy that need, the {% data variables.product.github %} REST API provides **up to 1,000 results for each search**.
@@ -112,6 +116,10 @@ the following attributes:
 
 Name | Description
 -----|-----------|
+
+<!-- English Revision: 030c33b4aa58a16e03c0e35e92e12df29b396cb8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `object_url` | The URL for the resource that contains a string property matching one of the search terms.
 `object_type` | The name for the type of resource that exists at the given `object_url`.
 `property` | The name of a property of the resource that exists at `object_url`. That property is a string that matches one of the search terms. (In the JSON returned from `object_url`, the full content for the `fragment` will be found in the property with this name.)

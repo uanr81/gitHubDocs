@@ -24,3 +24,7 @@ children:
 shortTitle: Collaborate with pull requests
 ---
 
+<!-- English Revision: 9d430a206f0191037fdd18e2b4ecaad9964c9ad5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

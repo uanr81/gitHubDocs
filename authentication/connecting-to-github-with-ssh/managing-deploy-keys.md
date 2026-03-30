@@ -16,6 +16,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: a5afd50c0f6e3adeeb54a65f379d847d83a7bc7f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 You can manage SSH keys on your servers when automating deployment scripts using SSH agent forwarding, HTTPS with OAuth tokens, deploy keys, or machine users.
 

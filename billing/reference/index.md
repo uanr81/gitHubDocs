@@ -23,3 +23,7 @@ children:
   - /supported-payment-methods
 contentType: reference
 ---
+
+<!-- English Revision: d6a0bbf9bac392679a6ca44c5814cf9d37ba3e53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

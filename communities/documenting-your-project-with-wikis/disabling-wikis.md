@@ -13,6 +13,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: 5704e0549ab67bfe7354ce8f48207590a873d7bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you turn off a wiki, the content is hidden, but not erased. If you choose to re-enable wikis later, your previous pages will be restored.
 
 {% data reusables.repositories.navigate-to-repo %}

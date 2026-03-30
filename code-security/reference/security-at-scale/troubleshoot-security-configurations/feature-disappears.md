@@ -12,6 +12,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 07890e16c850285fe2b4de7eef5f378b352aea5d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the problem
 
 Security configurations only include features that have been installed by a site administrator on your {% data variables.product.prodname_ghe_server %} instance.

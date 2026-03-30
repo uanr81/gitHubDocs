@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/dependabot/working-with-dependabot/automating-dependabot-with-github-actions
 ---
 
+<!-- English Revision: ebfc11b1c9eccb104bbbcba54c3014fcfbf7e9f4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion dependabot-on-actions-opt-in %}
 
 >[!NOTE] This article explains how to automate {% data variables.product.prodname_dependabot %}-related tasks using {% data variables.product.prodname_actions %}. For more information about running {% data variables.product.prodname_dependabot_updates %} using {% data variables.product.prodname_actions %}, see [AUTOTITLE](/code-security/dependabot/working-with-dependabot/about-dependabot-on-github-actions-runners) instead.

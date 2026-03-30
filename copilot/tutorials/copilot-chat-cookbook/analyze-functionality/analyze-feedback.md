@@ -18,6 +18,10 @@ octicon: lightbulb
 contentType: tutorials
 ---
 
+<!-- English Revision: c747ae683d84429d33d964f6cbc276693f345d2d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Gathering and incorporating user feedback is crucial for product development, but it can be a challenging process. Developers and product teams often struggle to effectively analyze user feedback, prioritize it, and implement changes based on that feedback without disrupting existing workflows or introducing new issues.
 
 ## Analyzing user feedback

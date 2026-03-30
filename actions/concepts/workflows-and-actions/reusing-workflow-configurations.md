@@ -16,6 +16,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 7e32d16f2348ede71a2b1e3790df3d74483efdb4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Reusable workflows
 
 Rather than copying and pasting from one workflow to another, you can make workflows reusable. You and anyone with access to the reusable workflow can then call the reusable workflow from another workflow.

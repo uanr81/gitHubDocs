@@ -20,6 +20,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: c700fb2b8e33613ef2b0b77f7ae48301c84dce58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About visibility for {% data variables.product.prodname_github_apps %}
 
 A {% data variables.product.prodname_github_app %} can be {% ifversion fpt %}public or private{% elsif enterprise-apps-public-beta %}public, private, or internal{% endif %}.{% ifversion fpt or ghec %} If you set your {% data variables.product.prodname_github_app %} registration to public, any user on {% data variables.product.github %} can install it and authorize it. If you set your {% data variables.product.prodname_github_app %} registration to private, it can only be installed on the account that owns the app. Only members of the organization that owns it can authorize it.

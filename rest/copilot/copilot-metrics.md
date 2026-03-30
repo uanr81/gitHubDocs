@@ -13,6 +13,10 @@ category:
   - Use Copilot and AI services
 ---
 
+<!-- English Revision: fd49d113e559611cd8ca1d8c92a959d322bdea96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.copilot-metrics-closing-down %}
 
 You can use these endpoints to get a breakdown of aggregated metrics for various {% data variables.product.prodname_copilot %} features. The API includes:

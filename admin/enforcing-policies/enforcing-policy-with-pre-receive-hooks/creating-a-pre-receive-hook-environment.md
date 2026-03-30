@@ -13,6 +13,10 @@ contentType: how-tos
 category:
   - Secure and govern your enterprise
 ---
+
+<!-- English Revision: 30ce35dced5827ff668eca8e68b3d8a4139e53cc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 A pre-receive environment for {% data variables.product.prodname_ghe_server %} is a Linux [`chroot`](https://en.wikipedia.org/wiki/Chroot) environment. Because pre-receive hooks execute on every push event, they should be fast and lightweight. The environment needed for such checks will typically be minimal.
 
 {% data variables.product.prodname_ghe_server %} provides a default environment which includes these packages: `awk`, `bash`, `coreutils`, `curl`, `find`, `gnupg`, `grep`, `jq`, `sed`.

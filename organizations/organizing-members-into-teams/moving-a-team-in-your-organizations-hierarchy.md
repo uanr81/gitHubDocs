@@ -15,6 +15,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 523551e34656f57c74e778e412735e25c9d7dc0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organization owners can change the parent of any team. Team maintainers can change a team's parent if they are maintainers in both the child team and the parent team. Team maintainers without maintainer permissions in the child team can request to add a parent or child team. For more information, see [AUTOTITLE](/organizations/organizing-members-into-teams/requesting-to-add-or-change-a-parent-team) and [AUTOTITLE](/organizations/organizing-members-into-teams/requesting-to-add-a-child-team).
 
 {% data reusables.organizations.child-team-inherits-permissions %}

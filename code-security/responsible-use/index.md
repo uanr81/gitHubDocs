@@ -15,3 +15,7 @@ children:
 redirect_from:
   - /code-security/code-quality/responsible-use
 ---
+
+<!-- English Revision: 7b14ac4b5934a8e914e70af9531744df2a9e026e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

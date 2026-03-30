@@ -15,3 +15,7 @@ redirect_from:
   - /copilot/how-tos/get-code-suggestions/write-pr-descriptions
 contentType: how-tos
 ---
+
+<!-- English Revision: 0191f151a4b687d49e52d92a461e6a1b38d4cb0d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

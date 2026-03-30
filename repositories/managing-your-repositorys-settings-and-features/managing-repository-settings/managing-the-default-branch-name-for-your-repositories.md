@@ -17,6 +17,10 @@ contentType: other
 category:
   - Manage access and repository policies
 ---
+
+<!-- English Revision: e2b4979c0f27b5a8fcdb40532ef0e6e45347750c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About management of the default branch name
 
 When you create a new repository on {% data variables.product.github %}, the repository contains one branch, which is the default branch. You can change the name that {% data variables.product.github %} uses for the default branch in new repositories you create. For more information about the default branch, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches#about-the-default-branch).

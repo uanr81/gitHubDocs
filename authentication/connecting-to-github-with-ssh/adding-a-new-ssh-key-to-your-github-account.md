@@ -14,6 +14,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: 4825815b3f06027d7b606fe7909d2acd88cdefad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About addition of SSH keys to your account
 
 {% data reusables.ssh.about-ssh %} For more information, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh/about-ssh).

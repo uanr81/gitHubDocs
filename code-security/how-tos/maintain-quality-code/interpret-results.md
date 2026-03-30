@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/code-quality/how-tos/interpret-results
 ---
 
+<!-- English Revision: 88fc7e3c19f2cfea6be8b965f90800e7efec616d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Prerequisites

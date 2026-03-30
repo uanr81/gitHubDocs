@@ -7,6 +7,10 @@ redirect_from:
   - /github/site-policy/github-candidate-privacy-policy
 ---
 
+<!-- English Revision: 15c09ef9e3d5aed21815bd3961065ef40122efbf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **GitHub Global Data Privacy Notice for Candidates**
 
 Last Updated: December 2025

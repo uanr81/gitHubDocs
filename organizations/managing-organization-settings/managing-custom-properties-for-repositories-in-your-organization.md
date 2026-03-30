@@ -11,6 +11,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 32f899de62d1df7c7744e9cd8c9b0534af2cab4f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About custom properties
 
 {% data reusables.enterprise.custom-properties-intro %}{% ifversion ghec or ghes > 3.20 %} See [AUTOTITLE](/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/custom-properties).{% endif %}

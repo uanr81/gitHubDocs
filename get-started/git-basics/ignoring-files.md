@@ -16,6 +16,10 @@ versions:
 category:
   - Work with Git
 ---
+
+<!-- English Revision: fe8c33dfa961b6d20085b072aa9afd4524fab0d9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Configuring ignored files for a single repository
 
 You can create a `.gitignore` file in your repository's root directory to tell Git which files and directories to ignore when you make a commit.

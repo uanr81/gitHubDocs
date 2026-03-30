@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Scale your instance
 ---
+
+<!-- English Revision: fe9d2bf8331f62ec956e560ecde008bb019be2ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.enterprise_installation.replica-limit %}
 
 ## Creating a high availability replica

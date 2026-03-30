@@ -14,6 +14,10 @@ category:
   - Release software
 ---
 
+<!-- English Revision: 571f361c753933001f2250910e3d2da91602890e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About automatically generated release notes
 
 Automatically generated release notes provide an automated alternative to manually writing release notes for your {% data variables.product.prodname_dotcom %} releases. With automatically generated release notes, you can quickly generate an overview of the contents of a release. Automatically generated release notes include a list of merged pull requests, a list of contributors to the release, and a link to a full changelog.

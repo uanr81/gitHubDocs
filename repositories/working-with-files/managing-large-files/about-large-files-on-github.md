@@ -25,6 +25,10 @@ category:
   - Store large files with Git LFS
 ---
 
+<!-- English Revision: cdb80438d2de0e16100f9ea9cc30f8e6ee94fa59 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About size limits on {% data variables.product.github %}
 
 {% data variables.product.github %} tries to provide abundant storage for all Git repositories, although there are hard limits for file {% ifversion fpt or ghec %}and repository sizes{% else %} sizes and recommendations for repository sizes{% endif %}. {% ifversion fpt or ghec %}To ensure performance and reliability for our users, we actively monitor signals of overall repository health. Repository health is a function of various interacting factors, including size, commit frequency, contents, and structure.{% endif %}

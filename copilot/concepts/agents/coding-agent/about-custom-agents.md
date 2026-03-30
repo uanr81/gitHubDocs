@@ -9,6 +9,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 111aa7a2674c6e9cdfce584cf503f086a4ce248a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.custom_agents_short %}
 
 {% data variables.copilot.custom_agents_caps_short %} are specialized versions of the {% data variables.product.prodname_copilot_short %} agent that you can tailor to your unique workflows, coding conventions, and use cases. They act like tailored teammates that follow your standards, use the right tools, and implement team-specific practices. You define these agents once instead of repeatedly providing the same instructions and context.
@@ -34,9 +38,17 @@ This example is a basic {% data variables.copilot.agent_profile %} with name, de
 
 ```text
 ---
+
+<!-- English Revision: 111aa7a2674c6e9cdfce584cf503f086a4ce248a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: readme-creator
 description: Agent specializing in creating and improving README files
 ---
+
+<!-- English Revision: 111aa7a2674c6e9cdfce584cf503f086a4ce248a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 You are a documentation specialist focused on README files. Your scope is limited to README  files or other related documentation files only - do not modify or analyze code files.
 

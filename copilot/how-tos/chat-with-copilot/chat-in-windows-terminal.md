@@ -15,6 +15,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 43ef92e23634686e750d5833bae28450f00caf2e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 * **Access to {% data variables.product.prodname_copilot %}**. See [AUTOTITLE](/copilot/about-github-copilot/what-is-github-copilot#getting-access-to-copilot).

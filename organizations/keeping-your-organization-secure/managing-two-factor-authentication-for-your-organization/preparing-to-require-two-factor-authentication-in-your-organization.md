@@ -13,6 +13,10 @@ shortTitle: Prepare to require 2FA
 category:
   - Manage authentication methods
 ---
+
+<!-- English Revision: 1e3c1c81067b415853060e580b35a3d1ffc44a56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion fpt or ghec %}
 When requiring two-factor authentication in your organization, consider if you also want to enforce usage of only secure methods among your users (secure 2FA methods are passkeys, security keys, authenticator apps, and the GitHub mobile app).
 {% endif %}

@@ -17,6 +17,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: a77e338b7deec4bb50415a0c2e4dcbc8039192bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction

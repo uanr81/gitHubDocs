@@ -14,6 +14,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: a8189e12cf54efccb8b96a55eb07999f7043d67a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository invitations
 
 You can view and manage invitations to collaborate on a repository. The invited users (or external services on behalf of invited users) can choose to accept or decline the invitations.

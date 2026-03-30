@@ -8,6 +8,10 @@ category:
   - Track assignment progress
 ---
 
+<!-- English Revision: 91a5226efe0a11e559744b0465b2fe454367eaf0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About assignment deadlines
 
 Your teacher can set an assignment deadline for assignments on {% data variables.product.prodname_classroom %}. If your teacher makes a deadline a hard cutoff, unless you or your group have received an extension, you will lose write access to your assignment repository after the deadline passes. You can easily monitor the deadline for an assignment through the README in your assignment repository.

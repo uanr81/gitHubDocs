@@ -15,6 +15,10 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: 48c9d39ce0d5360683af5ec26ecd47232c53d6b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_app %} permissions
 
 {% data variables.product.prodname_github_apps %} are created with a set of permissions. Permissions define what resources the {% data variables.product.prodname_github_app %} can access via the API. For more information, see [AUTOTITLE](/apps/creating-github-apps/creating-github-apps/setting-permissions-for-github-apps).

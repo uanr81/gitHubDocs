@@ -18,6 +18,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 16cbd8c4ea2edb17fa36d69ba866fd2c8f6d9c61 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When {% data variables.product.prodname_dependabot %} encounters errors while updating your dependencies, you can use this reference to diagnose and fix common problems.
 
 ## How to view errors

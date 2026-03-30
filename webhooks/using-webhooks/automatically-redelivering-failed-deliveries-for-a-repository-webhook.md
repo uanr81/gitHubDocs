@@ -11,6 +11,10 @@ redirect_from:
   - /webhooks/using-webhooks/creating-a-script-to-automatically-redeliver-failed-deliveries-for-a-repository-webhook
 ---
 
+<!-- English Revision: 9329cb0086c56dca799eb7e4f38bea925e1d387e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About automatically redelivering failed deliveries
 
 This article describes how to write a script to find and redeliver failed deliveries for a repository webhook. For more information about failed deliveries, see [AUTOTITLE](/webhooks/using-webhooks/handling-failed-webhook-deliveries).

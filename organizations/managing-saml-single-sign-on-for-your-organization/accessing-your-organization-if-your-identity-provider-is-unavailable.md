@@ -12,6 +12,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: f273e6f751212b3c77b464303ddfd9aec2887c60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About recovery codes
 
 Organization owners can use one of their downloaded or saved recovery codes to bypass single sign-on. You may have saved these to a password manager. For more information about downloading recovery codes, see [AUTOTITLE](/organizations/managing-saml-single-sign-on-for-your-organization/downloading-your-organizations-saml-single-sign-on-recovery-codes).

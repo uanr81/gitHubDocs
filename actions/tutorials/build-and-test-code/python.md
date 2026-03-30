@@ -20,6 +20,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: 8b13b25a0c23e3d8dfe79bfe7fb73d8089a4a1d9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction

@@ -8,6 +8,10 @@ shortTitle: Enable Patreon sponsorships
 contentType: how-tos
 ---
 
+<!-- English Revision: 8216617c9d6178a6994113433a659f580da692fd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 * Create a Patreon account. For more information, see [Start my creator page on Patreon](https://support.patreon.com/hc/en-us/articles/115002958403-Start-my-creator-page-on-Patreon) in the Patreon documentation.

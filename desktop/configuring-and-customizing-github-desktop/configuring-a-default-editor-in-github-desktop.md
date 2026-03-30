@@ -15,6 +15,10 @@ category:
   - Configure and customize GitHub Desktop
 ---
 
+<!-- English Revision: bbfaa32d28ba9388d1575d3f5d6259c8c7c22e9d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_desktop %} provides support for a number of editors, and also allows you to select a custom editor if your preferred editor is not supported. If you installed an editor while {% data variables.product.prodname_desktop %} was open you will need to quit and reopen {% data variables.product.prodname_desktop %} in order for the editor to be detected.

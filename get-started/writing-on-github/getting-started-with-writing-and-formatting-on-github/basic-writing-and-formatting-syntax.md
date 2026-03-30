@@ -14,6 +14,10 @@ shortTitle: Basic formatting syntax
 category:
   - Write and format content
 ---
+
+<!-- English Revision: f695150c5b59cbc6533f5ea7261e190c5a020e57 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Headings
 
 To create a heading, add one to six <kbd>#</kbd> symbols before your heading text. The number of <kbd>#</kbd> you use will determine the hierarchy level and typeface size of the heading.

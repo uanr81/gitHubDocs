@@ -10,6 +10,10 @@ category:
   - Triage and organize issues
 ---
 
+<!-- English Revision: 71905419a3da3d08470a99ad4983c09d6c62b2f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the AI-powered issue intake tool
 
 The AI-powered issue intake tool helps you automate the triage process for new issues in your repository. Open source maintainers and project managers are often inundated with new issues, many of which may lack necessary information, or are not actionable. This tool leverages AI to analyze incoming issues and provide suggestions for triaging them, helping you manage your issue backlog more effectively.

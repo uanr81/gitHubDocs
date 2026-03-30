@@ -25,6 +25,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: 1421ba4abaaf7eef43f01b03696716f827728a2c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Setting your commit email address on {% data variables.product.github %}
 
 {% data reusables.files.commit-author-email-options %}

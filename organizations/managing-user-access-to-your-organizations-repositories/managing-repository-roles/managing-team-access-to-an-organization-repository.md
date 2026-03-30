@@ -16,6 +16,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 733e9750fa055e088b40110f5b83539d4eaad3f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 People with admin access to a repository can manage team access to the repository. Team maintainers can remove a team's access to a repository if the team has direct access to it. If the team's access to the repository is inherited from a parent team, maintainers can choose to reset the current permission to match the parent team's permission.
 
 > [!WARNING]

@@ -19,6 +19,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: a77981e3b8300d9336c2c9067813e76ed1898664 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Commit was made less than 24 hours ago
 
 After making a commit that meets the requirements to count as a contribution, you may need to wait for up to 24 hours to see the contribution appear on your contributions graph. For more information, see [AUTOTITLE](/account-and-profile/how-tos/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/troubleshooting-commits-on-your-timeline).

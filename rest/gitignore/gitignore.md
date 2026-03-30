@@ -16,6 +16,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 8850a916825d8ddc8260d7a9356eec83abcb7630 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About gitignore
 
 When you create a new repository on {% data variables.product.github %} via the API, you can specify a [.gitignore template](/get-started/git-basics/ignoring-files) to apply to the repository upon creation. You can use the REST API to get .gitignore templates from the {% data variables.product.github %} [.gitignore repository](https://github.com/github/gitignore).

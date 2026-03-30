@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: ec5d608853054e1bd7b302c1a5896a66ddb25e47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enforcement of SAML SSO for your organization
 
 When you enable SAML SSO, {% data variables.product.prodname_dotcom %} will prompt members who visit the organization's resources on {% data variables.product.prodname_dotcom %} to authenticate on your IdP, which links the member's personal account to an identity on the IdP. Members can still access the organization's resources before authentication with your IdP.

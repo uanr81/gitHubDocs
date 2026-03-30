@@ -11,6 +11,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 935fd1c1b905b0814ff299433c673e3c3cb4ff5a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 The metrics overview for {% data variables.product.prodname_secret_scanning %} push protection on security overview helps you understand how well you are preventing secret leaks in your organization or across organizations in your enterprise. You can view the entire dataset or filter for specific criteria, making it easy to identify repositories where you may need to take action to prevent future leaks.

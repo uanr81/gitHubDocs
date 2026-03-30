@@ -16,6 +16,10 @@ category:
   - Learn about GitHub Pages
 ---
 
+<!-- English Revision: e784479a1ab150bf06e97abcad89317f094171e8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Supported custom domains
 
 {% data reusables.pages.custom-domain-warning %}

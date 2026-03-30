@@ -12,6 +12,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: ce6da478dbb2c777c2a5813706d37e73f2a6883f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.project-settings %}
 1. Click the name of the custom field you want to delete.
 1. Click **Delete field**.

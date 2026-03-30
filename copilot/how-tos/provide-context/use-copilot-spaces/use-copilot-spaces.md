@@ -10,6 +10,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 01ce28ac5f09fd5ba57e577ca26cda8fd5bdd72d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 For information on creating {% data variables.copilot.copilot_spaces %}, see [AUTOTITLE](/copilot/how-tos/provide-context/use-copilot-spaces/create-copilot-spaces).
 
 ## Using {% data variables.copilot.copilot_spaces %} in {% data variables.product.github %}

@@ -9,6 +9,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6730629d4c8b8db8b3fdf357d55b7146982b11bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.github %} integration for Microsoft Teams lets you connect your {% data variables.product.github %} account to the {% data variables.product.github %} app in Teams. Once connected, you can subscribe to notifications, run commands, and collaborate on issues and pull requests directly within Teams.
 
 ## Connecting your {% data variables.product.github %} account to the {% data variables.product.github %} app in Teams

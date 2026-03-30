@@ -12,6 +12,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: a5b7d99ebc2a80499161cf5db331c18ff45322d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About checking out a commit
 
 Checking out a commit allows you to view your repository in a previous state without needing to create a new branch or modify an existing branch. This can be helpful when debugging since it allows you to see if a bug exists in your repository at a previous commit.

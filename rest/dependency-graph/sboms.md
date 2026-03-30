@@ -11,6 +11,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Secure code and manage vulnerabilities
 ---
+
+<!-- English Revision: efb304dadbf53fdefe74c95f7321b748133c4a0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.dependency-graph.sbom-export %}
 
 This article gives details about the REST API endpoint.

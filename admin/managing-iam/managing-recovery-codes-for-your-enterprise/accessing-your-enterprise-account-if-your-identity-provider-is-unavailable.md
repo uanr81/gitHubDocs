@@ -12,6 +12,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 61096aa42340f2eb0cd8923550b010d3510e0a2f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About recovery codes
 
 You can use a recovery code to access your enterprise account when an authentication configuration error or an issue with your identity provider (IdP) prevents you from using SSO.

@@ -9,6 +9,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 87a9030c7c4409069c51654763da3b3c7f60c381 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## How do I disable SCIM?

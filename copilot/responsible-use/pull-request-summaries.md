@@ -13,6 +13,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: 133d840f3940e380afbe586c88b5f8bb70a2ea56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_for_prs %}
 
 {% data variables.copilot.copilot_for_prs %} is an AI-powered feature that allows you to create a summary of the changes that were made in a pull request, which files they impact, and what a reviewer should focus on when they conduct their review.

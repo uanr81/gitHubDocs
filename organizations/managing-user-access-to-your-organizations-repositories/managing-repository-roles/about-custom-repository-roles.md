@@ -11,6 +11,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: a645d0b753bf3f0339a2c9f0cf23c611752a8aa2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.custom-repo-roles-ghec-only %}
 
 ## About custom repository roles

@@ -19,3 +19,7 @@ children:
   - /creating-and-working-with-codeql-packs
 ---
 
+<!-- English Revision: f6f513bee04052a4b63e7283ad57f8a78b361700 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

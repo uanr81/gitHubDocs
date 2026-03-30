@@ -15,4 +15,8 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: e05ae281857b841fae97e996fcd304b5f2f9cea2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}

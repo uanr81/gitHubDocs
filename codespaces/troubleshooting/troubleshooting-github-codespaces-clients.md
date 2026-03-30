@@ -10,6 +10,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: c90dbb92f2b2e0fcadb4c5c48f56cc9a5f952e74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% webui %}
 
 ## Troubleshooting the {% data variables.product.prodname_vscode %} web client

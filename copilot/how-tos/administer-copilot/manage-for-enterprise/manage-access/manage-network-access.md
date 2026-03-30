@@ -17,4 +17,8 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: de43588b29aae21455692c23f41c81f4aad9407d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.sku-isolation %}

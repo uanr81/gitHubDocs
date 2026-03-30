@@ -15,6 +15,10 @@ allowTitleToDifferFromFilename: true
 contentType: how-tos
 ---
 
+<!-- English Revision: 33f50cef88906e2bdaad7bc7814ce68a06fa7a77 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using a script to enable advanced setup
 
 For repositories that are not eligible for default setup, you can use a bulk configuration script to enable advanced setup across multiple repositories.

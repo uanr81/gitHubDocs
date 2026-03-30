@@ -8,6 +8,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: 2cc0e3d4c3022104c26ab79d38a0692f2ee29be1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Disabling comments
 
 You can hide existing comments and prevent new comments from being added to a gist by disabling comments for the gist. You can re-enable comments at any time. This will make existing comments visible.

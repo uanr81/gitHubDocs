@@ -21,6 +21,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: 2b2ffd5c8e6cc49be00510d81b417ed57776cfb6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_app %} modifications
 
 You can modify your {% data variables.product.prodname_github_app %} registration to change any of the settings that were selected when the app was initially registered. For more information about the settings you can select while registering a {% data variables.product.prodname_github_app %}, see [AUTOTITLE](/apps/creating-github-apps/creating-github-apps/creating-a-github-app).

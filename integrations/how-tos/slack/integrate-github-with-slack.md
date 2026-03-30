@@ -11,6 +11,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d954c7751ed2763d3b0fb6ff157c4f5bec1a6455 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.product.github %} integration for Slack
 
 The {% data variables.product.github %} integration for Slack gives you and your teams full visibility into your {% data variables.product.github %} projects directly in Slack channels. You can generate ideas, triage issues and collaborate with other teams to move projects forward, all without leaving Slack.

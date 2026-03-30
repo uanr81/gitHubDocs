@@ -14,6 +14,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 2da83554b2924e6751cc6185890219dbd055b952 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_registry %}
 
 {% data variables.product.prodname_registry %} supports a range of package managers for publishing packages. For more information, see [AUTOTITLE](/packages/learn-github-packages/introduction-to-github-packages#supported-clients-and-formats).

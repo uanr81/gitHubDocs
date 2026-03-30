@@ -19,6 +19,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: a4014197c3260c33c7c60de2d557c59b1bc56108 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Creating a self-hosted runner group for an organization

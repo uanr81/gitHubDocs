@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/codeql-cli/codeql-cli-manual/github-merge-results
 contentType: reference
 ---
+
+<!-- English Revision: 347d85f12beefa19b7a88fd805fbd79f8922a872 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable GHD053 -->
 
 <!-- markdownlint-disable GHD030 -->

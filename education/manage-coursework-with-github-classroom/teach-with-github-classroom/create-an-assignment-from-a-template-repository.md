@@ -12,6 +12,10 @@ category:
   - Create and manage assignments
 ---
 
+<!-- English Revision: e11e5bf52f951ab1dbeb5a222a4a298a7c91e228 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use a template repository on {% data variables.product.github %} as starter code for an assignment on {% data variables.product.prodname_classroom %}. Your template repository can contain boilerplate code, documentation, and other resources for your students. For more information, see [AUTOTITLE](/repositories/creating-and-managing-repositories/creating-a-template-repository).
 
 To use the template repository for your assignment, the template repository must be owned by your organization, or the visibility of the template repository must be public.

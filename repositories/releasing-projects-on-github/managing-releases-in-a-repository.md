@@ -19,6 +19,10 @@ shortTitle: Manage releases
 category:
   - Release software
 ---
+
+<!-- English Revision: 69e22f0e75064621e25b6c6627fa39c81288cdc0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About release management
 
 You can create new releases with release notes, @mentions of contributors, and links to binary files, as well as edit or delete existing releases. You can also create, modify, and delete releases by using the Releases API. For more information, see [AUTOTITLE](/rest/releases/releases) in the REST API documentation.

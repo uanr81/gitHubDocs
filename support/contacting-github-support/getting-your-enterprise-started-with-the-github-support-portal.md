@@ -9,6 +9,10 @@ redirect_from:
   - /support/contacting-github-support/getting-started-with-the-github-support-portal
 ---
 
+<!-- English Revision: 7595a1aca607fa7e3f056194545937b4e773abd2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.contact.enterprise_portal %} for enterprises
 
 {% ifversion ghec %}

@@ -8,6 +8,10 @@ allowTitleToDifferFromFilename: true
 contentType: how-tos
 ---
 
+<!-- English Revision: fc62debf4d89ef8137ac51b210d814dd65f82d9a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_actions %} is enabled for your enterprise by default. To get started using {% data variables.product.prodname_actions %} within your enterprise, you can manage the policies that control how enterprise members use {% data variables.product.prodname_actions %} and optionally add self-hosted runners to run workflows.
 
 ## Managing policies for {% data variables.product.prodname_actions %}

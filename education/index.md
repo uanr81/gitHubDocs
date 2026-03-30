@@ -38,3 +38,7 @@ children:
   - /manage-coursework-with-github-classroom
   - /guides
 ---
+
+<!-- English Revision: 55ee2d06c2dc8ad4c3b638b6eacd5f6861d2201e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

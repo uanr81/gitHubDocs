@@ -10,3 +10,7 @@ children:
   - /run-cli-programmatically
   - /automate-with-actions
 ---
+
+<!-- English Revision: 7affae6ec93d59277a45aed75aa10828b064dfb7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

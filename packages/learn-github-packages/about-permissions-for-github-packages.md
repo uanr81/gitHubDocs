@@ -9,6 +9,10 @@ versions:
 shortTitle: About permissions
 ---
 
+<!-- English Revision: 4bd6584c70fa3da7066fa5f1e6acc347c6d9c7b2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The permissions for packages can be scoped either to a user or an organization or to a repository.
 
 ## Granular permissions for user/organization-scoped packages

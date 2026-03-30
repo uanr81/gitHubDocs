@@ -14,6 +14,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: ab5b6da7eb01daa39175d1ae7c350d332ad76fe9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About temporary interaction limits
 
 Limiting interactions in your organization enables temporary interaction limits for all public repositories owned by the organization. {% data reusables.community.interaction-limits-restrictions %}

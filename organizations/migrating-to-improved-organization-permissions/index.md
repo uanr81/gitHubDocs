@@ -18,3 +18,7 @@ children:
 shortTitle: Migrate to improved permissions
 ---
 
+<!-- English Revision: 690ac5d14c91ddfb878123a7d4910973e40dc8dd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

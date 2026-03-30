@@ -18,6 +18,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: ba24d17b08cf5cce14b4e777bee0299224de0c0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 One of the biggest challenges with legacy code is helping developers understand it who aren't familiar with the languages or frameworks. With {% data variables.copilot.copilot_chat_short %}, you can explain the background you have and ask for an explanation.
 
 ## Example scenario

@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/codeql-cli/codeql-cli-manual/resolve-packs
 contentType: reference
 ---
+
+<!-- English Revision: 9eef5827df767a0dcdbe7f3f2031421b0ad950b0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable GHD053 -->
 
 <!-- markdownlint-disable GHD030 -->

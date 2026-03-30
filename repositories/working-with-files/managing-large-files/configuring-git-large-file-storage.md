@@ -14,6 +14,10 @@ shortTitle: Configure Git LFS
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: c9ec49f2f320b86c05142b634eb426a67eb9a654 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If there are existing files in your repository that you'd like to use with {% data variables.product.github %}, you need to first remove them from the repository and then add them to {% data variables.large_files.product_name_short %} locally. For more information, see [AUTOTITLE](/repositories/working-with-files/managing-large-files/moving-a-file-in-your-repository-to-git-large-file-storage).
 
 {% data reusables.large_files.resolving-upload-failures %}

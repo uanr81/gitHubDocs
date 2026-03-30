@@ -6,6 +6,10 @@ redirect_from:
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: 8a15909a0a1b6cd592732573ec35bd68a606b480 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## What is a GitHub Trademark Policy Violation?
 
 Using a company or business name, logo, or other trademark-protected materials in a manner that may mislead or confuse others with regard to its brand or business affiliation may be considered a trademark policy violation.

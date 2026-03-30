@@ -10,6 +10,10 @@ category:
   - Work with branches and pull requests
 ---
 
+<!-- English Revision: 706b380acd8c1f164baf728ba6845739edbd7a4c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Git hooks in {% data variables.product.prodname_desktop %}
 
 Git hooks are scripts that run automatically at specific points in the Git workflow, such as before or after a commit, push, or merge. They can be used to enforce code quality standards, run tests, or perform other automated tasks.

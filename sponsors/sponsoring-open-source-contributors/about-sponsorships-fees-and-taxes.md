@@ -9,6 +9,10 @@ allowTitleToDifferFromFilename: true
 contentType: concepts
 ---
 
+<!-- English Revision: 0903eaa3b04701cdee714d84c1ff615d88d806a7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsorships
 
 {% data reusables.sponsors.sponsorship-details %}

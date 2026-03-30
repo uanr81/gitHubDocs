@@ -12,6 +12,10 @@ category:
   - Secure code and manage vulnerabilities
 ---
 
+<!-- English Revision: a58c42fc6200c84db17a7d873e697a7d85ff90c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The ability to use the REST API to manage Dependabot alerts is currently in {% data variables.release-phases.public_preview %} and subject to change.
 

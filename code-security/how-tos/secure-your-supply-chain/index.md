@@ -18,3 +18,7 @@ children:
   - manage-your-dependency-security
   - establish-provenance-and-integrity
 ---
+
+<!-- English Revision: ec66a1420a7c29e6fdd21e2c251df79dcc403b3a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

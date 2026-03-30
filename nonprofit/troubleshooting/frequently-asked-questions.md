@@ -6,6 +6,10 @@ versions:
 shortTitle: Frequently asked questions
 ---
 
+<!-- English Revision: e1e47a6c4f4de0e2cb3909ad3032c127c1be4e0d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How do I convert my user account to an organization account?
 
 You will need an organization account to sign up for a GitHub for Nonprofits discount. Below is a guide to convert your account to an organization.

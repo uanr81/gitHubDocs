@@ -13,6 +13,10 @@ category:
   - Commit changes
 ---
 
+<!-- English Revision: df0e355ef36c4e6d14c6d4449b48af7578c7da93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To create commits on behalf of an organization:
 
 * You must be a member of the organization indicated in the trailer.

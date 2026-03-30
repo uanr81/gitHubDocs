@@ -15,6 +15,10 @@ versions:
 shortTitle: Gradle registry
 ---
 
+<!-- English Revision: b76c39952d74f70ac09fed77678782b91a112034 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE] The Gradle registry is not available for {% data variables.enterprise.data_residency %}.

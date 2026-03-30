@@ -10,6 +10,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: 7c838b4c63f86c8626423f89bfea4816d5863f31 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 {% ifversion ghes %}
 > * This article contains the events available in the latest version of {% data variables.product.prodname_ghe_server %}. Some of the events may not be available in previous versions.

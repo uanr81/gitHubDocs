@@ -17,6 +17,10 @@ category:
   - Set up Git
 ---
 
+<!-- English Revision: ae8a19ee35847ba55ba4faa5799ea409dae96e8c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Updating credentials from the macOS Keychain only applies to users who manually configured a {% data variables.product.pat_generic %} using the `osxkeychain` helper that is built-in to macOS.
 >

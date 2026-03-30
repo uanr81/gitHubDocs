@@ -14,6 +14,10 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: 6764eb61fe241efddd4b1a0fd76ce3397b93ce90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authentication
 
 Many REST API endpoints require authentication or return additional information if you are authenticated. Additionally, you can make more requests per hour when you are authenticated.

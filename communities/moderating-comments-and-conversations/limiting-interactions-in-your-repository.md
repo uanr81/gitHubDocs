@@ -14,6 +14,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: a0ace6073433e957da7afd6a5f1c18ddb681d3d7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About temporary interaction limits
 
 {% data reusables.community.interaction-limits-restrictions %}

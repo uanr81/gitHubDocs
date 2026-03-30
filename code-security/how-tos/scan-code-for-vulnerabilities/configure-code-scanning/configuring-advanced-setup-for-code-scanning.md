@@ -16,6 +16,10 @@ allowTitleToDifferFromFilename: true
 contentType: how-tos
 ---
 
+<!-- English Revision: 076378f099feb52c70b35445c78187999cd9dac0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning-actions %}
 
 {% data reusables.code-scanning.codeql-action-version-ghes %}

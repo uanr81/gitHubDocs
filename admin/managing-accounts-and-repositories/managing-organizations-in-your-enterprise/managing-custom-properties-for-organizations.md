@@ -11,6 +11,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: f767561b42d150ac914fb0badf237c69724cffdd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.org-custom-properties-public-preview %}
 
 ## About custom properties

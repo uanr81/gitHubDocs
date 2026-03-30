@@ -14,6 +14,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: dc31cc1e083c187d079104bae60b7807891c6d5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing your security log
 
 The security log lists all actions performed within the last 90 days.

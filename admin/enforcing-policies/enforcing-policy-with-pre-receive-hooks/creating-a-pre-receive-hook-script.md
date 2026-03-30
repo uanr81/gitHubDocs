@@ -14,6 +14,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: baec47ecb4387b7b7789d436fed9479679068b60 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise_site_admin_settings.pre-receive-hook-examples %}
 
 ## Writing a pre-receive hook script

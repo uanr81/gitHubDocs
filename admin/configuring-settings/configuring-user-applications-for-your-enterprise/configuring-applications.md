@@ -13,6 +13,10 @@ contentType: how-tos
 category:
   - Enable GitHub features for your enterprise
 ---
+
+<!-- English Revision: 4a0e7d99223f3fbc05cf979d1e9a8b69cac90038 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Adjusting image caching
 
 You can choose the amount of time that {% data variables.location.product_location %} caches avatars. When you increase the cache time, you increase the amount of time a user's avatar will take to load. Configuring the cache time with too low a value can overload {% data variables.location.product_location %} work processes.

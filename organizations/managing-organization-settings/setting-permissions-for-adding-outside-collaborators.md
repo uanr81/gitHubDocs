@@ -13,6 +13,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 2bd8e2a760e4ecf962b5c8ca26d4ed694570ab5f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-managed.repo-collaborators-note %}
 
 {% data reusables.organizations.about-outside-collaborators %} For more information, see [AUTOTITLE](/organizations/managing-user-access-to-your-organizations-repositories/managing-outside-collaborators/adding-outside-collaborators-to-repositories-in-your-organization).

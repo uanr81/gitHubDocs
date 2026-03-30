@@ -15,6 +15,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 5e09ab514427836966ac271f1239709ed5a4838d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About roles
 
 {% data reusables.organizations.about-roles %}

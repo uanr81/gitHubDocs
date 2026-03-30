@@ -9,6 +9,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: f3c04afc1159ea0a783b05e2a5c5056382edc9ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By granting the {% data variables.product.github %} app access to your Microsoft Teams workspace, you are providing necessary authorizations to your {% data variables.product.github %} account and your Teams workspace. These permissions enable the app to perform its functions and provide you with a seamless experience when using {% data variables.product.github %} in Teams.
 
 ## Teams permissions

@@ -11,6 +11,10 @@ shortTitle: Attribute sponsorships
 contentType: how-tos
 ---
 
+<!-- English Revision: 5652ccdc501eb2f1c9747b19b014cc3ec8929a23 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 1. Navigate to the organization whose sponsorships you want to attribute to another organization.
 {% data reusables.organizations.navigate-to-sponsoring %}
 1. In the sidebar, click **{% octicon "gear" aria-hidden="true" aria-label="gear" %} Settings**.

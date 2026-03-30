@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/code-scanning/managing-code-scanning-alerts/disabling-autofix-for-code-scanning
 ---
 
+<!-- English Revision: ab85e748042e35a841f26887a4a367fc53e905f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.rai.code-scanning.copilot-autofix-note %}
 
 Disabling {% data variables.copilot.copilot_autofix_short %} at any level will close all open {% data variables.copilot.copilot_autofix_short %} suggestions that were added as comments on {% data variables.product.prodname_code_scanning %} alerts in pull requests. If {% data variables.copilot.copilot_autofix_short %} is later re-enabled, suggestions will only be generated for pull requests opened after that point, or after re-running {% data variables.product.prodname_code_scanning %} security analysis on existing pull requests.

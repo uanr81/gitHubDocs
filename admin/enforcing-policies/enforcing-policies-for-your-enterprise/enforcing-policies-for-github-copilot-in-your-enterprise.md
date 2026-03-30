@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: fc2e5a15ee2014c6f3ff46dcf8cdc8e7272366ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Enterprise admins can:
 
 * Enforce {% data variables.product.prodname_copilot_short %} policies for organizations in the enterprise. See [AUTOTITLE](/copilot/managing-copilot/managing-copilot-for-your-enterprise/managing-policies-and-features-for-copilot-in-your-enterprise).

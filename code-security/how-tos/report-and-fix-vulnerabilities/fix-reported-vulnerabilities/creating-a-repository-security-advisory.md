@@ -17,6 +17,10 @@ contentType: how-tos
 shortTitle: Create repository advisory
 ---
 
+<!-- English Revision: ab26b605afaba06421cb5c4010d8a42d1cc58323 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.security-researcher-cannot-create-advisory %}
 
 ## Creating a security advisory

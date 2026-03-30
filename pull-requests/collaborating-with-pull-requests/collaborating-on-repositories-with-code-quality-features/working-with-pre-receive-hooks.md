@@ -12,6 +12,10 @@ shortTitle: Pre-receive hooks
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 7f1f1babef162e3826b20cc12d33cad6ee023430 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Pre-receive hooks run tests on code pushed to a repository to ensure contributions meet repository or organization policy. If the commit contents pass the tests, the push will be accepted into the repository. If the commit contents do not pass the tests, the push will not be accepted.
 
 If your push isn't accepted, you'll see an error message corresponding to the failed pre-receive hook.

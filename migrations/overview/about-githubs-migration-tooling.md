@@ -10,6 +10,10 @@ category:
   - Plan your migration
 ---
 
+<!-- English Revision: 36e3443f7f5a2ce024739ba80caa4b5995c2c416 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.migrations.about-migrations %}
 
 {% data variables.product.company_short %} provides a variety of different tools to support these migrations. Different tools support different migration pathways and provide different levels of migration fidelity.

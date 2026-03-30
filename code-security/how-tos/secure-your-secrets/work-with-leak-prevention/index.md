@@ -13,3 +13,7 @@ children:
   - /working-with-push-protection-from-the-command-line
   - /working-with-push-protection-in-the-github-ui
 ---
+
+<!-- English Revision: 5c870bf3126019f4754f30537a96de4678577434 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

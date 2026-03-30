@@ -12,6 +12,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 12154df3a1e36017c77540ead25cceba914faae2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide shows you how to set up an example Python project {% data reusables.codespaces.setting-up-project-intro %}

@@ -12,6 +12,10 @@ layout: inline
 category:
   - Write code for a GitHub App
 ---
+
+<!-- English Revision: 35e4ea1f6b930ff541e60e0edcd020b2c4edc76e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Introduction
 
 This tutorial demonstrates how to write code to create a {% data variables.product.prodname_github_app %} that makes an API request in response to a webhook event. Specifically, when a pull request is opened in a repository that the app was granted access to, the app will receive a pull request webhook event. Then, the app will use {% data variables.product.company_short %}'s API to add a comment to the pull request.

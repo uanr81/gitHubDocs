@@ -36,3 +36,7 @@ children:
 shortTitle: Organize members into teams
 ---
 
+<!-- English Revision: e2d767a3ead3c5a3df2114c42a1ae90f952fee2c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

@@ -12,6 +12,10 @@ category:
   - Block users and report abuse
 ---
 
+<!-- English Revision: bd38b3463d33073e289112b132c91b1c40a152bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you unblock a user, they'll be able to invite you to be a collaborator to their repositories. If they [@mention you](/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#mentioning-people-and-teams) anywhere on GitHub, you'll receive notifications.
 
 In repositories you own, the user will be able to collaborate normally.

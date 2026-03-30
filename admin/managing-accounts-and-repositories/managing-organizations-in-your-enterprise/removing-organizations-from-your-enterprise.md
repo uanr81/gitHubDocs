@@ -12,6 +12,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 4f77cf80d317ae83ca8903380de310015de56b8f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can remove an organization that is owned by your enterprise account, so the organization stands alone.
 
 ## Limitations

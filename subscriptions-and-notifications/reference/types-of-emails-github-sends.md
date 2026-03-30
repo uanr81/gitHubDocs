@@ -14,6 +14,10 @@ versions:
 shortTitle: Emails from GitHub
 contentType: reference
 ---
+
+<!-- English Revision: 03f44d2942e1ef81f80ccf0f74758cd39b57d002 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Notification emails
 
 You can choose to receive some or all of your activity notifications via email. For more information, see [AUTOTITLE](/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications). Notification emails can include:

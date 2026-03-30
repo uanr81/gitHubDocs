@@ -13,3 +13,7 @@ redirect_from:
   - /copilot/how-tos/spending
 contentType: how-tos
 ---
+
+<!-- English Revision: e10f56e59f7efd65dd79f6f19a2489a8a4d34719 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -17,6 +17,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: b715801168b3e74641b440d6536dc4867474ee62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About clustering for {% data variables.product.prodname_ghe_server %}
 
 The cluster topology for {% data variables.product.prodname_ghe_server %} provides horizontal scaling for companies with tens of thousands of developers. {% data variables.product.company_short %} recommends clustering if a single primary node would routinely experience resource exhaustion.

@@ -12,6 +12,10 @@ contentType: tutorials
 category:
   - Enable GitHub features for your enterprise
 ---
+
+<!-- English Revision: d4b8b9d27a8e351a872fb3e23a6120e68245cf31 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About the included setup actions and the runner tool cache

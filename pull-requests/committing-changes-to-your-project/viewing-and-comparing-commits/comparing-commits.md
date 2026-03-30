@@ -13,6 +13,10 @@ versions:
 category:
   - Commit changes
 ---
+
+<!-- English Revision: 22c3687f4a932d9de1587707b267925f92033c35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 To compare different versions of your repository, append `/compare` to your repository's path.
 
 We'll demonstrate the power of Compare by looking at the compare page for [a fork of the Linguist repo](https://github.com/octocat/linguist), which is at [https://github.com/octocat/linguist/compare/master...octocat:master](https://github.com/octocat/linguist/compare/master...octocat:master).

@@ -12,6 +12,10 @@ shortTitle: Develop in a codespace
 contentType: how-tos
 ---
 
+<!-- English Revision: 24a85148689f4553e5a149182f113906385d84c2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About development with {% data variables.product.prodname_github_codespaces %}
 
 You can develop code in a codespace using your choice of tool:

@@ -26,3 +26,7 @@ children:
   - /end-sponsorship
 contentType: how-tos
 ---
+
+<!-- English Revision: 4bc5f8c9936799989067b3520c9a20bf0ed34e55 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

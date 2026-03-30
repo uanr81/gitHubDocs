@@ -17,6 +17,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: 6ba9e921494196e73d30545eec23ff6feda8b710 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Repository roles for organizations
 
 You can give organization members, outside collaborators, and teams of people different levels of access to repositories owned by an organization by assigning them to roles. Choose the role that best fits each person or team's function in your project without giving people more access to the project than they need.

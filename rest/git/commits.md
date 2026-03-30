@@ -14,6 +14,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 40effbe2ded09b299a4fbe2562982b41d5e7bc2d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Git commits
 
 A Git commit is a snapshot of the hierarchy ([Git tree](/rest/git/trees)) and the contents of the files ([Git blob](/rest/git/blobs)) in a Git repository. These endpoints allow you to read and write [commit objects](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects#_git_commit_objects) to your Git database on {% data variables.product.github %}.

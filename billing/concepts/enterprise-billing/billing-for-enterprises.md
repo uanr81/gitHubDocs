@@ -22,6 +22,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: e8f5598162ef117023d372c729bb1294a5cdfb02 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_enterprise %} plan costs
 
 Each member of your enterprise uses a license (previously known as a seat). The bill for your {% data variables.product.prodname_enterprise %} plan is based on the number of licenses consumed by your enterprise.

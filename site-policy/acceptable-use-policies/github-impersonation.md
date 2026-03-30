@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#impersonation
 ---
 
+<!-- English Revision: ac586b509a120207a428260413fc9bb0b841f3d0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You may not misrepresent your identity or your association with another person or organization. This includes doing any of the following in a way that misleads or deceives others:
 
 * Copying another user's avatar or other personal profile information

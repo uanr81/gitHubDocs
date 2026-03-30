@@ -27,6 +27,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: add61492854c59bd5dd0b422f83144755b9c975b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Budgets help you track and control spending on different products. To learn more, see [AUTOTITLE](/billing/concepts/budgets-and-alerts).
 
 ## Plan your budget type and scope

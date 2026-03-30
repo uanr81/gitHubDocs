@@ -9,6 +9,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 1fb8183b0bbd6c5b1a03ee0b5cee89eb31a15b77 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can configure the following options in the "Backup Service" section of the {% data variables.enterprise.management_console %}.
 
 ## Snapshot retention

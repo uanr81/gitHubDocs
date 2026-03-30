@@ -10,6 +10,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 9b7d0ca644b45db65d8eeb4947775f6fbccf044a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_sponsors %}
 
 {% data reusables.sponsors.sponsorship-details %}

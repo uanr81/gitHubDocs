@@ -64,3 +64,7 @@ children:
   - /using-github-docs
   - /showcase-your-expertise-with-github-certifications
 ---
+
+<!-- English Revision: 3ed2a442ebb13e479e55b9f1f0118fe3bbbb303f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ versions:
   ghec: '*'
 contentType: how-tos
 ---
+
+<!-- English Revision: 8bc7fe268c9cefd887a1b84bf1fc1ece039020ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--The CodeQL CLI man pages include a link to a section in this article. If you rename this article,
 make sure that you also update the MS short link: https://aka.ms/code-scanning-docs/configuring-ghes.-->
 

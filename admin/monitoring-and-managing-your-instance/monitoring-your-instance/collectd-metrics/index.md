@@ -11,4 +11,8 @@ children:
 shortTitle: Collectd metrics
 ---
 
+<!-- English Revision: 59b3d7b827ed435f7305e9d2bc2b415186696de5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.collectd-metrics-future %}

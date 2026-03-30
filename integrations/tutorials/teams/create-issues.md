@@ -9,6 +9,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: 42ab2602b03d941f9e26ccbddedfdf7c194f11e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating issues with the {% data variables.product.github %} integration in Teams
 
 With the {% data variables.product.github %} integration in Microsoft Teams, you can create issues in any repository that you have access to directly from Teams. This enables you to quickly capture and track tasks, bugs, or feature requests as they arise during conversations in Teams. You must be signed in to your {% data variables.product.github %} account in Teams and have the necessary permissions to create issues in the target repository.

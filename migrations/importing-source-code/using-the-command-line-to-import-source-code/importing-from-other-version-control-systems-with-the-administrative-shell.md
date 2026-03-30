@@ -15,6 +15,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 44843d54847c1eaab93dee2030e6c6b3357e9b74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Importing projects from Mercurial
 
 {% data reusables.enterprise_installation.ssh-into-instance %}

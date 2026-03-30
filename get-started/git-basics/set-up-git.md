@@ -22,6 +22,10 @@ versions:
 category:
   - Set up Git
 ---
+
+<!-- English Revision: 4bc2c61d563f0ae39351cb399da39acad8b2af74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Using Git
 
 To use Git on the command line, you need to download, install, and configure Git on your computer. You can also install {% data variables.product.prodname_cli %} to use {% data variables.product.prodname_dotcom %} from the command line. For more information, see [AUTOTITLE](/github-cli/github-cli/about-github-cli).

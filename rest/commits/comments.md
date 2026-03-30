@@ -12,6 +12,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 5450f25bde18d2b17c602e471cce28872eea83d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About commit comments
 
 You can create, edit, and view commit comments using the REST API. A commit comment is a comment made on a specific commit. For more information, see [AUTOTITLE](/rest/guides/working-with-comments#commit-comments).

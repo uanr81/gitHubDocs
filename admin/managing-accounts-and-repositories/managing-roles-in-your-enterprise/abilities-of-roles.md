@@ -21,6 +21,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 844cc4658d36076a52edcfe3e4b3ce62e010f40e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About roles in an enterprise
 
 {% data variables.product.github %} offers a range of predefined and custom roles for access to enterprise settings and resources.

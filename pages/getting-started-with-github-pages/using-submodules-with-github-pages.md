@@ -14,6 +14,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: d3cfeaa522f4c56afab071e417746fd373d754bf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If the repository for your {% data variables.product.prodname_pages %} site contains submodules, their contents will automatically be pulled in when your site is built.
 
 You can only use submodules that point to public repositories, because the {% data variables.product.prodname_pages %} server cannot access private repositories.

@@ -11,6 +11,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 4424ff43df31d4487d2a4bd5819f11ab06b27207 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] {% data variables.product.prodname_openai_codex %} integration is currently in {% data variables.release-phases.public_preview %}.
 
 ## Introduction

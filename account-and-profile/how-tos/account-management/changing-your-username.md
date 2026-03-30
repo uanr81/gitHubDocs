@@ -14,6 +14,10 @@ category:
   - Change or close your account
 ---
 
+<!-- English Revision: 342f9acc7074a5fa8dd3b872b8a65fddee18b20d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before changing your username, you should be aware of potential impacts on your account and activity. For more information, see [AUTOTITLE](/account-and-profile/concepts/username-changes).

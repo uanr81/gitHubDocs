@@ -13,6 +13,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: ffc32ab5ada745ba9312e56a152f02797ffebe72 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% vscode %}
 
 The following instructions are for {% data variables.product.prodname_vscode_shortname %}. If you are using {% data variables.product.prodname_vs %}, or a JetBrains IDE, click the appropriate tab at the start of this article.

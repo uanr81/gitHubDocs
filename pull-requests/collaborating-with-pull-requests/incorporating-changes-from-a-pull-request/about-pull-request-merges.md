@@ -14,6 +14,10 @@ versions:
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 7c33b631ebc3ad272a151a38c27a2d67a7c62a85 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Merge your commits
 
 {% data reusables.pull_requests.default_merge_option %}

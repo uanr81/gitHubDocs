@@ -10,6 +10,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/using-yaml-frontmatter
 ---
 
+<!-- English Revision: dad1318b0d0e7763fb6af21e2ccea0e8edf6fe28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About YAML frontmatter
 
 YAML frontmatter is an authoring convention popularized by Jekyll that provides a way to add metadata to pages.
@@ -112,6 +116,10 @@ For more information, see [AUTOTITLE](/contributing/syntax-and-versioning-for-gi
 
 |Article type   |Maximum character length |
 ---  |  ---  |
+
+<!-- English Revision: dad1318b0d0e7763fb6af21e2ccea0e8edf6fe28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 |articles	     |     31 |
 |categories	  |27 |
 |map topics	  |30 |

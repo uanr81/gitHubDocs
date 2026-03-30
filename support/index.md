@@ -30,3 +30,7 @@ featuredLinks:
     - /support/contacting-github-support/creating-a-support-ticket
 ---
 
+<!-- English Revision: 3f6fcc0e90a00316b61747dd894364e8188d5b39 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

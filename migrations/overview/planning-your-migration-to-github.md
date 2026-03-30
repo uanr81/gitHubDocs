@@ -10,6 +10,10 @@ category:
   - Plan your migration
 ---
 
+<!-- English Revision: 8556611496d62e1bd5882064ae26654687a4b83d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrations
 
 {% data reusables.migrations.about-migrations %}
@@ -22,6 +26,10 @@ Before using this guide to plan your migration, learn these important terms.
 
 Term | Definition |
 ---- | ---------- |
+
+<!-- English Revision: 8556611496d62e1bd5882064ae26654687a4b83d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Code hosting platform | The online tool that you use to host your source code repositories and to collaborate, such as {% data variables.product.prodname_ghe_cloud %}, {% data variables.product.prodname_ghe_server %}, Bitbucket Server, and GitLab.com.
 Version control system (VCS) | The tool that you use to track and manage changes to your source code on the machine where you’re making those changes.<br><br>For example, if you’re using {% data variables.product.prodname_dotcom %} or GitLab as your code hosting platform, you’re using the Git version control system. If you’re using Azure DevOps as your code hosting platform, you could be using either Git or Team Foundation Version Control (TFVC) as the underlying version control system. It's also possible that you aren’t using a VCS at all.
 Migration origin | The place you’re migrating from. Usually, this will be a code hosting platform, but it might be your own machine or a shared network drive.
@@ -111,6 +119,10 @@ There are three approaches you can take when running a migration, which provide 
 
 Migration type | Definition | Requirements |
 -------------- | ---------- | ------------ |
+
+<!-- English Revision: 8556611496d62e1bd5882064ae26654687a4b83d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Source snapshot | Migrate the current state of your code, as it is today, but don’t include any of the revision history. | Possible for every origin and destination, even if your code isn’t currently tracked in a version control system (VCS).
 Source and history | Migrate the current state of your code and its revision history. | Possible if you've been tracking your changes in Git, or a version control system which can be converted to Git before the migration.
 Source, history, and metadata | Migrate the current state of your code and its revision history, plus your collaboration history, such as issues and pull requests, and settings. | Requires specialist tools, which are not available for all migration paths.

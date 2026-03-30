@@ -13,6 +13,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: e8798a457434a030f417a20191fd88620061eab0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.copilot.copilot_desktop_short %}
 
 {% data variables.product.prodname_copilot_short %} commit message generation is an AI-powered feature that allows you to create a commit message summary (title) and description based on the changes you've selected to commit through {% data variables.product.prodname_desktop %}.

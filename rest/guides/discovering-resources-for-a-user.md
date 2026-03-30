@@ -13,6 +13,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 669b9a8a3e7da74008b2924f758cc25f6e3a465a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 When making authenticated requests to the {% data variables.product.github %} API, applications often need to fetch the current user's repositories and organizations. In this guide, we'll explain how to reliably discover those resources.

@@ -9,6 +9,10 @@ category:
   - Plan your migration
 ---
 
+<!-- English Revision: 57025ce10e96d32362aae8dec146aa358f111fa6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About programmatic import of repositories
 
 In the following guide, you can learn how to programmatically run "source and history" migrations of Git repositories to {% data variables.product.prodname_dotcom %}. Different options are available depending on where the repository is stored.

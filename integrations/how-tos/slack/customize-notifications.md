@@ -11,6 +11,10 @@ category:
   - Use integrations
 ---
 
+<!-- English Revision: f3a5d2359c8e464006d44d99ebb8271bfdd396ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can customize your notifications by subscribing to activity that is relevant to your Slack channel, and unsubscribing from activity that is less helpful to your project.
 
 ### Notifications enabled by default

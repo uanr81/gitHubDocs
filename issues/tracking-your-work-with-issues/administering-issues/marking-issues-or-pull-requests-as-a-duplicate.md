@@ -14,6 +14,10 @@ versions:
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 111d1b2865254d044090af91cd56907dc6bc1ff7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 For a "marked as duplicate" timeline event to appear, the user who creates the duplicate reference comment must have write access to the repository where they create the comment.
 
 ## Marking duplicates

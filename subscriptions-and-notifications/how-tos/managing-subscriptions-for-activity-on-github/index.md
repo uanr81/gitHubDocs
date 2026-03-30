@@ -16,3 +16,7 @@ shortTitle: Manage subscriptions
 contentType: how-tos
 ---
 
+<!-- English Revision: ee723b1d03939a3f96a11ca4a83a45779cd18a1a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

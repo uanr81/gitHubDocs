@@ -13,3 +13,7 @@ children:
   - manage-code-scanning-alerts
   - manage-dependabot-alerts
 ---
+
+<!-- English Revision: 1852874360f62c3673b2dadd98f82b011b99d1ab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -13,6 +13,10 @@ contentType: concepts
 category:
   - Scale your instance
 ---
+
+<!-- English Revision: b36b0074125cb767071e22f1b2c8fb6bc34d68d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Multiple active replicas can provide a shorter distance to the nearest replica. For example, an organization with offices in San Francisco, New York, and London could run the primary appliance in a datacenter near New York and two replicas in datacenters near San Francisco and London. Using geolocation-aware DNS, users can be directed to the closest server available and access repository data faster. Designating the appliance near New York as the primary helps reduce the latency between the hosts, compared to the appliance near San Francisco being the primary which has a higher latency to London.
 
 The active replica proxies requests that it can't process itself to the primary instance. The replicas function as a point of presence terminating all SSL connections. Traffic between hosts is sent through an encrypted VPN connection, similar to a two-node high availability configuration without geo-replication.

@@ -11,6 +11,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: a7b068d4c2009df02ab32062a4dee9d3b2ef1d66 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the roadmap layout
 
 {% data reusables.projects.about-roadmap-layout %}

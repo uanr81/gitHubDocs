@@ -10,3 +10,7 @@ children:
   - /giving-org-access-private-registries
   - /managing-your-github-advanced-security-license-usage
 ---
+
+<!-- English Revision: cb5e969deae0bb823fee700d15f2155290eb1767 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -9,6 +9,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#gratuitously-violent-content
 ---
 
+<!-- English Revision: 62f80acfe0ea69278e20291c8489dae24384079a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 You may not use GitHub to organize, promote, encourage, threaten, or incite acts of violence. You may not post content that depicts or glorifies violence or physical harm against human beings or animals. This includes:
 

@@ -37,3 +37,7 @@ redirect_from:
   - /code-security/how-tos/scan-code-for-vulnerabilities/troubleshooting/troubleshooting-analysis-errors
   - /code-security/how-tos/scan-code-for-vulnerabilities/troubleshooting
 ---
+
+<!-- English Revision: 9428383746fb7b98499c5690d422f2751301e7e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

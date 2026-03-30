@@ -10,6 +10,10 @@ redirect_from:
   - /discussions/guides/finding-discussions-across-multiple-repositories
 ---
 
+<!-- English Revision: 7c64777a9c75687e282e715eea741dbf2f423887 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Finding discussions
 
 1. In the top-left corner of {% data variables.product.prodname_dotcom %}, select {% octicon "three-bars" aria-label="Open global navigation menu" %}, then click **{% octicon "comment-discussion" aria-hidden="true" aria-label="comment-discussion" %} Discussions**.

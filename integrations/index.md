@@ -28,3 +28,7 @@ includedCategories:
   - Build integrations
   - Troubleshoot integrations
 ---
+
+<!-- English Revision: 9dcad8ae6d0c4d7c6223d75f0805b6a379b5b45f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -19,6 +19,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 373a0cdaaf25db93042c83df37399c0d31fe87c7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.billing.enhanced-billing-platform-personal-accounts %}
 
 ## About pending plan changes

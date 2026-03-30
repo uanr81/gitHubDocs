@@ -15,6 +15,10 @@ redirect_from:
   - /code-security/secret-scanning/using-advanced-secret-scanning-and-push-protection-features/non-provider-patterns
 ---
 
+<!-- English Revision: beaf5f5bbcd3369725258cac1485e6796be890d1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling scanning for non-provider patterns
 
 {% data reusables.secret-scanning.non-provider-patterns-beta %}

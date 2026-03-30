@@ -17,6 +17,10 @@ versions:
 shortTitle: Introduction
 ---
 
+<!-- English Revision: 70646942830f9eacb8b03df12e580f614dabdbe2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About {% data variables.product.prodname_registry %}

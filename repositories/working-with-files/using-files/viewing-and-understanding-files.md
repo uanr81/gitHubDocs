@@ -18,6 +18,10 @@ category:
   - Work with files
 ---
 
+<!-- English Revision: c2cd70f9f0c916b8fd701cbebb98004f244abc62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.github %} provides tools to view raw content, trace changes to specific lines, and explore how a file’s content has evolved over time. These insights reveal how code was developed, its current purpose, and its structure, helping you contribute effectively.
 
 ## Viewing or copying the raw file content

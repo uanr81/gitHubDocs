@@ -9,6 +9,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: dc3626693dff5295a44460953c6f14555128f117 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 OpenTelemetry metrics must be enabled on the instance. For configuration instructions, see [AUTOTITLE](/admin/monitoring-and-managing-your-instance/monitoring-your-instance/opentelemetry-metrics/configuring-opentelemetry-for-your-instance).

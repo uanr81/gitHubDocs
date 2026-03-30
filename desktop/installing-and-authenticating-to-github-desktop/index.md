@@ -16,3 +16,7 @@ children:
 shortTitle: Install & authenticate
 ---
 
+<!-- English Revision: fb87d4c0f44b74b09898c5ac950c815a54080630 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

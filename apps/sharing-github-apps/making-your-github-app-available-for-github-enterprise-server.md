@@ -12,6 +12,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: da8576e4b65194a8399374643749fa2f9c3f9dca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About developing {% data variables.product.prodname_github_apps %} for {% data variables.product.prodname_ghe_server %}
 
 If you want your {% data variables.product.prodname_github_app %} to be available to organizations in a {% data variables.product.prodname_ghe_server %} instance that you are not part of, you must take the following steps.
@@ -75,6 +79,10 @@ Disadvantages:
 
 {% data variables.product.prodname_free_user %}<br>{% data variables.product.prodname_pro %}<br>{% data variables.product.prodname_team %}<br>{% data variables.product.prodname_ghe_cloud %} | {% data variables.product.prodname_ghe_server %}
 --- | ---
+
+<!-- English Revision: da8576e4b65194a8399374643749fa2f9c3f9dca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `https://api.github.com` | `https://HOSTNAME/api/v3`
 `https://api.github.com/graphql` | `https://HOSTNAME/api/v3/graphql`
 `https://github.com/login/oauth/authorize` | `https://HOSTNAME/login/oauth/authorize`

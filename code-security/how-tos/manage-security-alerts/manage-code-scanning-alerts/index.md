@@ -16,3 +16,7 @@ children:
   - enabling-delegated-alert-dismissal-for-code-scanning
   - disabling-autofix-for-code-scanning
 ---
+
+<!-- English Revision: 5a57b325471ed4a92664e91244879b8c38ebe990 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

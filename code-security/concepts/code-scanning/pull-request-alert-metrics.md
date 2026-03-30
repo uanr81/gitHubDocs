@@ -9,6 +9,10 @@ versions:
   feature: security-overview-org-codeql-pr-alerts
 ---
 
+<!-- English Revision: d8509558fd0f4810fb96d066fddb4b14b96e9123 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 The metrics overview for {% data variables.product.prodname_codeql %} pull request alerts on security overview helps you understand how well {% data variables.product.prodname_codeql %} is preventing vulnerabilities in pull requests in your organization or across organizations in your enterprise. You can view the entire dataset or filter for specific criteria, making it easy to identify repositories where you may need to take action to find and reduce security risks.

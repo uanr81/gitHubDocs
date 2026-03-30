@@ -12,6 +12,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 78754a82f60d9fda309b72d1550bac89533c7e2f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Recovery codes should not be shared or distributed. We recommend saving them with a password manager.
 
 {% data reusables.profile.access_org %}

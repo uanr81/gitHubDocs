@@ -16,6 +16,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: fc64f8b163bc4fa9e7f68e23c06176fd493924a4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About installing your own {% data variables.product.prodname_github_app %}
 
 After creating a {% data variables.product.prodname_github_app %}, you can install it based on its visibility.

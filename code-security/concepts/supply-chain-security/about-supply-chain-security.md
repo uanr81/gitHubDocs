@@ -12,6 +12,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: a861eb8b8819728ae1849a34bf6be2b03b5e556a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About supply chain security at GitHub
 
 When developing a software project, you likely use other software to build and run your application, such as open-source libraries, frameworks or other tools. These resources are collectively referred to as your “dependencies”, because your project depends on them to function properly. Your project could rely on hundreds of these dependencies, forming what is known as your "supply chain".

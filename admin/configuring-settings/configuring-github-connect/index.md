@@ -27,3 +27,7 @@ shortTitle: GitHub Connect
 contentType: how-tos
 ---
 
+<!-- English Revision: 5e001b75f39e94d3e87a6e18d4cc55b129a82eef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

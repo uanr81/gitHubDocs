@@ -15,6 +15,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: 96f31322fbe3c7640863530f64d8fff060a61464 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository imports with {% data variables.product.prodname_importer %}
 
 {% data variables.product.prodname_importer %} imports the source code and commit history of Git repositories hosted on external hosting services. For more information about the capabilities and limitations of {% data variables.product.prodname_importer %}, see [AUTOTITLE](/migrations/importing-source-code/using-github-importer/about-github-importer#capabilities-and-limitations-of-github-importer).

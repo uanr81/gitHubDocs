@@ -19,6 +19,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: c0a823271f1a779d4be4698a87f30cae7ea6f2f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Discounts for an account's plan do not apply to other subscriptions or usage-based billing.
 

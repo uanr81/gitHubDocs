@@ -12,6 +12,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: ecf2fe7f5c18832f3cb2f7c2ec38d92d3598d8e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This tutorial guide shows you how to set up an example C# (.NET) project {% data reusables.codespaces.setting-up-project-intro %}

@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/how-tos/secure-at-scale/configure-organization-security/configure-specific-tools/calculating-the-cost-savings-of-push-protection
 ---
 
+<!-- English Revision: 4ffe2c9e510257704376843f8cf05085a6282d61 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What is the cost savings calculator?
 
 You can use the {% data variables.secret-scanning.roi-calculator %} to estimate the cost avoided by preventing leaked secrets with push protection. This information can help you:

@@ -14,6 +14,10 @@ shortTitle: View progress to milestone
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: e74a57d7371b7694ab7c9b7542d34ede02e7e514 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-issue-pr %}
 1. In the upper-right corner, click **Milestones**.

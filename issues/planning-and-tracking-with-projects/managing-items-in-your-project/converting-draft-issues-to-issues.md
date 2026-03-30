@@ -11,6 +11,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: bd8601a8e079d2120af348116993b879823ea373 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Converting draft issues in table layout
 
 1. Click the {% octicon "triangle-down" aria-label="Row actions" %} on the draft issue that you want to convert.

@@ -12,6 +12,10 @@ versions:
 category:
   - Sign your commits
 ---
+
+<!-- English Revision: fd8fb8a66540d5b0099a932e53696af0df093edf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.gpg.supported-gpg-key-algorithms %}
 
 ## Generating a GPG key

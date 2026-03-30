@@ -15,3 +15,7 @@ children:
   - /managing-team-access-to-an-organization-repository
 shortTitle: Manage repository roles
 ---
+
+<!-- English Revision: 0fb6f253ce1509859c4aa18e0d453d71a3c39496 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -12,6 +12,10 @@ category:
   - Block users and report abuse
 ---
 
+<!-- English Revision: 0f7970f715f2c34127625dd78f6b1cc87306619a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 After unblocking a user from your organization, they'll be able to contribute to your organization's repositories.
 
 If you selected a specific amount of time to block the user, they will be automatically unblocked when that period of time ends. For more information, see [AUTOTITLE](/communities/maintaining-your-safety-on-github/blocking-a-user-from-your-organization).

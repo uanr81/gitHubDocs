@@ -9,6 +9,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 2fa68483953284adbc2e2386a4a1a9092af7c429 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About collaboration with maintainers using {% data variables.product.prodname_discussions %}
 

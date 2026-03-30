@@ -12,6 +12,10 @@ shortTitle: Add a license to a repo
 category:
   - Set up your project for contributions
 ---
+
+<!-- English Revision: 7083df355900f8c918489e644001a1a05bc3b829 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If you include a detectable license in your repository, people who visit your repository will see it at the top of the repository page. To read the entire license file, click the license name (for example: [github-linguist/linguist](https://github.com/github-linguist/linguist)).
 
 ![Screenshot of the main page of a repository. In the right sidebar, "MIT license," preceded by a law icon, is outlined in orange.](/assets/images/help/repository/repo-license-indicator.png)

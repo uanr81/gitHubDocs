@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#doxxing-and-invasion-of-privacy
 ---
 
+<!-- English Revision: c2e7ea4cb58477b5040416de5331a6fe97c3e13e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Don't post other people's personal information. This includes:
 
 * Personal, private email addresses

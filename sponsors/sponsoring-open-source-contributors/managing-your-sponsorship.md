@@ -10,6 +10,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3b760b320cf875ed0854b8029557fdfb04d2fcb0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing the privacy setting for your sponsorship
 
 {% data reusables.sponsors.navigate-to-sponsored-account %}

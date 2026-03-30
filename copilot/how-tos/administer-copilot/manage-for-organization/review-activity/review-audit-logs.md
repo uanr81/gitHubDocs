@@ -24,6 +24,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 136d251dd5d2ef4b862e1b5af76b04adfb9ba4fa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About audit logs for {% data variables.copilot.copilot_business_short %}
 
 You can use the audit logs for {% data variables.copilot.copilot_business_short %} to review actions taken by users in your organization{% ifversion ghec %} or enterprise{% endif %}, such as:

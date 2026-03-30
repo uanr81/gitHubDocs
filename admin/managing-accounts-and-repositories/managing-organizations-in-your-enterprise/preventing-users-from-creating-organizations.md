@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: fada6da5bf28d46b40f0c7b75a6d80b76c26e298 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.enterprise-accounts.access-enterprise %}
 {% data reusables.enterprise-accounts.policies-tab %}
 {% data reusables.enterprise-accounts.options-tab %}

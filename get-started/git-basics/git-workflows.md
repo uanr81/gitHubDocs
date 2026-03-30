@@ -15,4 +15,8 @@ versions:
 category:
   - Explore and contribute
 ---
+
+<!-- English Revision: 71b6819186bd9b2d9a0ba112125ddfdb02df148b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can adopt the {% data variables.product.prodname_dotcom %} flow method to standardize how your team functions and collaborates on {% data variables.product.prodname_dotcom %}. For more information, see [AUTOTITLE](/get-started/using-github/github-flow).

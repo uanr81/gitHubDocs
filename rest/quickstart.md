@@ -14,6 +14,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 64b5e94ae8f76992fba9ae7fe3c6feb696259f0a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This article describes how to quickly get started with the {% data variables.product.prodname_dotcom %} REST API using {% data variables.product.prodname_cli %}, `curl`, or JavaScript. For a more detailed guide, see [AUTOTITLE](/rest/guides/getting-started-with-the-rest-api).

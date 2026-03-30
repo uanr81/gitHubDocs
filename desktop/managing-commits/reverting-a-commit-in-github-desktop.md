@@ -14,6 +14,10 @@ versions:
 category:
   - Manage commits
 ---
+
+<!-- English Revision: feab36f415dcbe1c603f39371a3c477b496922b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you revert to a previous commit, the revert is also a commit. The original commit also remains in the repository's history.
 
 > [!TIP]

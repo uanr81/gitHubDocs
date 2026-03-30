@@ -10,6 +10,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: a7b96ff734702a36c2792c610ae4725aba7fb1e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.coding-agent.agent-management-intro %}
 
 ## 1. Select a repository and choose your agent

@@ -9,6 +9,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: c61136b05245406a24f743b97ee59dd78ab44969 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.github %} is a web-based app that lets you host files in repositories, collaborate on work, and track changes to files over time. Version tracking on {% data variables.product.github %} is powered by the open source software Git. Whenever you update a repository on {% data variables.product.github %}, Git tracks the changes you make.

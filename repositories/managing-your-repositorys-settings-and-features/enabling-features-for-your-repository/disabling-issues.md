@@ -13,6 +13,10 @@ versions:
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: 4a24818b5f42b8d01af1aa247917052eb055ca78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-settings %}
 1. Under "Features," deselect **Issues**.

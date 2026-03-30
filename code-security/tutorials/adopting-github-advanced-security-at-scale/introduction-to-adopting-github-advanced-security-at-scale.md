@@ -15,6 +15,10 @@ redirect_from:
 contentType: tutorials
 ---
 
+<!-- English Revision: 55de95968ef7d46c8efdd16e388b85812383c215 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About these articles
 
 {% data variables.product.prodname_GHAS %} (GHAS) products help teams build more secure code faster using integrated tooling such as secret scanning and code scanning using {% data variables.product.prodname_codeql %}. To understand the security features available through {% data variables.product.prodname_GHAS %}, see [AUTOTITLE](/get-started/learning-about-github/about-github-advanced-security).

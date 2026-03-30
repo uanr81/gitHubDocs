@@ -8,6 +8,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: 10c2d076ab6ebd134976f55207d5ad93d14dab0c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **Immutable releases** are releases where the assets and associated Git tag cannot be changed after publication. The use of this type of release increases security by blocking supply chain attacks. Attackers cannot:
 * Inject vulnerabilities or malware into current project releases.
 * Make changes to assets and tags that may break developer workflows.

@@ -20,6 +20,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: d9256e375156a145227293a443b366669cf764d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-audit-logs %}
 
 ## Further reading

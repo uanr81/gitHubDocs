@@ -9,6 +9,10 @@ category:
   - Create and manage assignments
 ---
 
+<!-- English Revision: df70920b296b0eec1ecd95f4a87b8369e3d3b5bd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About assignments in {% data variables.product.prodname_classroom %}
 
 Assignments are coursework created for students in {% data variables.product.prodname_classroom %}. You can use assignments to test and grade your students, or to help your students practice their learnings.

@@ -13,6 +13,10 @@ versions:
 category:
   - Set up GitHub Desktop
 ---
+
+<!-- English Revision: bf38d50b7563d7ab4bcf74d6858934980ed5916b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Introduction
 
 {% data reusables.desktop.about-github-desktop %}

@@ -18,6 +18,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 497a4522182e2cc4e18aafcdff39b868b7fc4a27 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Azure private networking for {% data variables.product.company_short %}-hosted runners
 
 {% data reusables.actions.azure-vnet-configuring-overview %}

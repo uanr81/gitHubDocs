@@ -13,6 +13,10 @@ versions:
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: 3e151851d41d6638d02f3f05f63b765f09d2269d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About Git configuration for {% data variables.product.prodname_desktop %}
 
 {% data variables.product.prodname_desktop %} uses your local Git configuration settings and provides the option to configure some of these settings, such as the global author information and the default branch that is used when creating a new repository.

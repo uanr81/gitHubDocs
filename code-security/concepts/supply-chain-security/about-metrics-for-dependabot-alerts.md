@@ -9,6 +9,10 @@ shortTitle: Dependabot alert metrics
 contentType: concepts
 ---
 
+<!-- English Revision: 1c27953c106f525f3463d14a6221187584b610b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Metrics for {% data variables.product.prodname_dependabot_alerts %} help you understand the security posture of your organization's dependencies and track progress in resolving vulnerabilities. You can use these metrics to prioritize remediation efforts and focus on the most critical security issues.
 
 Metrics for {% data variables.product.prodname_dependabot_alerts %} are available on your organization's security overview.

@@ -8,6 +8,10 @@ shortTitle: Quickstart
 contentType: get-started
 ---
 
+<!-- English Revision: d9dfd59ca8c0b930139d662eaacd6d2405e21a81 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Explore projects you depend on
 
 As you consider where to find open source contributors to sponsor, consider starting at https://github.com/sponsors/community.

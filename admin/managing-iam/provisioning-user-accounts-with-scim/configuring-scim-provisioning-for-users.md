@@ -20,6 +20,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 30ad7016e778540d45c6116c0eb787058d3d0179 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 {% data reusables.enterprise_user_management.about-scim-provisioning %}

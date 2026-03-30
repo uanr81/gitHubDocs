@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 5bed0faaac2cd4c7fa7a1bfb724649a86306ed2b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Procedural content helps people complete a task from start to finish while they are using {% data variables.product.prodname_dotcom %}.
 
 We create procedural articles and procedural sections within larger articles.

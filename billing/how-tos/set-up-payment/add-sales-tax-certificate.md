@@ -16,6 +16,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 65eae8ffb41609cd5366bb7e68ee57c43a410fd1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you're a {% data variables.product.github %} customer in the United States, you need to ensure that your account is set up to calculate sales tax correctly. If you're exempt from sales tax, you can upload a certificate to your account in JPEG (`.jpg`, `.jpeg`), PNG (`.png`), or PDF (`.pdf`) format.
 
 ## Adding a sales tax exemption certificate to your account

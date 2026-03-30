@@ -22,6 +22,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 28b1b48b7e3beb6e11d440f219e0ae58b1ce6f1e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_copilot_short %} usage metrics
 
 {% data variables.product.prodname_copilot_short %} usage metrics help key stakeholders and decision-makers understand how their teams are adopting and using {% data variables.product.prodname_copilot_short %}. By tracking usage patterns across the enterprise, you can measure engagement, identify opportunities to increase value, and assess how AI-assisted workflows influence pull request throughput and time to merge.

@@ -14,6 +14,10 @@ category:
   - Secure your workflows
 ---
 
+<!-- English Revision: 2423a4d9c085e981628359beb14bc6b9516cfee9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 OpenID Connect (OIDC) allows your {% data variables.product.prodname_actions %} workflows to authenticate with [JFrog](https://jfrog.com/) to download and publish artifacts without storing JFrog passwords, tokens, or API keys in {% data variables.product.company_short %}.

@@ -16,6 +16,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 48cc98e40986ee91ae864d479a702f6a50846604 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--Marketing-LINK: From /features/security/software-supply-chain page "About Dependabot security updates".-->
 
 {% data reusables.dependabot.enterprise-enable-dependabot %}

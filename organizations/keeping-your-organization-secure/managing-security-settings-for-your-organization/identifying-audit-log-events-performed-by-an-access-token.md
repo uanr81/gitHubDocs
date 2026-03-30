@@ -8,6 +8,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: a029394ab4dcd3695e51ba3d922cb99f432803e6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About token data in the audit log for an organization
 
 Your organization's audit log contains an event for each action that a user or integration performs. If the action occurred outside of {% data variables.product.prodname_dotcom %}'s web UI, the event's data will show details about how the user or integration authenticated.

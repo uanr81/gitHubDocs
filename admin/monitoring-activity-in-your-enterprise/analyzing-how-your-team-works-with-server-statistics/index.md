@@ -11,3 +11,7 @@ children:
 redirect_from:
   - /admin/monitoring-activity-in-your-enterprise/analyzing-how-your-team-works-with-server-statistics/including-data-about-github-actions-in-server-statistics
 ---
+
+<!-- English Revision: e6f53b0659c196b9ba4a447a0da8e8634b20c40c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

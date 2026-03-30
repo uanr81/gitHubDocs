@@ -20,6 +20,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 2cc3121c74ae3d42fba7e8858a0293505a49f9a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About YAML syntax for workflows

@@ -13,6 +13,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: c79eacb5078d79a9e198615b4c530f883c2d376b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.saved_replies %}
 1. Under "Saved replies," next to the saved reply you want to edit, click {% octicon "pencil" aria-label="The pencil" %}.

@@ -16,6 +16,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: ae70d066e844d104fa295587d77727e70251a8ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from Bitbucket Pipelines with GitHub Actions Importer
 
 The instructions below will guide you through configuring your environment to use {% data variables.product.prodname_actions_importer %} to migrate Bitbucket Pipelines to {% data variables.product.prodname_actions %}.

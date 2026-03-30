@@ -13,6 +13,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 60078c00ced8b0f245dd860f740614a3fac6c576 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About failover to your replica cluster
 
 If the data center for your active cluster experiences a failure and you've configured high availability, you can fail over to your replica cluster.

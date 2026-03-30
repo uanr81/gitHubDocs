@@ -15,6 +15,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: ed7657d243d7eef41d827a1c1e8445fe201d049e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About package views

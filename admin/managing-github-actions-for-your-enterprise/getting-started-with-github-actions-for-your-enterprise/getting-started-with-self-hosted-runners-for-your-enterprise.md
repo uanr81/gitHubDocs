@@ -13,6 +13,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: a2e3637848bbfdf36b27cd9f506da7e0607996b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About self-hosted runners for {% data variables.product.prodname_actions %}
 
 {% data reusables.actions.about-actions-for-enterprises %} For more information, see [AUTOTITLE](/admin/github-actions/getting-started-with-github-actions-for-your-enterprise/about-github-actions-for-enterprises).

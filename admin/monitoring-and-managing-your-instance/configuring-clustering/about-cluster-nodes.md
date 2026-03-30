@@ -15,6 +15,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 4c866c6be730009ce8c51bb108a92e0d63a8a2b4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_ghe_server %} cluster nodes
 
 Each node in a {% data variables.product.prodname_ghe_server %} cluster is a virtual machine (VM) that runs the {% data variables.product.prodname_ghe_server %} software. Before you deploy a cluster, you can review hardware requirements, required services, and design recommendations.

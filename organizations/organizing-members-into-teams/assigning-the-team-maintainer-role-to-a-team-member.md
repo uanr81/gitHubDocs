@@ -16,6 +16,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: 9de2c96ae77f13cef58bfda5d13b975599d2c200 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About team maintainers
 
 People with the team maintainer role can manage team membership and settings.

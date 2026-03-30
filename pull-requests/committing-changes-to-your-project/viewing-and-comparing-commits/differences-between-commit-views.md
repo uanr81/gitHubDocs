@@ -13,6 +13,10 @@ shortTitle: Commit views
 category:
   - Commit changes
 ---
+
+<!-- English Revision: 3831ff9894eec5bf79fd21c251031bca504e3a62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 On {% data variables.product.github %}, you can see the commit history of a repository by:
 
 * Navigating to [the commits page](https://github.com/rust-lang/rust/commits/main) of a repository by clicking the clock icon with the number of commits at the top of the main repository view.

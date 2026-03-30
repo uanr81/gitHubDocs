@@ -12,6 +12,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: f491b0123a7666c607e740d8259c50bd2db2b60f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About invitations for new users
 
 {% data reusables.enterprise_user_management.built-in-authentication-new-accounts %} {% data reusables.enterprise_user_management.unauthenticated-sign-ups %}

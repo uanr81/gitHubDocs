@@ -11,6 +11,10 @@ redirect_from:
   - /webhooks/receiving-webhooks-with-the-github-cli
   - /webhooks/testing-and-troubleshooting-webhooks/receiving-webhooks-with-the-github-cli
 ---
+
+<!-- English Revision: 2b213ea539c031b44f340643ac451d9570dbfcc1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About receiving webhooks with {% data variables.product.prodname_cli %}
 
 When you make changes to your integration code, running the code in a local environment lets you test and iterate quickly without deploying the code. You can use {% data variables.product.prodname_cli %} to forward webhooks to your local environment.

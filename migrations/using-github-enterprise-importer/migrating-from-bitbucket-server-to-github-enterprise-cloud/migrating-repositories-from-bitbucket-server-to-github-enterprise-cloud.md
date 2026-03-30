@@ -14,6 +14,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: f78a5cd3a5f623b1fdcfce4db8b6798aae787485 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository migrations with {% data variables.product.prodname_importer_proper_name %}
 
 You can migrate individual repositories or all repositories from a BitBucket Server instance using {% data variables.product.prodname_cli %}.

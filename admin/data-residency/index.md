@@ -17,3 +17,7 @@ redirect_from:
   - /early-access/admin/private-ga-of-data-residency-for-github-enterprise-cloud
   - /early-access/admin/data-residency-for-github-enterprise-cloud
 ---
+
+<!-- English Revision: 5e2c88c56368b35d5a1dc841706507f3f42988d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

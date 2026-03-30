@@ -13,3 +13,7 @@ redirect_from:
   - /code-security/code-scanning/enabling-code-scanning
 ---
 
+<!-- English Revision: 980c0cf33b1fa22eaf931486e3daac6255a583d1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

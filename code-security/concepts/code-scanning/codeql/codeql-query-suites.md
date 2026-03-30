@@ -14,6 +14,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: f87109662b521d2f485341f02e8ff2a96f8af4a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are query suites?
 
 Query suites allow you to pass multiple queries to {% data variables.product.prodname_codeql %} without having to specify the path to each query file individually. They provide a way of selecting queries based on their filename, metadata properties, or location on disk or in a {% data variables.product.prodname_codeql %} pack.

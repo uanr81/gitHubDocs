@@ -18,3 +18,7 @@ children:
 shortTitle: Manage OAuth access
 ---
 
+<!-- English Revision: 30f4f0b19d4f183f2570ba24702ec9263f8edf74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

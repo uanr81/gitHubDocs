@@ -16,6 +16,10 @@ category:
   - Connect with SSH
 ---
 
+<!-- English Revision: a78a9e0acdd73435793ffecc5c8dd9f6d1df5e7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SSH key passphrases
 
 {% data reusables.ssh.about-ssh %} For more information, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh/about-ssh).

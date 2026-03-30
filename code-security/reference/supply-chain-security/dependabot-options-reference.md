@@ -17,6 +17,10 @@ shortTitle: Dependabot options
 contentType: reference
 ---
 
+<!-- English Revision: 475bdd115c6e810f2ddead0f92a821740e80dab3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article provides reference information for the configuration options available in the `dependabot.yml` file. Use these options to customize how {% data variables.product.prodname_dependabot %} monitors package ecosystems, schedules updates, and creates pull requests. For an overview of the `dependabot.yml` file and how it works, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-the-dependabot-yml-file).
 
 All options marked with a {% octicon "shield-check" aria-label="Security updates" height="16" %} icon also change how {% data variables.product.prodname_dependabot %} creates pull requests for security updates, except where `target-branch` is used.
@@ -272,6 +276,10 @@ When `groups` is used to define rules:
 
 Parameters | Purpose |
 -------|-------------|
+
+<!-- English Revision: 475bdd115c6e810f2ddead0f92a821740e80dab3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 | `IDENTIFIER` | Define an identifier for the group to use in branch names and pull request titles. This must start and end with a letter, and can contain letters, pipes `\|`, underscores `_`, or hyphens `-`. |
 | `applies-to` | Specify which type of update the group applies to. When undefined, defaults to version updates. Supported values: `version-updates` or `security-updates`. |
 | `dependency-type` | Limit the group to a type. Supported values: `development` or `production`. |
@@ -502,6 +510,10 @@ When `open-pull-requests-limit` is defined:
 
 Package manager | YAML value      | Supported versions |
 ---------------|------------------|:------------------:|
+
+<!-- English Revision: 475bdd115c6e810f2ddead0f92a821740e80dab3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 | {% ifversion dependabot-bazel-support %} |
 | Bazel         | `bazel`          | v7, v8, v9               |
 | {% endif %} |

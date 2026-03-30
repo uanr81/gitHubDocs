@@ -6,6 +6,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 13ba13972c9304a1acdee6c0cc49bc5766460950 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_security_configurations_caps %} can be enforced, meaning repository owners cannot change the enablement status of features that are enabled or disabled by the configuration.
 
 ## Situations that break enforcement

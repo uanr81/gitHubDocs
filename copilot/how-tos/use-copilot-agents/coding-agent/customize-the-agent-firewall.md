@@ -14,6 +14,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 5428267531191c884318e0af64a9d9efeed5725b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Firewall configuration has moved to the {% data variables.copilot.copilot_coding_agent %} settings page. Previous configurations saved as Actions variables will be maintained on that page.
 

@@ -14,6 +14,10 @@ category:
   - Manage issues, pull requests, and projects
 ---
 
+<!-- English Revision: 645590805737e0fbe3ea642be87f306f8dee5e40 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About timeline events
 
 You can use the REST API to view different types of events triggered by timeline activity in issues and pull requests. For more information about the specific events that you can receive, see [AUTOTITLE](/webhooks-and-events/events/issue-event-types). To view {% data variables.product.github %} activity outside of issues and pull requests, see [AUTOTITLE](/webhooks-and-events/events/github-event-types).

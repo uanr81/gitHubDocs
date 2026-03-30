@@ -18,6 +18,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: 256308ac034fb7e497ac5627c5d88cfc71e809d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Adding wiki pages
 
 {% data reusables.repositories.navigate-to-repo %}

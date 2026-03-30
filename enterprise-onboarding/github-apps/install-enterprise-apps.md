@@ -7,6 +7,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 85ae98cdb0f4ee48cd6ed52f240001330172f135 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.install-enterprise-apps %}
 
 ## Next steps

@@ -13,6 +13,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: 34fa4d7a8912af2549b7ec88bf2e2375c95eb84f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 ## About customizations

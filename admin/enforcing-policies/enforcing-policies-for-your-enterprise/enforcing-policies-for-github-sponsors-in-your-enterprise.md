@@ -12,6 +12,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 09333e9c7ff668d2df209ed30ca75c5aaf8869ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enterprise policies for {% data variables.product.prodname_sponsors %}
 
 {% data variables.product.prodname_sponsors %} allows your organizations to financially support developers who build the open source projects you depend on. For more information, see [AUTOTITLE](/sponsors/getting-started-with-github-sponsors/about-github-sponsors) and [AUTOTITLE](/sponsors/sponsoring-open-source-contributors/sponsoring-an-open-source-contributor).

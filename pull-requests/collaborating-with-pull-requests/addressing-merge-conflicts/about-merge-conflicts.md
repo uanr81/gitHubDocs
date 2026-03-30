@@ -14,6 +14,10 @@ versions:
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 6ba63ab9705179e9f6d235a7e47fa4e63ebfd366 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Git can often resolve differences between branches and merge them automatically. Usually, the changes are on different lines, or even in different files, which makes the merge simple for computers to understand. However, sometimes there are competing changes that Git can't resolve without your help. Often, merge conflicts happen when people make different changes to the same line of the same file, or when one person edits a file and another person deletes the same file.
 
 You must resolve all merge conflicts before you can merge a pull request on {% data variables.product.github %}. If you have a merge conflict between the compare branch and base branch in your pull request, you can view a list of the files with conflicting changes above the **Merge pull request** button. The **Merge pull request** button is deactivated until you've resolved all conflicts between the compare branch and base branch.

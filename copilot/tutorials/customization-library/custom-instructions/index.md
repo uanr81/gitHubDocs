@@ -16,3 +16,7 @@ children:
   - /testing-automation
 contentType: tutorials
 ---
+
+<!-- English Revision: a6d2ac1167098361fc37b53a2b3adebb6463272a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

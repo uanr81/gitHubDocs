@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: acebd81c7317cc52618ff54b7e78c7083dfc6ace $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About private keys for {% data variables.product.prodname_github_apps %}
 
 After you create a {% data variables.product.prodname_github_app %}, you'll need to generate a private key in order to make requests to the {% data variables.product.github %} API as the application itself. For example, you need a private key to sign a JSON Web Token (JWT) in order to request an installation access token. For more information, see [AUTOTITLE](/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app)

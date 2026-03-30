@@ -16,6 +16,10 @@ shortTitle: Move a file
 category:
   - Work with files
 ---
+
+<!-- English Revision: c676cc0e3a5969191eeb77e2df4ffb5a69bc1d1d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 In addition to changing the file location, you can also [update the contents of your file](/repositories/working-with-files/managing-files/editing-files), or [give it a new name](/repositories/working-with-files/managing-files/renaming-a-file) in the same commit.
 
 ## Moving a file to a new location on {% data variables.product.github %}

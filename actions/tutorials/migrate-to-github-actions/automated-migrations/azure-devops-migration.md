@@ -16,6 +16,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: 0b11dcd9e3a5082964924f56f6835a2ddbd948a1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from Azure DevOps with GitHub Actions Importer
 
 The instructions below will guide you through configuring your environment to use {% data variables.product.prodname_actions_importer %} to migrate Azure DevOps pipelines to {% data variables.product.prodname_actions %}.

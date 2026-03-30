@@ -16,6 +16,10 @@ shortTitle: App manifest
 category:
   - Maintain and share your app
 ---
+
+<!-- English Revision: 50ba5897db2c0077e5aebf21af68fd544a356c79 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About {% data variables.product.prodname_github_app %} Manifests
 
 {% ifversion enterprise-apps-public-beta %}
@@ -58,6 +62,10 @@ The person registering the app will be redirected to a {% data variables.product
 
  Name | Type | Description
 -----|------|-------------
+
+<!-- English Revision: 50ba5897db2c0077e5aebf21af68fd544a356c79 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `name` | `string` | The name of the {% data variables.product.prodname_github_app %}.
 `url` | `string` | **Required.** The homepage of your {% data variables.product.prodname_github_app %}.
 `hook_attributes` | `object` | The configuration of the {% data variables.product.prodname_github_app %}'s webhook.
@@ -75,6 +83,10 @@ The `hook_attributes` object has the following keys.
 
 Name | Type | Description
 -----|------|-------------
+
+<!-- English Revision: 50ba5897db2c0077e5aebf21af68fd544a356c79 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `url` | `string` | **Required.** The URL of the server that will receive the webhook `POST` requests.
 `active` | `boolean` | Deliver event details when this hook is triggered, defaults to true.
 
@@ -82,6 +94,10 @@ Name | Type | Description
 
  Name | Type | Description
 -----|------|-------------
+
+<!-- English Revision: 50ba5897db2c0077e5aebf21af68fd544a356c79 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `state`| `string` | {% data reusables.apps.state_description %}
 
 #### Examples

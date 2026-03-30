@@ -11,3 +11,7 @@ versions:
   feature: enterprise-apps-public-beta
 ---
 
+<!-- English Revision: 89e91d127d107e87dbfb7f15457a4290588a4b36 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

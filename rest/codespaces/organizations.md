@@ -11,6 +11,10 @@ category:
   - Use Codespaces
 ---
 
+<!-- English Revision: 4590ddb6fa057b02e18a91542fb708664f350f19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_codespaces %} organizations
 
 You can manage {% data variables.product.prodname_codespaces %} that are billed to your

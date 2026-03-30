@@ -12,6 +12,10 @@ category:
   - Manage projects
 ---
 
+<!-- English Revision: 2808be8bd7a0e1599da6d660525dcc21d532cf67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.profile.access_org %}
 {% data reusables.profile.org_settings %}
 1. In the left sidebar, select **{% octicon "code" aria-hidden="true" aria-label="code" %} Developer settings**, then click **OAuth Apps**.

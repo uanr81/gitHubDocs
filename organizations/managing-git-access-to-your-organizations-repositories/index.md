@@ -14,4 +14,8 @@ children:
 shortTitle: Manage Git access
 ---
 
+<!-- English Revision: 8921971a5d64b94a97940ad78687388cb3ecbbff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.ssh-ca-ghec-only %}

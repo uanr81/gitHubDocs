@@ -15,14 +15,26 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows a path-specific `accessibility.instructions.md` file that applies only to HTML files in your repository, and guides {% data variables.product.prodname_copilot %} to generate accessible, inclusive HTML that follows WCAG guidelines. For more information about path-specific instructions files, see [AUTOTITLE](/copilot/how-tos/configure-custom-instructions/add-repository-instructions#using-one-or-more-instructionsmd-files).
 
 ````text copy
 ---
+
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 applyTo: **/*.html
 ---
+
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 When generating code, ensure accessibility compliance by following these priorities:
 
@@ -71,6 +83,10 @@ When generating code, ensure accessibility compliance by following these priorit
 
 ---
 
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Color and Contrast Requirements
 
 **Meet these specific contrast ratios:**
@@ -84,6 +100,10 @@ When generating code, ensure accessibility compliance by following these priorit
 - Include text labels on graphs and data visualizations
 
 ---
+
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Testing Integration Steps
 
@@ -99,6 +119,10 @@ When generating code, ensure accessibility compliance by following these priorit
 4. Check color contrast with tools like WebAIM Color Contrast Checker
 
 ---
+
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Form Design Standards
 
@@ -116,6 +140,10 @@ When generating code, ensure accessibility compliance by following these priorit
 ```
 
 ---
+
+<!-- English Revision: 7558fdf68307e572999502cbdb4981015d62937d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 **Code Generation Rule:** Always include accessibility comments explaining ARIA attributes and semantic choices. Test code with keyboard navigation before suggesting it's complete.
 

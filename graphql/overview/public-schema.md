@@ -9,6 +9,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 46787e8e2fd98b09818b682225fe723ff5a5172f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can [perform introspection](/graphql/guides/introduction-to-graphql#discovering-the-graphql-api) against the GraphQL API directly.
 
 Alternatively, you can download the latest version of the public schema here:

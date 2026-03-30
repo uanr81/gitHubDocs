@@ -16,6 +16,10 @@ contentType: how-tos
 category:
   - Configure account settings
 ---
+
+<!-- English Revision: 61fcf32870101d0752e18b49d82272a8ffea5d5f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.developer_settings %}
 {% data reusables.user-settings.oauth_apps %}

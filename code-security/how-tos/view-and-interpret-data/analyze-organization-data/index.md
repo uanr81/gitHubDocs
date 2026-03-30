@@ -19,3 +19,7 @@ children:
   - /viewing-metrics-for-dependabot-alerts
   - /export-risk-report-csv
 ---
+
+<!-- English Revision: bcf5dce340186fc88523fb94849f33650c867ed2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

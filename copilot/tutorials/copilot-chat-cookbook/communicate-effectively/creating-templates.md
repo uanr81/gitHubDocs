@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_chat %} can help you create templates for various purposes, such as project documentation, code snippets, or issue tracking. By using templates, you can streamline your workflow and ensure consistency across your projects.
 
 ## Example scenario
@@ -39,6 +43,10 @@ Create a README template for a new open-source project that includes sections fo
 
 ---
 
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Table of Contents
 
 - [Description](#description)
@@ -50,6 +58,10 @@ Create a README template for a new open-source project that includes sections fo
 
 ---
 
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Description
 
 Provide a detailed explanation of what your project does, why it exists, and any important background information.  
@@ -59,6 +71,10 @@ You may want to include:
 - Screenshots or diagrams
 
 ---
+
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Installation
 
@@ -82,6 +98,10 @@ You may want to include:
 
 ---
 
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Usage
 
 Provide clear usage instructions and code examples.
@@ -103,6 +123,10 @@ print(result)
 - Link to more detailed documentation if available.
 
 ---
+
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Contributing
 
@@ -130,11 +154,19 @@ Open an issue for bugs, questions, or feature requests.
 
 ---
 
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## License
 
 This project is licensed under the [INSERT LICENSE](link to relevant license information).
 
 ---
+
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Contact
 
@@ -142,6 +174,10 @@ This project is licensed under the [INSERT LICENSE](link to relevant license inf
 - **Project Link:** https://github.com/your-username/your-repo-name
 
 ---
+
+<!-- English Revision: 9e806467e44f2e875fd9ba744cea518249da0e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ````
 
 ## Further reading

@@ -18,6 +18,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: a3bce929c5fa2ab2765076281151d02248d9b4cd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using concurrency in different scenarios
 
 {% data reusables.actions.jobs.section-using-concurrency-jobs %}

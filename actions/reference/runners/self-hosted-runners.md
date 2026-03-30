@@ -20,6 +20,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: 7ae4ff911b5c4c5fe56ec7d8f4f88820dcea4afb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Requirements for self-hosted runner machines
 
 You can use a machine as a self-hosted runner as long as it meets these requirements:

@@ -4,6 +4,10 @@ intro: How to find an open source for good project
 versions:
   fpt: '*'
 ---
+
+<!-- English Revision: feca98bcaffabf8785a351a98b3b0e45c46fc0eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Contribute to open source for good projects
 
 For Good First Issue curates social impact and civic tech open source projects that are looking for contributors and lists issues on those projects that are tagged with the `help wanted` or `good first issue` labels.

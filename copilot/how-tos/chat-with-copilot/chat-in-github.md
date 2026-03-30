@@ -22,6 +22,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: a979dd1610150cf00b84f3be89df19555f3cfcb6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide describes how to use {% data variables.copilot.copilot_chat_short %} to ask questions about software development in {% data variables.product.github %}. You can ask general questions about software development, or specific questions about the issues or code in a repository. For more information, see [AUTOTITLE](/copilot/concepts/about-github-copilot-chat).

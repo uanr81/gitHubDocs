@@ -13,6 +13,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: cd1a88f15623ae355d973fb257d48427364652eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About amending a commit
 
 Amending a commit is a way to modify the most recent commit you have made in your current branch. This can be helpful if you need to edit the commit message or if you forgot to include changes in the commit. When you amend a commit, you replace the previous commit with a new commit to your current branch.

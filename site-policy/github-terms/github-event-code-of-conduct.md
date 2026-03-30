@@ -7,6 +7,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: c48921c5ed8ca4c1ccbb19f0fbdb4e17ab1eea1a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Code of Conduct
 
 By attending a GitHub event, including any of the events or activities organized by GitHub in association with the GitHub event (collectively the "Event"), you represent that you have read, understand, and agree to the following GitHub Event Code of Conduct (hereinafter “Code of Conduct”). This Code of Conduct applies to all attendees, speakers, exhibitors, sponsors, organizers, staff, and volunteers (collectively “Event Participants”) at the Event.

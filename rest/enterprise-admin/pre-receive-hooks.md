@@ -10,6 +10,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: a17160517d6f34cff66cab40554ba11b1ba921a3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About pre-receive hooks
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators. Normal users will receive a `404` response.

@@ -8,6 +8,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 287f321244821acff9904db5e18cfd6f54b74bb4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.issues.about-sub-issues %}
 
 ## Navigating issue hierarchy

@@ -10,6 +10,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: c3eac6e48e597bcff16e200c62f20d731d1df644 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Push protection prevents you from accidentally committing secrets to a repository by blocking pushes containing supported secrets.
 
 When you attempt to push a supported secret from the command line to a repository secured by push protection, {% data variables.product.prodname_dotcom %} will block the push.

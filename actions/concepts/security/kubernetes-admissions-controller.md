@@ -9,6 +9,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 36ce5a2645be04f16bc6e28460a7d93c16bc7a0f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About Kubernetes admission controller
 
 [Artifact attestations](/actions/security-guides/using-artifact-attestations-to-establish-provenance-for-builds) enable you to create unfalsifiable provenance and integrity guarantees for the software you build. In turn, people who consume your software can verify where and how your software was built.

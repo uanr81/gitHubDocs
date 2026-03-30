@@ -22,6 +22,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: fb1ab12d64e900abda5300590f3497aaf01c24b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Defining environment variables for a single workflow
 
 To set a custom environment variable for a single workflow, you can define it using the `env` key in the workflow file. The scope of a custom variable set by this method is limited to the element in which it is defined. You can define variables that are scoped for:

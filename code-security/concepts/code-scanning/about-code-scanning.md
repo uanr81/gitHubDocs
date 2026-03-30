@@ -18,6 +18,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 3c6f726b4616a4e406b5897dcf5139c8854141f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 {% data reusables.code-scanning.about-code-scanning %}

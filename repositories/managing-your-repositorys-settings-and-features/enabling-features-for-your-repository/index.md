@@ -14,3 +14,7 @@ children:
   - /managing-security-and-analysis-settings-for-your-repository
 shortTitle: Enable features
 ---
+
+<!-- English Revision: 6efb06bec6bf56f585e163d40364a7bf1a0fe9ad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

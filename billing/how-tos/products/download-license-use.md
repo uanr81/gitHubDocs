@@ -15,6 +15,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 4858c26d2f84407774d55b06286cdb3c5427f4ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can download CSV files with details of paid license use through the {% data variables.product.github %} user interface or the REST API.
 
 For more detailed reports on usage of all paid products, see [AUTOTITLE](/billing/how-tos/products/view-product-use).

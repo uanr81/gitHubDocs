@@ -8,6 +8,10 @@ category:
   - Participate in campus and community programs
 ---
 
+<!-- English Revision: b0557192e3e0ec185fd1134e4491ad0a163fef2b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository submissions
 
 Only public repositories owned by personal accounts can be submitted to {% data variables.product.prodname_community_exchange %}.

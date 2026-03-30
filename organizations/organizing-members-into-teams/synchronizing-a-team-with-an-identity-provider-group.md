@@ -12,6 +12,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: dd9d08fad3ee3fc07b8a70f133dc7e931d9d3df0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.emu-scim-note %}
 
 ## About team synchronization

@@ -18,6 +18,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: 8cbe09419dc6dbfd33cf16ef108d8e09401505bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Pinning items to your profile
 
 {% data reusables.profile.access_profile %}

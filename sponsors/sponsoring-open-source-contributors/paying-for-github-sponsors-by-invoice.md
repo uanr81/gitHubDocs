@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: bceecbe3febcf7173c4a81b24b28afac0b1d01a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About paying for {% data variables.product.prodname_sponsors %} by invoice
 
 Organizations can use an invoice method to participate in the {% data variables.product.prodname_sponsors %} program.

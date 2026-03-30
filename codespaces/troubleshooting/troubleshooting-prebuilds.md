@@ -8,6 +8,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 05395a725c10ed78066309fa1e28514272e1c5b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 For more information about {% data variables.product.prodname_github_codespaces %} prebuilds, see [AUTOTITLE](/codespaces/prebuilding-your-codespaces).
 
 ## Checking whether a codespace was created from a prebuild?

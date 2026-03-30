@@ -12,6 +12,10 @@ category:
   - Understand GitHub Apps
 ---
 
+<!-- English Revision: 2f770ff973b038f0c05a6940a20fa3e49c1bf735 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Select the minimum permissions required
 
 When you register a {% data variables.product.prodname_github_app %}, select the minimum permissions that your {% data variables.product.prodname_github_app %} needs. If any keys or tokens for your app become compromised, this will limit the amount of damage that can occur. For more information about how to choose permissions, see [AUTOTITLE](/apps/creating-github-apps/setting-up-a-github-app/choosing-permissions-for-a-github-app).

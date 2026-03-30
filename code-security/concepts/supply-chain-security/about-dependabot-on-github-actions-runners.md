@@ -10,6 +10,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: c4e0f477dec3020de7a85400b19168ccad816c79 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_dependabot %} on {% data variables.product.prodname_actions %} runners
 
 > [!IMPORTANT]

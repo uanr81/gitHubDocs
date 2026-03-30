@@ -18,6 +18,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 7246e6c5ba9d02926e0e0948f357e1d9ce2ad822 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## 1. Enable {% data variables.product.prodname_copilot %} in your Enterprise through payment verification
 
 {% data reusables.enterprise-accounts.access-enterprise %}

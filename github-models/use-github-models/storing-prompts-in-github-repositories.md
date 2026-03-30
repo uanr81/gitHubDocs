@@ -8,6 +8,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: a81ae8550c3b6728f2f6c32b94f0025b6b162aef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Prompts can be stored as files directly within {% data variables.product.github %} repositories. This unlocks the ability to view your prompts in an organized UI, share them with non-technical stakeholders, and run seamless iterations and comparisons on adjustments to models and prompts.
 
 ## Benefits

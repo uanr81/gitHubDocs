@@ -18,6 +18,10 @@ octicon: beaker
 contentType: tutorials
 ---
 
+<!-- English Revision: 4231464956851338898a5a8e9fb189cc4aedf3b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Creating end-to-end tests for a webpage can be time-consuming and complex as the HTML will be generated dynamically. {% data variables.copilot.copilot_chat_short %} can help you create end-to-end tests for a webpage by suggesting the necessary code to interact with the webpage and validate the expected results.
 
 ## Example scenario

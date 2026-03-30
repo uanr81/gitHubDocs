@@ -15,6 +15,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: f3f1a9d99413d83c053875143980827137166773 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Usage reports show detailed information about your account’s {% data variables.product.github %} usage, including how much of each SKU was used and the resulting billable amount.
 
 To generate a usage report, see [AUTOTITLE](/billing/how-tos/products/view-productlicense-use#downloading-usage-reports).

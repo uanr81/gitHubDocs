@@ -9,6 +9,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 7fa9c9b9d40316335ae7ca1e53e37a7b50b54399 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you disconnect from {% data variables.product.prodname_ghe_cloud %}, the {% data variables.product.prodname_github_connect %} {% data variables.product.prodname_github_app %} is deleted from your enterprise account and credentials stored on {% data variables.location.product_location %} are deleted.
 
 {% data reusables.enterprise-accounts.access-enterprise %}

@@ -14,3 +14,7 @@ children:
   - /deleting-an-issue
   - /duplicating-an-issue
 ---
+
+<!-- English Revision: f82667597610fa3ab34c4fbab572b7da348536e7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: 9ae80b05275e59e8b5424b5d4eb90ce02fa712b0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 ## Understanding the billing cycle

@@ -13,6 +13,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: 1baafffa63beb3ce097bf6ecf9c05739c20d04f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About your contribution graph
 
 Your profile contributions graph is a record of contributions you've made to repositories on {% data variables.product.prodname_dotcom %}. Contributions are timestamped according to Coordinated Universal Time (UTC) rather than your local time zone.

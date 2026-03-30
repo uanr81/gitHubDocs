@@ -11,3 +11,7 @@ children:
   - /importing-a-repository-with-github-importer
 shortTitle: GitHub Importer
 ---
+
+<!-- English Revision: 8b027369aecf98047ea19dfe520a90af63be8550 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

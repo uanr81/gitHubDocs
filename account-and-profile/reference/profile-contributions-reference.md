@@ -10,6 +10,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: 5ad4a78d887678647a0eab35186b00bdc5e1afed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What counts as a contribution
 
 Contributions are only counted if they meet certain criteria. In some cases, we may need to rebuild your graph in order for contributions to appear.

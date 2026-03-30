@@ -10,6 +10,10 @@ category:
   - Create pull requests
 ---
 
+<!-- English Revision: e07baef0bf4e8720bf69bae5c49b7ca2e3ed5e53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you are a repository maintainer, there are several ways that you can manage and standardize the pull requests that contributors create in your repository. These steps can help you ensure that pull requests are reviewed by the right people, and that they meet your repository's standards.
 
 ## Using pull request templates

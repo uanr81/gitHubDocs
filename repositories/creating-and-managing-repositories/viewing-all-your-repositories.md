@@ -12,6 +12,10 @@ category:
   - Manage, move, and archive a repository
 ---
 
+<!-- English Revision: b262d0dd06907f839242896c9a7ca85dccbb848b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing repositories
 
 Your repository dashboard is available at the top of any page. On the dashboard, you can see repositories by `My contributions`, `My repositories`, `My forks`, and `Admin access`.

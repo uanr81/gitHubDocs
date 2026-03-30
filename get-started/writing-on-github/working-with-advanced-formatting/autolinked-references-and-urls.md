@@ -14,6 +14,10 @@ shortTitle: Auto linked references
 category:
   - Write and format content
 ---
+
+<!-- English Revision: 6c8ba2869c8dbd358e2b381abfe5a3b569272b19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## URLs
 
 {% data variables.product.github %} automatically creates links from standard URLs.

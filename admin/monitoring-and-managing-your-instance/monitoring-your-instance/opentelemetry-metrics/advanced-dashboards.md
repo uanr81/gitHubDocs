@@ -11,6 +11,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: d3302a6f4541856ff14965b8b785ad18ae6c5d31 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.opentelemetry-migration %}
 
 {% ifversion ghes = 3.18 %}
@@ -48,6 +52,10 @@ These dashboards provide more granular insights into your {% data variables.prod
 * SSH access to your {% data variables.product.prodname_ghe_server %} instance
 
 ---
+
+<!-- English Revision: d3302a6f4541856ff14965b8b785ad18ae6c5d31 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 
 {% data reusables.enterprise_installation.ssh-into-instance %}

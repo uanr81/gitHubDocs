@@ -10,6 +10,10 @@ category:
   - Build with Copilot CLI 
 ---
 
+<!-- English Revision: e82725acd21863c86f0f8c1a8c59856843bc0692 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Steer the conversation while {% data variables.product.prodname_copilot_short %} is thinking
 
 You can interact with {% data variables.product.prodname_copilot_short %} while it's thinking. Send follow-up messages to steer the conversation in a different direction, or queue additional instructions for {% data variables.product.prodname_copilot_short %} to process after it finishes its current response.

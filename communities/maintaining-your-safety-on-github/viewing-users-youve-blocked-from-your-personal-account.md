@@ -13,6 +13,10 @@ category:
   - Block users and report abuse
 ---
 
+<!-- English Revision: c460f5a3acf7f69a074e57f62ccedfd864ddbf07 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.blocked_users %}
 1. Under "Blocked users", review the list of users you've blocked from your account.

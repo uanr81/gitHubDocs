@@ -12,6 +12,10 @@ category:
   - Configure Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 4c6f3fb909e925c7ebb3a71514e13a8c6d8474f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Agent skills are folders of instructions, scripts, and resources that {% data variables.product.prodname_copilot_short %} can load when relevant to improve its performance in specialized tasks. For more information, see [AUTOTITLE](/copilot/concepts/agents/about-agent-skills).
 
 {% data reusables.copilot.creating-adding-skills %}

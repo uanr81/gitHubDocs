@@ -10,6 +10,10 @@ redirect_from:
   - /code-security/secret-scanning/enabling-secret-scanning-features/enabling-validity-checks-for-your-repository
 ---
 
+<!-- English Revision: 8c22432ac82b97e50b09f5962d62d342bc1af5b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can enable validity checks for individual repositories through repository settings. Validity checks verify whether detected secrets are still active, helping you prioritize remediation efforts. For information about what validity checks are and how they work, see [AUTOTITLE](/code-security/concepts/secret-security/about-validity-checks).
 
 ## Enabling validity checks

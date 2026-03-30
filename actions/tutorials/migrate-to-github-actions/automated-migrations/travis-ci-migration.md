@@ -16,6 +16,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: 151aaf26c61f5bc6b719b8571c57e31a915bbd2d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrating from Travis CI with GitHub Actions Importer
 
 The instructions below will guide you through configuring your environment to use {% data variables.product.prodname_actions_importer %} to migrate Travis CI pipelines to {% data variables.product.prodname_actions %}.

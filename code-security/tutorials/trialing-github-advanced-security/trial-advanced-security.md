@@ -16,6 +16,10 @@ shortTitle: Trial Advanced Security
 contentType: tutorials
 ---
 
+<!-- English Revision: d29b060345d7d95ab1c56a9e336c536b379129d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 To set up a trial of {% data variables.product.prodname_GHAS %} using this method, you must meet the following criteria:

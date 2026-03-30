@@ -13,6 +13,10 @@ shortTitle: Remove files
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: c9012c593c493024d6cbd3eb0b0bc987381c0713 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Removing a single file
 
 1. Remove the file from the repository's Git history using the `filter-repo` command. For detailed information on using these, see [AUTOTITLE](/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository).

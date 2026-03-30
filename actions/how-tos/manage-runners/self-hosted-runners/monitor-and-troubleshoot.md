@@ -20,6 +20,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: ebb80d22a37f1bfaca9472bcf1a9d2f326b2e4b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Checking access levels
@@ -223,6 +227,10 @@ You can view the status of the runner in the Windows _Services_ application (`se
 PS C:\actions-runner> Get-Service "actions.runner.octo-org-octo-repo.runner01.service" | Select-Object Name, Status
 Name                                                  Status
 ----                                                  ------
+
+<!-- English Revision: ebb80d22a37f1bfaca9472bcf1a9d2f326b2e4b8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 actions.runner.octo-org-octo-repo.runner01.service    Running
 ```
 

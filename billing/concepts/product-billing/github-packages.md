@@ -19,6 +19,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: 4df6196d614103f5e445c2227b5283a9155637f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How use of {% data variables.product.prodname_registry %} is measured
 
 {% data variables.product.prodname_registry %} usage is **free** for **public packages**. In addition, data transferred in from any source is free.
@@ -50,6 +54,10 @@ The following amounts of storage and data transfer are included in your {% data 
 
 Plan | Storage | Data transfer (per month)
 ------- | ------- | ---------
+
+<!-- English Revision: 4df6196d614103f5e445c2227b5283a9155637f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data variables.product.prodname_free_user %} | 500MB | 1GB
 {% data variables.product.prodname_pro %} | 2GB | 10GB
 {% data variables.product.prodname_free_team %} for organizations | 500MB | 1GB |

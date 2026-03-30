@@ -13,6 +13,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: 51648dd4eb23c01f6418ea42dccde8e5615d666a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 People with admin permissions for a repository can enforce HTTPS for a {% data variables.product.prodname_pages %} site.
 
 ## About HTTPS and {% data variables.product.prodname_pages %}

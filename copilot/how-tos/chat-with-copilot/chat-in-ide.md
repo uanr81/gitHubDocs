@@ -21,6 +21,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: a8dcbc5bc2604f788e8e8806347ca37dd928c78e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This guide describes how to use {% data variables.copilot.copilot_chat_short %} to ask questions about software development in your IDE. You can ask general questions about software development, or specific questions about the code in your project. For more information, see [AUTOTITLE](/copilot/concepts/about-github-copilot-chat).

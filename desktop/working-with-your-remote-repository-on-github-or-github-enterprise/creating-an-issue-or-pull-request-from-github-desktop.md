@@ -16,6 +16,10 @@ shortTitle: Create an issue or PR
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: 422ad69437d78348dc3cd88f90517254a13cd6ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About issues and pull requests
 
 You can use issues to track ideas, bugs, tasks, and other information that's important to your project. You can create an issue in your project's repository with {% data variables.product.prodname_desktop %}. For more information about issues, see [AUTOTITLE](/issues/tracking-your-work-with-issues/about-issues).

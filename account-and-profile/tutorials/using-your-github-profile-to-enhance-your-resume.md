@@ -11,6 +11,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: ebf22e6ff4c4cfe8193282dc32a300875ad0751d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How can my {% data variables.product.github %} profile help with my job search?
 
 When you include a link to your {% data variables.product.github %} profile in your resume, you showcase your skills and experience to potential employers. In this article, you'll find practical tips for preparing your {% data variables.product.github %} profile for a job search.

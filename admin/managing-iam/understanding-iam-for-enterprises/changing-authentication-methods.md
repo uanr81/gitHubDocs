@@ -16,6 +16,10 @@ contentType: concepts
 category:
   - Configure authentication
 ---
+
+<!-- English Revision: 8de074169253f080f63c6ef403350ecc082ffddf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 User accounts on {% data variables.location.product_location %} are preserved when you change the authentication method and users will continue to log into the same account as long as their username doesn't change.
 
 If the new method of authentication changes usernames, new accounts will be created. As an administrator, you can rename users through the site admin settings or by using [the User Administration API](/rest/enterprise-admin/users#update-the-username-for-a-user).

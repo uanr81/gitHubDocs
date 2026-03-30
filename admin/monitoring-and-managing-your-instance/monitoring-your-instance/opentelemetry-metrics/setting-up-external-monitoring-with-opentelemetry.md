@@ -9,6 +9,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 6ba41dcff4c2380924699654c2dabaa41fd2d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes = 3.18 %}
 
 {% data reusables.enterprise.opentelemetry-preview %}
@@ -239,6 +243,10 @@ The following examples show how to configure custom OpenTelemetry pipelines for 
 
 ```yaml
 ---
+
+<!-- English Revision: 6ba41dcff4c2380924699654c2dabaa41fd2d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 exporters:
   prometheusremotewrite:
     endpoint: "https://prometheus-us-central1.grafana.net/api/prom/push"
@@ -257,6 +265,10 @@ service:
 
 ```yaml
 ---
+
+<!-- English Revision: 6ba41dcff4c2380924699654c2dabaa41fd2d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 exporters:
   datadog:
     api:
@@ -277,6 +289,10 @@ service:
 
 ```yaml
 ---
+
+<!-- English Revision: 6ba41dcff4c2380924699654c2dabaa41fd2d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 exporters:
   otlp:
     endpoint: "https://otlp.nr-data.net:4317"
@@ -295,6 +311,10 @@ service:
 
 ```yaml
 ---
+
+<!-- English Revision: 6ba41dcff4c2380924699654c2dabaa41fd2d408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 exporters:
   otlp:
     endpoint: "https://your-otel-collector:4317"

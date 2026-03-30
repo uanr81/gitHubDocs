@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/dependabot/troubleshooting-dependabot/viewing-dependabot-job-logs
 ---
 
+<!-- English Revision: b990e303e8671871c8ff028404a74f66f8a87941 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When {% data variables.product.prodname_dependabot_updates %} fail or behave unexpectedly, job logs show you exactly what happened. Access job logs from the dependency graph to debug issues quickly. For background on what job logs contain and the types of jobs {% data variables.product.github %} records, see [AUTOTITLE](/code-security/concepts/supply-chain-security/dependabot-job-logs).
 
 ## Viewing {% data variables.product.prodname_dependabot %} job logs

@@ -16,6 +16,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 2a1c216e957e012348d59cf36b5064e0b89b8d39 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you've enabled {% data variables.product.prodname_copilot %} in an organization or enterprise, you can set up a self-serve workflow to allow users to request licenses. This allows you to allocate licenses to people who want them, and means people can get started with {% data variables.product.prodname_copilot_short %} quickly.
 
 {% data variables.product.company_short %} has found that many successful rollouts offer a fully self-service model where developers can claim a license without approval.

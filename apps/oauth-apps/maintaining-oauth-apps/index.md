@@ -17,3 +17,7 @@ children:
   - /troubleshooting-oauth-app-access-token-request-errors
   - /deleting-an-oauth-app
 ---
+
+<!-- English Revision: 99e28e1416d7df42f9ae227dd3747dde6ec9652a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

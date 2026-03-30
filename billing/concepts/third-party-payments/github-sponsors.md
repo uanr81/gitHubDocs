@@ -16,6 +16,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: b3e48a3c1bc19cccf21e6e9774fe8a5ca8d4cfef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article describes the billing model for {% data variables.product.prodname_sponsors %} from the sponsor’s point of view.
 
 {% data reusables.sponsors.sponsorship-details %}

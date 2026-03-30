@@ -8,6 +8,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 877560d1d550c02875b14f40354500f2636ecf7b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About redelivering webhooks
 
 You may want to redeliver a webhook to help you test your application or to recover from server downtime. You can redeliver webhook deliveries that occurred in the past {% data variables.webhooks.retention %} days. {% data variables.product.company_short %} does not automatically redeliver failed deliveries.

@@ -13,6 +13,10 @@ versions:
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: db27a97ff09c71b0f22069e43f6749a67204b692 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 1. In the menu bar, select the **{% data variables.product.prodname_desktop %}** menu, then click **Install Command Line Tool**.

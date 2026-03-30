@@ -13,6 +13,10 @@ category:
   - Administer GitHub Actions
 ---
 
+<!-- English Revision: 93e0c25c51e7464a9f00a97a5ddb24dea6a5ccbc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 If you use {% data variables.enterprise.data_residency %}, members of your enterprise can create {% data variables.product.prodname_actions %} workflows that use actions directly from {% data variables.product.prodname_dotcom_the_website %} or [{% data variables.product.prodname_marketplace %}](https://github.com/marketplace?type=actions).

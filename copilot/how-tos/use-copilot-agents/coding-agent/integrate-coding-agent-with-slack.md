@@ -9,6 +9,10 @@ category:
   - Integrate Copilot with your tools
 ---
 
+<!-- English Revision: faff8eb32cc4b0952e15706f4838e073de0ef494 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * This feature is in {% data variables.release-phases.public_preview %} and subject to change.
 > * {% data variables.product.prodname_copilot %} uses AI. Check for mistakes. See [AUTOTITLE](/copilot/responsible-use/copilot-coding-agent)

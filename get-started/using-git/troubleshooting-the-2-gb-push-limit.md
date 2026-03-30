@@ -10,6 +10,10 @@ category:
   - Work with Git
 ---
 
+<!-- English Revision: 8af69ee9520ca9aff3e37412e78f212cbf3b2012 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the push limit
 
 {% data variables.product.prodname_dotcom %} has a maximum 2 GiB limit for a single push. You might hit this limit when trying to upload very large repositories for the first time, importing large repositories from other platforms, or when trying to rewrite the history of large existing repositories.

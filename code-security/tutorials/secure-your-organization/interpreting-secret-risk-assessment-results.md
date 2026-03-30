@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/securing-your-organization/understanding-your-organizations-exposure-to-leaked-secrets/interpreting-secret-risk-assessment-results
 ---
 
+<!-- English Revision: 2abc6eb77512433849463372a17be98797a2c2d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 In this tutorial, you'll interpret your secret risk assessment results, and learn how to:

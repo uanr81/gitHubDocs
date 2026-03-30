@@ -20,3 +20,7 @@ children:
   - /troubleshooting-service-hooks
 shortTitle: Manage repositories
 ---
+
+<!-- English Revision: 399ed882475de0d295246c7c770caddd6ae1d928 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

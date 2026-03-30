@@ -10,6 +10,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: b8c5fdec8314fe83b96ce0e5dcfca35ad7f78aab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% cli %}
 
 ## Prerequisites

@@ -12,6 +12,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: 3d128530504a03e5d890332fa561c2d131012fc5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About security managers
 
 {% data reusables.organizations.security-manager-beta-note %}

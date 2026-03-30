@@ -26,6 +26,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 844604b779b8463813cd5c4494cc779ea712a4dd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Configuring content exclusion for your repository
 
 You can use your repository settings to specify content in your repository that {% data variables.product.prodname_copilot %} should ignore.

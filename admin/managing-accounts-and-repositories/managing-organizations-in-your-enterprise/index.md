@@ -31,3 +31,7 @@ children:
   - /managing-projects-using-jira
 shortTitle: Manage organizations
 ---
+
+<!-- English Revision: 93fd9975b3e6d97f110c45e0b9f2d8856eca98c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

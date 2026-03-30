@@ -8,6 +8,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 05a69edaac127e5d1d2752694cae7712756554a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About editing webhooks
 
 You can edit a webhook to change any of the settings that were selected when the webhook was initially created. For more information about the settings you can select while creating a webhook, see [AUTOTITLE](/webhooks/using-webhooks/creating-webhooks).

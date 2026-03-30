@@ -19,3 +19,7 @@ children:
   - /customizing-how-changed-files-appear-on-github
 ---
 
+<!-- English Revision: 54a247f16d784f55c1fc975a90ca93695a315966 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

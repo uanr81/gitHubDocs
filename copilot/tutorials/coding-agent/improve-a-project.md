@@ -13,6 +13,10 @@ category:
   - Burn down tech debt
 ---
 
+<!-- English Revision: d66bd4daba1b298af047b719a50a148780fe4653 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > For an introduction to {% data variables.copilot.copilot_coding_agent %}, see [AUTOTITLE](/copilot/concepts/about-copilot-coding-agent).
 

@@ -9,6 +9,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: fb46a31defa7ae701d28d2cf4f121e2d82e606b1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.creating-custom-properties %}
 
 ## Promoting organization properties to enterprise properties

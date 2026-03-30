@@ -12,3 +12,7 @@ redirect_from:
   - /copilot/how-tos/context
 contentType: how-tos
 ---
+
+<!-- English Revision: d48810b3a00b534bc7f6967984b6966696ef36b0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

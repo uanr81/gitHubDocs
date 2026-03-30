@@ -14,6 +14,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 9209691160008dda2ad6d642cfa4196fa3a9834e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About gists
 
 You can use the REST API to view and modify gists. For more information about gists, see [AUTOTITLE](/get-started/writing-on-github/editing-and-sharing-content-with-gists).

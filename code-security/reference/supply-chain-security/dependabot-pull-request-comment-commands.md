@@ -10,6 +10,10 @@ shortTitle: Dependabot PR comment commands
 contentType: reference
 ---
 
+<!-- English Revision: 2a4b203044a945aee9bada11dcb25c339d5d4761 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_dependabot %} responds to simple commands in comments. Each pull request contains details of the commands you can use to process the pull request (for example: to merge, squash, reopen, close, or rebase the pull request) under the "{% data variables.product.prodname_dependabot %} commands and options" section. The aim is to make it as easy as possible for you to triage these automatically generated pull requests.
 
 ## Commands for {% data variables.product.prodname_dependabot %} pull requests

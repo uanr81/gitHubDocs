@@ -28,6 +28,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 742bc03820b68398c217a4ce64ded97405abee8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Downgrading your personal account's plan
 
 If you downgrade your personal account from {% data variables.product.prodname_pro %} to {% data variables.product.prodname_free_user %}, the account will lose access to advanced code review tools on private repositories. {% data reusables.gated-features.more-info %}

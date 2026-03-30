@@ -20,6 +20,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 42f14390bb95ba41fea4613117ee1f0f0aa7d12c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > For an introduction to {% data variables.copilot.copilot_coding_agent %}, see [AUTOTITLE](/copilot/concepts/about-copilot-coding-agent).
 

@@ -16,6 +16,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 8ebc3d8a8ecd69fa2e9c63bdd6ae4f8df61bf556 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 The {% data variables.code-scanning.tool_status_page %} shows information about all of your code scanning tools and is a good starting point for debugging problems. For more information about what the tool is and the information it provides, see [AUTOTITLE](/code-security/concepts/code-scanning/tool-status-page).

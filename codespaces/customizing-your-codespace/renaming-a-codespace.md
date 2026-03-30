@@ -8,6 +8,10 @@ shortTitle: Rename a codespace
 contentType: how-tos
 ---
 
+<!-- English Revision: 5812dcf62bb8330c632baa9477fb11d69553a570 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About renaming a codespace
 
 When you create a codespace it's assigned an auto-generated display name. If you have multiple codespaces, the display name helps you to differentiate between codespaces. For example: `literate space parakeet`. You can change the display name for your codespace.

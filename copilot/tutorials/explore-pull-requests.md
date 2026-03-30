@@ -12,6 +12,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: a9eb79c8d9bca1c248334d73569f7fc72bcd8020 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 You can ask {% data variables.product.prodname_copilot_short %} different questions about a pull request, from different views within the pull request. For example, you can ask {% data variables.product.prodname_copilot_short %} to summarize a pull request, or explain what has changed within specific files or lines of code in a pull request.

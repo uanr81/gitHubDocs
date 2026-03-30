@@ -8,6 +8,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: c992394b9b9ff03ed786eb4c3405f370901bba16 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The {% data variables.product.prodname_copilot %} feature matrix is currently in {% data variables.release-phases.public_preview %} and is subject to change.
 

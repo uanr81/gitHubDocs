@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/codeql-cli/codeql-cli-manual/resolve-extensions-by-pack
 contentType: reference
 ---
+
+<!-- English Revision: 83a6be22fad310590673fbbfbaa66dbe94b84f43 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- markdownlint-disable GHD053 -->
 
 <!-- markdownlint-disable GHD030 -->

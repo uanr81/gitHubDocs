@@ -20,6 +20,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: be2b42d5373dc91d31771aa110e44ea9f0b88651 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## {% data variables.product.prodname_desktop %} users
 

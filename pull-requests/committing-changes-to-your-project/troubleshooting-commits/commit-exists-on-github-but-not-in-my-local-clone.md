@@ -13,6 +13,10 @@ shortTitle: Commit missing in local clone
 category:
   - Commit changes
 ---
+
+<!-- English Revision: 473219ac1cc6724b504124640f40d398d9d05043 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When you use `git show` to view a specific commit on the command line, you may get a fatal error.
 
 For example, you may receive a `bad object` error locally:

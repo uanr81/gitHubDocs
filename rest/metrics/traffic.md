@@ -11,6 +11,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 6445371bf8ed085e36a36e3bb2a56f2d7e91149e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository traffic
 
 You can use these endpoints to retrieve information provided in your repository graph, for repositories that you have write access to. For more information, see [AUTOTITLE](/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository).

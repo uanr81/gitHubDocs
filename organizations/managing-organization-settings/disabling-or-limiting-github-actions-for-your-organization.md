@@ -13,6 +13,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: 9d7300838772d74cdcf21ad4981962b73dab3fb5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About {% data variables.product.prodname_actions %} permissions for your organization

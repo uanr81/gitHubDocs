@@ -14,6 +14,10 @@ versions:
 category:
   - Commit changes
 ---
+
+<!-- English Revision: deb685c408089b769ce1413eb65490b782b9932a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About commits
 
 {% data reusables.commits.about-commits %}

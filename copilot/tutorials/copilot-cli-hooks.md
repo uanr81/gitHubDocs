@@ -12,6 +12,10 @@ category:
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 4e823ff8f8144f0b241f00039acc8bcdd8349b70 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This tutorial is for DevOps engineers, platform teams, and engineering leaders who support developers using {% data variables.copilot.copilot_cli_short %}.
 
 Hooks are custom scripts that run at specific points during a {% data variables.copilot.copilot_cli_short %} session. They can inspect prompts and tool calls, log information for auditing, and even block execution of certain commands.

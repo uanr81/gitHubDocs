@@ -15,6 +15,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 794abb858deae82e8e00726e218fff06a96af4e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository migrations with {% data variables.product.prodname_importer_proper_name %}
 
 {% data reusables.enterprise-migration-tool.tool-options %}

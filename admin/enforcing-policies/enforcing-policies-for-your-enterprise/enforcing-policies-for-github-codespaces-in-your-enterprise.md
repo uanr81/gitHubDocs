@@ -12,6 +12,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: aedf9fa0c95ac75a84bcee694c62ec2a36ec2746 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE] {% data variables.product.prodname_github_codespaces %} is not available for enterprises that use {% data variables.enterprise.data_residency %}.
 
 ## About enterprise policies for {% data variables.product.prodname_github_codespaces %}

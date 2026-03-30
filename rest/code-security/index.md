@@ -11,3 +11,7 @@ versions:
   ghec: '*'
   ghes: '>=3.15'
 ---
+
+<!-- English Revision: 53a6398aac196fbc0e98c5c85bfed35b6507a3bc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

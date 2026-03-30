@@ -21,6 +21,10 @@ contentType: other
 category:
   - Manage access and repository policies
 ---
+
+<!-- English Revision: 8f3e41001b0f67c463b653b5353e1d6531c15a6c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 1. In the "Code, planning, and automation" section of the sidebar, click **{% octicon "repo" aria-hidden="true" aria-label="repo" %} Repositories**.
 1. Next to the repository you want to leave, click **Leave**.

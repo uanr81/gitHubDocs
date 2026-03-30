@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: 0c9f0bc2cc059fcff058a38b5143da268e07a32d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.saml.ghec-only %}
 
 ## About SAML SSO

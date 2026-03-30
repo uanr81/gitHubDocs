@@ -15,6 +15,10 @@ shortTitle: Commit signature verification
 category:
   - Learn about authentication
 ---
+
+<!-- English Revision: df6ae9ad246a1e3ee697a53ce99271c00b9e50f4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About commit signature verification
 
 You can sign commits and tags locally, to give other people confidence about the origin of a change you have made. If a commit or tag has a GPG, SSH, or S/MIME signature that is cryptographically verifiable, {% data variables.product.github %} marks the commit or tag {% ifversion fpt or ghec %}"Verified" or "Partially verified."{% else %}"Verified."{% endif %}

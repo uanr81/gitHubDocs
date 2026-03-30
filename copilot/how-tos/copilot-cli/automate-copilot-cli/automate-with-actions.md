@@ -13,6 +13,10 @@ redirect_from:
   - /copilot/how-tos/copilot-cli/automate-with-actions
 ---
 
+<!-- English Revision: fb28e66dfde5706065d7b9ee340c19f081d49ff0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can run {% data variables.copilot.copilot_cli %} in a {% data variables.product.prodname_actions %} workflow to automate AI-powered tasks as part of your CI/CD process. For example, you can summarize recent repository activity, generate reports, or scaffold project content. {% data variables.copilot.copilot_cli %} runs on the Actions runner like any other CLI tool, so you can install it during a job and invoke it from workflow steps.
 
 ## Using {% data variables.copilot.copilot_cli_short %} in an Actions workflow

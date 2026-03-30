@@ -13,4 +13,8 @@ children:
 contentType: tutorials
 ---
 
+<!-- English Revision: 55f4348d12c5a5571e6001c8980ed66c0e7e5ac2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}

@@ -12,6 +12,10 @@ category:
   - Set up runners
 ---
 
+<!-- English Revision: a11df80650dbe052866ac49124fa3d066d463eba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can run workflows on {% data variables.product.github %}-hosted or self-hosted runners, or use a mixture of runner types.
 
 This tutorial shows you how to assess your current use of runners, then migrate workflows from self-hosted runners to {% data variables.product.github %}-hosted runners efficiently.

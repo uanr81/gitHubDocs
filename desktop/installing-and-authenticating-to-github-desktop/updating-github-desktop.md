@@ -14,6 +14,10 @@ category:
   - Set up GitHub Desktop
 ---
 
+<!-- English Revision: 9d0937e80be937ac25433aab737edd147cd45ec1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% mac %}
 
 ## Updating {% data variables.product.prodname_desktop %}

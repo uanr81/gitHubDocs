@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/code-scanning/reference/code-ql-built-in-queries/about-built-in-queries
 ---
 
+<!-- English Revision: 81cbee15c992c46154210d1404246307e0e93ea6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About built-in queries for CodeQL analysis
 
 For each language, the following articles list which queries are included in the `default` and the `security-extended` suites. {% ifversion code-scanning-autofix %}Where {% data variables.copilot.copilot_autofix_short %} is available for a language, details of which queries are supported are also included.{% endif %}

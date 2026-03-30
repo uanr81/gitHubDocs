@@ -22,4 +22,8 @@ children:
   - /working-with-the-nuget-registry
   - /migrating-to-the-container-registry-from-the-docker-registry
 ---
+
+<!-- English Revision: dd9cb00b64cc5eec001338d1ad74767dcc585747 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.package_registry.packages-ghes-release-stage %}

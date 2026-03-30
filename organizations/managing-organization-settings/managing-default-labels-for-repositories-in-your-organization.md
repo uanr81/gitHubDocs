@@ -13,6 +13,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 6e9bddec29719cb4ed823516cf652cad2ad360df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Organization owners can manage default labels for repositories in the organization.
 
 Default labels are included in every new repository in your organization, but anyone with write access to the repository can edit or delete the labels in that repository later. Adding, editing, or deleting a default label does not add, edit, or delete the label from existing repositories.

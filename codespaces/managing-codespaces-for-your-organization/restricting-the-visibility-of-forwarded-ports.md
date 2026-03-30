@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-org %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: e4b5bfd1b37b81e5788ec0fab42faf4cd3a42608 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Typically, within a codespace you are able to forward ports privately (only to yourself), to members of your organization, or publicly (to anyone with the URL). For more information, see [AUTOTITLE](/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).

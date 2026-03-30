@@ -10,6 +10,10 @@ category:
   - Build with Copilot CLI
 ---
 
+<!-- English Revision: 02965fd1f124de6c4804b99bc77524698a1684be $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Use {% data variables.copilot.custom_agents_short %}
 
 A {% data variables.copilot.copilot_custom_agent_short %} is a specialized version of {% data variables.product.prodname_copilot_short %}. {% data variables.copilot.custom_agents_caps_short %} help {% data variables.product.prodname_copilot_short %} handle unique workflows, particular coding conventions, and specialist use cases.

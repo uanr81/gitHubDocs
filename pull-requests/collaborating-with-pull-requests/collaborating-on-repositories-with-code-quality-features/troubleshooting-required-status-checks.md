@@ -14,6 +14,10 @@ shortTitle: Required status checks
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 8ea2fc31d1853b5c6ccb39f4ff2e99d19abe1da1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If you have a check and a status with the same name, and you select that name as a required status check, both the check and the status are required. For more information, see [AUTOTITLE](/rest/checks).
 
 > [!NOTE]

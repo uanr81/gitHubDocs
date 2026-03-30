@@ -13,6 +13,10 @@ category:
   - Manage, move, and archive a repository
 ---
 
+<!-- English Revision: 99a6b841cdaf0f60d87c58be5a1f1c08aeb9ceab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You may want to take backups of repositories for archiving or disaster recovery purposes.
 
 Depending on the {% data variables.product.prodname_dotcom %} features you use and your requirements (for example whether you need to be able to restore the backup), there are different backup options which include different data.

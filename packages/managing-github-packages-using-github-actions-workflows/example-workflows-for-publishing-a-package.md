@@ -8,6 +8,10 @@ versions:
 shortTitle: Example workflows
 ---
 
+<!-- English Revision: ee55b7679cb49385c2ba177928236a2b8345148f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 You can find example workflows in [AUTOTITLE](/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions) or in any of these {% data variables.product.prodname_actions %} guides:

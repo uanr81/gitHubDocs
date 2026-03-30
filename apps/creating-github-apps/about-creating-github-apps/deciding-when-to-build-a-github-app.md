@@ -10,6 +10,10 @@ category:
   - Understand GitHub Apps
 ---
 
+<!-- English Revision: 1b5f6df47f39b520ec873573d49c0e40b056652f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Using a {% data variables.product.prodname_github_app %} instead of an {% data variables.product.prodname_oauth_app %}
 
 In general, {% data variables.product.prodname_github_apps %} are preferred over {% data variables.product.prodname_oauth_apps %}.

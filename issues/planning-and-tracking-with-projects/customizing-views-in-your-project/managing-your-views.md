@@ -10,6 +10,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: 68ab30d018341b5015b01c41f811672fa3a0c4c7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## Creating a project view
 

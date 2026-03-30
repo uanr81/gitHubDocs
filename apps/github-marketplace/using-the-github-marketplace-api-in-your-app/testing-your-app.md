@@ -15,6 +15,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: aa6f4f95c80b18ef9bb2e2bf4c58bd140cb83cd5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 ## Testing apps

@@ -12,6 +12,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 31db61ef6c7fc85977dd2c8d7db0df1f9bc9259d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 >{% data variables.copilot.copilot_sdk_short %} is currently in {% data variables.release-phases.technical_preview %}. Functionality and availability are subject to change.
 

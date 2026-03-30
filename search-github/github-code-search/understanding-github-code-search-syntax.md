@@ -9,6 +9,10 @@ category:
   - Search for code
 ---
 
+<!-- English Revision: 276592926a5d84e8bbbb02fc3db3c64b491d4a8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code search query structure
 
 The search syntax in this article only applies to searching code with {% data variables.product.prodname_dotcom %} code search. {% data reusables.search.non-code-search-explanation %}

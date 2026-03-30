@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: a29c6a4cacbeddcec06fa479dc1681c72a1102a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > * {% data reusables.actions.windows-linux-larger-runners-note %}
 

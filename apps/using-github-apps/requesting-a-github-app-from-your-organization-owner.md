@@ -9,6 +9,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: 5e34adf2f86c7a99665105b1c5c437ec9282e482 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Currently, you can only request a {% data variables.product.prodname_github_app %} from your organization owner when installing the {% data variables.product.prodname_github_app %} directly from the {% data variables.product.prodname_github_app %} owner, not when installing a {% data variables.product.prodname_github_app %} from {% data variables.product.prodname_marketplace %}.
 >

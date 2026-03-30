@@ -11,6 +11,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 88656babd3d9820007014d5bc35791153be1e069 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Restricting access by {% data variables.product.pat_generic_plural %}
 
 Enterprise owners can prevent their members from using {% data variables.product.pat_generic_plural %} to access resources owned by the enterprise. You can configure these restrictions for {% data variables.product.pat_v1_plural %} and {% data variables.product.pat_v2_plural %} independently with the following options:

@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/secret-scanning/enabling-secret-scanning-features/enabling-secret-scanning-for-your-repository
 ---
 
+<!-- English Revision: 1d77e4c24544c4e51b6dd7f6c5436f71b1e6ad9f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enabling {% data variables.secret-scanning.user_alerts %}
 
 {% ifversion fpt %}

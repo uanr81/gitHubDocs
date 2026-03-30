@@ -11,6 +11,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: ea6a0595d0f71cb6775b2911cacdf3a999293117 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Keeping your username for the organization
 
 If you want your new organization to use your current personal account username, you'll need to rename your personal account first:

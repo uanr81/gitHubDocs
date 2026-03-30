@@ -19,6 +19,10 @@ octicon: bug
 contentType: tutorials
 ---
 
+<!-- English Revision: 2bf52c1bb498f2ad2ff9d60bc7be54b3f9fa2f38 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When working with JSON data, you may encounter issues such as trailing commas, mismatched braces, or incorrect data types that make the JSON invalid. {% data variables.copilot.copilot_chat %} can help you debug and fix these errors by suggesting corrections to fix invalid JSON.
 
 ## Example scenario
@@ -28,6 +32,10 @@ Consider a scenario where an application consumes JSON data from an API, but the
 ```bash
 Error: Parse error
 ----------------------^
+
+<!-- English Revision: 2bf52c1bb498f2ad2ff9d60bc7be54b3f9fa2f38 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Expecting 'STRING', 'NUMBER', 'NULL', 'TRUE', 'FALSE', '{', '[', got 'undefined'
 ```
 

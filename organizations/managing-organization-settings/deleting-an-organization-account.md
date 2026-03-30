@@ -14,6 +14,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 7ad144b1cbbbb7b8f4e1bbe59c1133885d4e403e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deletion of your organization account
 
 {% ifversion fpt or ghec %}

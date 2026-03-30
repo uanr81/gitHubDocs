@@ -12,6 +12,10 @@ redirect_from:
 category:
   - Manage branches and protect code
 ---
+
+<!-- English Revision: deaf25c20cf3980abe0acadc4d871755a62515e2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About renaming branches
 
 You can rename a branch in a repository on {% data variables.location.product_location %}. For more information about branches, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches).

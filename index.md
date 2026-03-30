@@ -194,3 +194,7 @@ externalProducts:
     href: 'https://wellarchitected.github.com/'
     external: true
 ---
+
+<!-- English Revision: 987c9b192dc3df325ec7609608d7c2d79667426d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ category:
   - Merge and close pull requests
 ---
 
+<!-- English Revision: 662eba9f8eccd1fa1aff8ca9fcb3c38a01792fcd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About merge queues
 
 {% data reusables.pull_requests.merge-queue-overview %}

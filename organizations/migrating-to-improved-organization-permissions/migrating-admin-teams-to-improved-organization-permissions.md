@@ -14,6 +14,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 49d0f81778f046ef9ce0f67dc4a678f09f5e4770 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrations for legacy admin teams
 
 By default, all organization members can create repositories. If you restrict [repository creation permissions](/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization) to organization owners, and your organization was created under the legacy organization permissions structure, members of legacy admin teams will still be able to create repositories.

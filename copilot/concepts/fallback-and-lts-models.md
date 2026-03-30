@@ -10,6 +10,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 65c29a1e5acfa51d642d1eb01a92ff628634cd6e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About base models
 
 > [!IMPORTANT]

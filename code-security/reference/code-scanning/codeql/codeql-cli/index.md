@@ -18,3 +18,7 @@ redirect_from:
   - /code-security/codeql-cli/using-the-advanced-functionality-of-the-codeql-cli
 contentType: reference
 ---
+
+<!-- English Revision: ca3c4ff2bed362dcf25408753b64fe3ee76f3828 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

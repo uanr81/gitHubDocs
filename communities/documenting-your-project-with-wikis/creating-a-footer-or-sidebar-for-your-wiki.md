@@ -16,6 +16,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: 59ba8029a8cec1a8f70c567555a16183d5b03c55 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating a footer
 
 {% data reusables.repositories.navigate-to-repo %}

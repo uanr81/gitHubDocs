@@ -17,6 +17,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 4668a126a53727c73556f76f7a2f75715e1121c1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## About authentication and user provisioning with Entra ID

@@ -11,6 +11,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 4aa1192ce54feb6107238dd84cdb440e7c77323b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > For an overview of {% data variables.copilot.copilot_coding_agent %}, see [AUTOTITLE](/copilot/concepts/about-copilot-coding-agent).
 

@@ -15,6 +15,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: a62fbe9db7328698faab354c8b9541ca5776e2e8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_codeql %} includes many queries for analyzing {% data variables.product.prodname_actions %} workflows. {% data reusables.code-scanning.codeql-query-tables.query-suite-behavior %}
 
 ## Built-in queries for {% data variables.product.prodname_actions %} analysis

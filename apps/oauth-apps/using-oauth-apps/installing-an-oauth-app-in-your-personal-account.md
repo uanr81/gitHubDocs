@@ -9,6 +9,10 @@ category:
   - Build and manage OAuth apps
 ---
 
+<!-- English Revision: 433cf1da557a09580fef5e4b287ee756c2ef8162 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About installing {% data variables.product.prodname_oauth_apps %} in your personal account
 
 {% data reusables.marketplace.marketplace-apps-only %}

@@ -16,6 +16,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 617dfcff5c979c4d7ac52ba044caca48d9daef26 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.emu-scim-note %}
 
 ## About team synchronization for enterprise accounts

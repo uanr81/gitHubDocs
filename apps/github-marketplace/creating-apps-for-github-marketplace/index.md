@@ -16,3 +16,7 @@ redirect_from:
   - /apps/publishing-apps-to-github-marketplace/creating-apps-for-github-marketplace
 ---
 
+<!-- English Revision: f26efb725d7646dbc0092cf3314d85ace61b84d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

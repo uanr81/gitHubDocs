@@ -9,6 +9,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/versioning-documentation
 ---
 
+<!-- English Revision: 20c0d459df0eafe1ef5892a14dff716fc432d1ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 On {% data variables.product.prodname_docs %}, we provide versions of our documentation that reflect the differences in UI and functionality across {% data variables.product.company_short %}'s major product offerings. Contributors can use versioning syntax to scope content to a specific product offering.
 
 Versioning syntax allows the reader to manually choose the version of the documentation that applies to the product they're using. {% data variables.product.prodname_docs %}' URLs can also include versioning information, which allows links from one version of {% data variables.product.prodname_docs %} to another to send the reader directly to documentation for the product they're using.

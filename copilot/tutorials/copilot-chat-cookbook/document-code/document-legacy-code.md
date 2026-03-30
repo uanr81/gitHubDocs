@@ -17,6 +17,10 @@ complexity:
 octicon: book
 contentType: tutorials
 ---
+
+<!-- English Revision: a5c930e0f32601f11455e4251ff04f6dd1a7f869 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Working with legacy code can be challenging for developers, especially when the code is complex or not well-documented. In such cases, it can be helpful to use Copilot Chat to explain unclear or complex code to other developers or to document it for future reference.
 
 ## Example scenario

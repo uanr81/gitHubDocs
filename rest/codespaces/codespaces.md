@@ -13,6 +13,10 @@ category:
   - Use Codespaces
 ---
 
+<!-- English Revision: 7686e9c423213df803cd6bd892f0f8cbee9bbeb7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_codespaces %}
 
 You can manage {% data variables.product.prodname_codespaces %} using the REST API. These endpoints are available for authenticated users, {% data variables.product.prodname_oauth_apps %}, and {% data variables.product.prodname_github_apps %}. For more information, see [AUTOTITLE](/codespaces).

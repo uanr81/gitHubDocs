@@ -17,6 +17,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 98740e78049f6e2c8fdbe562832d9cb9f77b3ddb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Setting up the {% data variables.product.prodname_codeql_cli %}
 
 {% data reusables.code-scanning.codeql-cli-version-ghes %}

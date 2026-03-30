@@ -13,6 +13,10 @@ shortTitle: Set up for organization
 contentType: how-tos
 ---
 
+<!-- English Revision: fa8b7007cb4a541329a916de1b623b8ae3d395a8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Joining {% data variables.product.prodname_sponsors %}
 
 {% data reusables.sponsors.you-can-be-a-sponsored-organization %} {% data reusables.sponsors.stripe-supported-regions %}

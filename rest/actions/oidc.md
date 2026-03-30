@@ -12,6 +12,10 @@ category:
   - Automate CI/CD workflows
 ---
 
+<!-- English Revision: d41dec68dae50afcab4bfcc98cb226a2f3824b26 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_actions %} OIDC
 
 You can use the REST API to query and manage a customization template for an OpenID Connect (OIDC) subject claim. For more information, see [AUTOTITLE](/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect).

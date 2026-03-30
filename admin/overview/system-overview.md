@@ -11,6 +11,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 8956b615f444422c83f283f45f3ab8d8d020eb6c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_ghe_server %}
 
 {% data reusables.enterprise.ghes-is-a-self-hosted-platform %} {% data reusables.enterprise.github-distributes-ghes %} For more information, see [AUTOTITLE](/admin/overview/about-github-enterprise-server).

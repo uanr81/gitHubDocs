@@ -14,6 +14,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 3f810785f56ebf6af5e506fe5079143a8f2065eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workload balance for a {% data variables.product.prodname_ghe_server %} cluster
 
 A {% data variables.product.prodname_ghe_server %} instance in a cluster configuration assigns each task to a node according to the node's role. This assignment is called an allocation.

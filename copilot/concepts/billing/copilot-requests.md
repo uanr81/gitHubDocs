@@ -17,6 +17,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 938c149c7011cfcc413205c0b2f40e20c1257c96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!IMPORTANT]
 > * {% data reusables.billing.pru-sku-split-notice %}
 > * Billing for premium requests began on June 18, 2025, for all paid {% data variables.product.prodname_copilot_short %} plans on {% data variables.product.prodname_dotcom_the_website %}, and on August 1, 2025, on {% data variables.enterprise.data_residency_site %}. The request counters were only set to zero for paid plans.

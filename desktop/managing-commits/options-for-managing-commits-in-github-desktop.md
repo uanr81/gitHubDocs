@@ -10,6 +10,10 @@ category:
   - Manage commits
 ---
 
+<!-- English Revision: 2e1977192da95ddfbc557137c02a1879972160e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About commit history in {% data variables.product.prodname_desktop %}
 
 When you're contributing changes to a repository, your commit history should tell an easy-to-follow story about how you arrived at the changes you've made. To help people review your work, and to make it easier for people to find when and why changes were introduced to a repository, we recommend you follow certain best practices, such as:

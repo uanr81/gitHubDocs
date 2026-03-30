@@ -15,6 +15,10 @@ category:
   - Create pull requests
 ---
 
+<!-- English Revision: a8c9f85046c67cc14d8f71545f16df3423ee915e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > When you change the base branch of your pull request, some commits may be removed from the timeline. Review comments may also become outdated, as the line of code that the comment referenced may no longer be part of the changes in the pull request.
 

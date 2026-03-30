@@ -19,3 +19,7 @@ children:
   - /deleting-a-github-app
 ---
 
+<!-- English Revision: 0403a7e5c9c89f9cd9b7da5214161ecdecb3ce95 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

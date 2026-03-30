@@ -14,6 +14,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 507e34b5184a7d5b9ecf9cb89fb4ded96e28190d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About deploy keys
 
 {% data reusables.repositories.deploy-keys %}

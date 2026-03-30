@@ -13,6 +13,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: e0b41a3a05b81a0ab8615ec6db1b473294f713d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can download a view as a _.tsv_ (tab-separated) file.
 
 1. On {% data variables.product.prodname_dotcom %}, navigate to the main page of your repository.

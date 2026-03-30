@@ -10,6 +10,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: bf8c4fae83c080a8fb79dff23a396bb945a2db06 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.issues.issue-fields-public-preview-note %}
 
 Issue fields appear in the right-hand sidebar of issues, alongside system fields like assignees, labels, and type. You can set values when creating or editing an issue. When you select an issue type while creating an issue, any fields pinned to that type automatically appear in the sidebar.

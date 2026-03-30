@@ -10,6 +10,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 564c0c2390259ada157edcbb2670b53f5d61da43 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About contexts
 
 {% data reusables.actions.actions-contexts-about-description %} Each context is an object that contains properties, which can be strings or other objects.

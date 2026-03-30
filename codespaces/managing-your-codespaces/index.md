@@ -12,3 +12,7 @@ children:
   - /reviewing-your-security-logs-for-github-codespaces
   - /managing-gpg-verification-for-github-codespaces
 ---
+
+<!-- English Revision: c520922560ef2540fe6ff76cea4047781caa6d27 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

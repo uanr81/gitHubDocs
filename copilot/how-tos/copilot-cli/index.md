@@ -63,3 +63,7 @@ includedCategories:
   - Build with Copilot CLI
   - Administer Copilot CLI
 ---
+
+<!-- English Revision: 66f076f253f7f22257caf84a38e9964b899e7997 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

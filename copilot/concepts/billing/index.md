@@ -16,3 +16,7 @@ redirect_from:
   - /copilot/concepts/copilot-billing
 contentType: concepts
 ---
+
+<!-- English Revision: 47db90b201d36f2e186527cefb841604fe864b24 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

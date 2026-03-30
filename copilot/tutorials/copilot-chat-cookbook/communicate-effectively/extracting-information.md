@@ -13,6 +13,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: 78ae6367d1805d2ff82508731768ec7ca1856f9a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.copilot.copilot_chat %} can help you extract key information from issues and discussions, making it easier to summarize and understand the content. You can ask {% data variables.copilot.copilot_chat_short %} to identify important details, such as action items, deadlines, or specific requests.
 
 ## Example scenario 1

@@ -22,6 +22,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 68d7bbf230a4b805561cc447143e6022d18ebc50 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can get started with your {% data variables.product.prodname_copilot_short %} plan by:
 
 * [Accessing {% data variables.copilot.copilot_free_short %}](#accessing-copilot-free)

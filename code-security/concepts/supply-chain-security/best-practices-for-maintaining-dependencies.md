@@ -12,6 +12,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: f51d1c92204345a9a4378d2982b41d3fb39f9155 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Best practices for maintaining dependencies
 
 Staying up to date on dependencies is crucial to maintaining a secure software environment. Here are some recommendations:

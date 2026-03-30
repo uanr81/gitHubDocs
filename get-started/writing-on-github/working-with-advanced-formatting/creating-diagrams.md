@@ -11,6 +11,10 @@ category:
   - Write and format content
 ---
 
+<!-- English Revision: d4140206c48f3d128b5700a2b37dcd0dcdde840b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About creating diagrams
 
 You can create diagrams in Markdown using four different syntaxes: mermaid, geoJSON, topoJSON, and ASCII STL. Diagram rendering is available in {% data variables.product.prodname_github_issues %}, {% data variables.product.prodname_discussions %}, pull requests, wikis, and Markdown files.

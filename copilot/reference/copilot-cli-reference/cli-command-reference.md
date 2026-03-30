@@ -12,6 +12,10 @@ redirect_from:
   - /copilot/reference/cli-command-reference
 ---
 
+<!-- English Revision: 95eb5d9a72d00fc805c341800a546826c25495b2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Command-line commands
 
 | Command                | Purpose                                            |

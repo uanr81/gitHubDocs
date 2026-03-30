@@ -14,6 +14,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: 0050b58658f8d5d0ee517c657b01f13fcbcf3dbd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the table layout
 
 {% data reusables.projects.about-table-layout %} For more information, see [AUTOTITLE](/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-table-layout).

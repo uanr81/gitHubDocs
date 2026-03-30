@@ -13,6 +13,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: a34997789809670c5ff1fd987f30b51010bbdbf5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows custom instructions to guide {% data variables.product.prodname_copilot %} to provide thorough, constructive code reviews focused on security, performance, and code quality.

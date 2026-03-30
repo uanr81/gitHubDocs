@@ -10,6 +10,10 @@ category:
   - Manage app and API access
 ---
 
+<!-- English Revision: 7d82cf60925f777b130ab0daf95e66b2098ddbda $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reviewing and revoking {% data variables.product.pat_v2 %}s
 
 Organization owners can view all {% data variables.product.pat_v2 %}s that can access resources owned by the organization. Organization owners can also revoke access by {% data variables.product.pat_v2 %}s. When a {% data variables.product.pat_v2 %} is revoked, SSH keys created by the token will continue to work and the token will still be able to read public resources within the organization.

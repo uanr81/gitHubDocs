@@ -15,6 +15,10 @@ category:
   - Manage, move, and archive a repository
 ---
 
+<!-- English Revision: 97ba4770d20165647a85ea7b88b2aa0cb02fab55 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.organizations.owners-and-admins-can %} delete an organization repository, and these users may be prevented from deleting a repository by an organization or enterprise policy. {% data reusables.organizations.new-repo-permissions-more-info %}
 
 Deleting a public repository will not delete any forks of the repository.

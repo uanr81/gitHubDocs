@@ -14,6 +14,10 @@ shortTitle: Refresh user access tokens
 category:
   - Authenticate with a GitHub App
 ---
+
+<!-- English Revision: 74ede039fe42f60c79eb02a9e6bb17db03121891 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About user access tokens that expire
 
 > [!NOTE]

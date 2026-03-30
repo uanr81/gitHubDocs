@@ -24,3 +24,7 @@ children:
   - /copilot-usage-metrics
 contentType: reference
 ---
+
+<!-- English Revision: e456fb0c7a7c8f55939013ae059f149d0f5e9ea2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

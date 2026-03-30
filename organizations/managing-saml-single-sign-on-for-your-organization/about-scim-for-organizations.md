@@ -11,6 +11,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: da61d58f81ee7a5f01de36ee5c7aa934340e3087 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!IMPORTANT] This article describes the SCIM integration for managing membership of organizations, available to **enterprises that use personal accounts on {% data variables.product.prodname_dotcom_the_website %}**. If you're looking for the SCIM integration for provisioning user accounts for **{% data variables.product.prodname_emus %}** or **{% data variables.product.prodname_ghe_server %}**, see [AUTOTITLE](/enterprise-cloud@latest/admin/managing-iam/provisioning-user-accounts-with-scim/configuring-scim-provisioning-for-users) or [AUTOTITLE](/enterprise-server@latest/admin/managing-iam/provisioning-user-accounts-with-scim/user-provisioning-with-scim-on-ghes).
 
 ## About SCIM for organizations

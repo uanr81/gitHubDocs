@@ -14,6 +14,10 @@ shortTitle: Search for repositories
 category:
   - Find repositories and resources
 ---
+
+<!-- English Revision: fa9f6ab2822e8b9e4de3a357c6b354c380fab535 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search for repositories globally across all of {% data variables.product.prodname_dotcom %}, or search for repositories within a particular organization. For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).
 
 To include forks in the search results, you will need to add `fork:true` or `fork:only` to your query. For more information, see [AUTOTITLE](/search-github/searching-on-github/searching-in-forks).

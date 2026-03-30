@@ -13,6 +13,10 @@ shortTitle: Transfer ownership
 category:
   - Set up your organization
 ---
+
+<!-- English Revision: 859b8a505d0cabeea76bf0ceea95d5fa6957c9df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghec %}
 
 > [!NOTE]

@@ -19,6 +19,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: 3b90589583839b172176ac0552dd15305608284c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > Treat your access tokens like passwords. For more information, see [Keeping your {% data variables.product.pat_generic %}s secure](#keeping-your-personal-access-tokens-secure).
 

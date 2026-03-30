@@ -17,6 +17,10 @@ shortTitle: Save repositories with stars
 category:
   - Explore and contribute
 ---
+
+<!-- English Revision: b2a5f0a36bd922e8dc00f7a0ddfe082801297e35 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search, sort, and filter your starred repositories and topics on your {% data variables.explore.your_stars_page %}.
 
 ## About stars

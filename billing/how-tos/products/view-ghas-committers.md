@@ -14,6 +14,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 728920ead6831786464545039caa1611082b603d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the "Advanced Security Committers" dashboard
 
 You can estimate the number of licenses your enterprise might need for {% data variables.product.prodname_GH_cs_and_sp %} with the "Advanced Security Committers" section of the site admin dashboard.

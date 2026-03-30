@@ -41,6 +41,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: 55bc1aa2a314d539cc5770ad15aa76926a2a46f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > **{% data variables.product.prodname_ghe_server %}** administrators should instead see [AUTOTITLE](/billing/how-tos/products/download-ghas-license-use).
 

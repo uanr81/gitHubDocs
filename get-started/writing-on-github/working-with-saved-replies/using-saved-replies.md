@@ -12,6 +12,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: 914c21838c6210bdb51035476e6f000eaa4bbfb4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.navigate-to-repo %}
 {% data reusables.repositories.sidebar-issue-pr %}
 1. Click the desired issue or pull request.

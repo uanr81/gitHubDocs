@@ -13,6 +13,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 9fd67070431d46ddb9f4985d77bc2f11042df2c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About runner scale sets
 
 A runner scale set is a group of homogeneous runners that can be assigned jobs from {% data variables.product.prodname_actions %}. The number of active runners owned by a runner scale set can be controlled by auto-scaling runner solutions such as {% data variables.product.prodname_actions_runner_controller %} (ARC).

@@ -14,6 +14,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 2735ac778868cf48c79c8683fdb4c0c349c387c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## 1. Get access to {% data variables.product.prodname_copilot %}
 
 There are a few ways that you can get access to {% data variables.product.prodname_copilot %}:

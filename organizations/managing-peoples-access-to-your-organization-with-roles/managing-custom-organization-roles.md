@@ -10,6 +10,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 3b2d19efb3e7a140a54d292605a0363b330d9ad2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About custom organization roles
 
 {% data reusables.organizations.custom-org-roles-intro %} For more information, see [AUTOTITLE](/organizations/managing-peoples-access-to-your-organization-with-roles/about-custom-organization-roles).

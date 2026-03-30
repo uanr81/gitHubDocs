@@ -11,6 +11,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: b15aaf6f86e65d1f331c91e8da20d54a1ab0b2cf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About blocking users
 
 The token used to authenticate the call must have the `admin:org` scope in order to make any blocking calls for an organization. Otherwise, the response returns `HTTP 404`.

@@ -14,6 +14,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: fc66db65a5888cf0f56daab00c5ea410db8a4dbd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE]

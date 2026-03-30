@@ -12,6 +12,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 63e8100e4f703635c7a1bfd3428549bd1be1c553 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.azure-emu-support-oidc %}
 
 ## About OIDC for Enterprise Managed Users

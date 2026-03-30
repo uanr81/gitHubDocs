@@ -8,6 +8,10 @@ shortTitle: Manage support entitlements
 contentType: how-tos
 ---
 
+<!-- English Revision: 9d470f9c2b916b2f6f4d6fd8e47a69e73c4066d7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About support entitlements
 
 People with support entitlements for your enterprise account can use the support portal to open, view, and comment on support tickets associated with the enterprise account.

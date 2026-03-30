@@ -16,6 +16,10 @@ shortTitle: List configured dependencies
 contentType: how-tos
 ---
 
+<!-- English Revision: 11b22154896f223aab58d9cb650cb468de8756d2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.enterprise-enable-dependabot %}
 
 ## Viewing dependencies monitored by {% data variables.product.prodname_dependabot %}

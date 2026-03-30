@@ -7,6 +7,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 4ffcd62c62ec1c54c753cabcff2c6e43f068ee57 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.repo-policy-rules-preview %}
 
 {% data reusables.enterprise.repo-policy-rules-intro %}

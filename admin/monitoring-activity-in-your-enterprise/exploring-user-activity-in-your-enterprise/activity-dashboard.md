@@ -14,6 +14,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: fda0cc21754baef2938fb222bc73f452927e1539 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The Activity dashboard provides weekly, monthly, and yearly graphs of the number of:
 
 * New pull requests

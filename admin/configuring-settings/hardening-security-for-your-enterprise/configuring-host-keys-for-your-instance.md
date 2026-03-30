@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: b13a5c304d76b54099bdb54c8aac1b59b643634f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About host keys for your instance
 
 Servers that accept SSH connections advertise one or more cryptographic host keys to securely identify the server to SSH clients. To confirm the server's identity during the initialization of a connection, clients store and verify the host key. For more information, see [SSH Host Key - What, Why, How](https://ssh.com/academy/ssh/host-key) on the SSH Academy website.

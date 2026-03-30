@@ -10,3 +10,7 @@ children:
   - /preparing-for-the-elasticsearch-upgrade
 shortTitle: Perform an upgrade
 ---
+
+<!-- English Revision: 29f5a3764cd14c125089f9f477f878edb25a845e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -15,6 +15,10 @@ contentType: how-tos
 category:
   - Secure and govern your enterprise
 ---
+
+<!-- English Revision: 6f516f8d3e2254628318b0a3233106267076c9ef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About subdomain isolation
 
 Subdomain isolation mitigates cross-site scripting and other related vulnerabilities. For more information, see [Cross-site scripting](https://en.wikipedia.org/wiki/Cross-site_scripting) on Wikipedia. We highly recommend that you enable subdomain isolation on {% data variables.location.product_location %}.

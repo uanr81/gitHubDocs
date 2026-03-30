@@ -14,6 +14,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 15a65ecbd7d9e47c211d0c491367b8c25a9dbe06 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.data-residency.when-you-adopt-data-residency %}
 
 Although your code and user data are stored within your chosen region, {% data variables.product.company_short %} may store certain types of data outside your region, and may need to transfer some data outside your region.

@@ -54,3 +54,7 @@ includedCategories:
   - Modernize applications
   - Roll Copilot out at scale
 ---
+
+<!-- English Revision: 314c40120a99ced0437e17945810ca4d5cd99a10 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

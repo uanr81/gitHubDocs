@@ -13,6 +13,10 @@ shortTitle: Set a theme
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: 12b5bd1676b1a7d6936617eee837e5dd757fe875 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 {% data reusables.desktop.mac-select-desktop-menu %}

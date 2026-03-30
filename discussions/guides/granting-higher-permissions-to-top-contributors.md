@@ -8,6 +8,10 @@ versions:
 shortTitle: Grant higher permissions
 ---
 
+<!-- English Revision: 2a9813273a81c293ae8f3f0e51c335a4d9551782 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## Introduction
 

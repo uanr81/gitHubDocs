@@ -24,3 +24,7 @@ children:
 redirect_from:
   - /code-security/dependabot/ecosystems-supported-by-dependabot
 ---
+
+<!-- English Revision: aa77339b8dfb3c63b52b558011a4e5b31e8fe3ec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

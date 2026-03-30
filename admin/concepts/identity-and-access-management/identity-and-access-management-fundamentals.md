@@ -15,6 +15,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 6f56c0d96b794083aa6fd6ff9fa180b0f5e5314d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What is IAM for {% data variables.product.github %}?
 
 {% ifversion ghec %}

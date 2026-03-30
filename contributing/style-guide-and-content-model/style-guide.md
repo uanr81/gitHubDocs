@@ -9,6 +9,10 @@ redirect_from:
   - /contributing/writing-for-github-docs/style-guide
 ---
 
+<!-- English Revision: 40475487708ccbc6493ac5d258496061f9ff96fc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--
 A condensed version of this style guide is available at `.github/instructions/style-guide-summary.instructions.md`, optimized for AI agents and quick reference. If you make significant changes to this full guide, update the summary file as well.
 -->

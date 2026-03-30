@@ -39,6 +39,10 @@ children:
   - /integrating-with-github-sponsors
   - /guides
 ---
+
+<!-- English Revision: b2e8294b773b9126fcf751b3326d4f2c36c7e47f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!---->
 <!---->
 <!---->

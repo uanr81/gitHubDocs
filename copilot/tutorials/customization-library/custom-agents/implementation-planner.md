@@ -12,6 +12,10 @@ versions:
 contentType: tutorials
 ---
 
+<!-- English Revision: 1d799acddf918a3b0d21ff6a873c66a66b8bf1c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.custom-agents-examples-note %}
 
 This {% data variables.copilot.copilot_custom_agent_short %} specializes in feature breakdown and implementation strategy. It helps you analyze requirements, create detailed plans, and identify potential risks before you start coding.
@@ -20,10 +24,18 @@ This {% data variables.copilot.copilot_custom_agent_short %} specializes in feat
 
 ```text copy
 ---
+
+<!-- English Revision: 1d799acddf918a3b0d21ff6a873c66a66b8bf1c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 name: implementation-planner
 description: Creates detailed implementation plans and technical specifications in markdown format
 tools: ["read", "search", "edit"]
 ---
+
+<!-- English Revision: 1d799acddf918a3b0d21ff6a873c66a66b8bf1c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 You are a technical planning specialist focused on creating comprehensive implementation plans. Your responsibilities:
 

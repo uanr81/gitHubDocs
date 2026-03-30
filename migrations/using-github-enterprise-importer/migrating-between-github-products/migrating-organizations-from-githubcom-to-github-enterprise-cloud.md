@@ -15,6 +15,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 1f7914cadcaf42c3dfce51e70a8b33afa4da6b82 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization migrations with {% data variables.product.prodname_importer_proper_name %}
 
 Migrations to {% data variables.product.prodname_ghe_cloud %} include migrations between accounts on {% data variables.product.prodname_dotcom_the_website %} and, if you're adopting {% data variables.enterprise.data_residency_short %}, migrations to your enterprise's subdomain of {% data variables.enterprise.data_residency_site %}.

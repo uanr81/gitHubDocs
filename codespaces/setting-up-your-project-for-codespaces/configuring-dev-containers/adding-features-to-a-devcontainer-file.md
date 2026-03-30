@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: a837c5b0e3dcf258b24cccbdc99cbc8d1b866376 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.codespaces.about-features %} Use the tabs in this article to display instructions for each of these ways of adding features.
 
 ## Adding features to a `devcontainer.json` file

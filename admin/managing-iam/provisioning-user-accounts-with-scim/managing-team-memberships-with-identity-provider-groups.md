@@ -19,6 +19,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: dbac9ec508b6e46413058a98393f4841110d6c26 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.scim.ghes-beta-note %}
 
 ## About team management with {% ifversion ghec %}{% data variables.product.prodname_emus %}{% else %}SCIM{% endif %}

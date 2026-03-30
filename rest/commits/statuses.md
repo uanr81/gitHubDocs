@@ -12,6 +12,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: 27135f7bf54653a7a3b0d593f81e9e920a54896f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About commit statuses
 
 You can use the REST API to allow external services to mark commits with an `error`, `failure`, `pending`, or `success` state, which is then reflected in pull requests involving those commits. Statuses can also include an optional `description` and `target_url`, and we highly recommend providing them as they make statuses much more useful in the GitHub UI.

@@ -12,6 +12,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: c796e58ef9925ee05a954f1bc3cd0fc70b74a4cc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.about-artifact-log-retention %}
 
 ## Setting the retention period for an organization

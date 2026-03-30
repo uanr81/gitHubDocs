@@ -21,3 +21,7 @@ children:
   - browsing-security-advisories-in-the-github-advisory-database
   - editing-security-advisories-in-the-github-advisory-database
 ---
+
+<!-- English Revision: 611a0ef7e66982a15b3a609a388072525af2eecf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

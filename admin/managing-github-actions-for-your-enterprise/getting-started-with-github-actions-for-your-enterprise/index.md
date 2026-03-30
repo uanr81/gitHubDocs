@@ -16,3 +16,7 @@ redirect_from:
   - /admin/github-actions/getting-started-with-github-actions-for-your-enterprise
 ---
 
+<!-- English Revision: c262a9e3536a7b34debb260031ec2fcc961db3de $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

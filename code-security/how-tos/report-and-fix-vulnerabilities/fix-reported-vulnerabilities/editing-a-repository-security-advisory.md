@@ -15,6 +15,10 @@ contentType: how-tos
 shortTitle: Edit repository advisories
 ---
 
+<!-- English Revision: cc59cfc953ec3e6bf8d83e6f00b1f47902d51b75 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.repository-level-advisory-note %}
 
 ## Editing a security advisory

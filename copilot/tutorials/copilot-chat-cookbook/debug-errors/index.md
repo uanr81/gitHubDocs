@@ -13,3 +13,7 @@ children:
   - /diagnose-test-failures
 contentType: tutorials
 ---
+
+<!-- English Revision: 108e190f9229f972c8380e07c1425b851ca577ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

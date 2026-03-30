@@ -27,3 +27,7 @@ children:
   - /initiating-a-failover-to-your-replica-cluster
 ---
 
+<!-- English Revision: da9da538ff7874df9c833b2e7488f3a8f95cbb93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

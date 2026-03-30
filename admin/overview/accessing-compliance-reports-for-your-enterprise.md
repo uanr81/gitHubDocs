@@ -10,6 +10,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 27fd802911345134334ea382f978d26cfc65dd99 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.company_short %}'s compliance reports
 
 You can access {% data variables.product.company_short %}'s compliance reports in your enterprise settings.

@@ -19,6 +19,10 @@ category:
   - Manage your email
 ---
 
+<!-- English Revision: 8d3f274a3050662adefb0b1dd55d5f2f5a14b5a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Verifying your email address
 
 {% data reusables.user-settings.access_settings %}

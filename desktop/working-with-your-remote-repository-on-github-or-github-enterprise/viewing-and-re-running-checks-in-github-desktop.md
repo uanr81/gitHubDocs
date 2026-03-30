@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: fbb572b3c7520a408ea397ba8878749b175a5409 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About checks in {% data variables.product.prodname_desktop %}
 
 {% data variables.product.prodname_desktop %} displays the status of checks that have run in your pull request branches. The checks badge next to the branch name will display the _pending, passing,_ or _failing_ state of the checks. You can also re-run all, failed, or individual checks when viewing the status of the checks in {% data variables.product.prodname_desktop %}. For more information on setting up checks in your repository, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks).

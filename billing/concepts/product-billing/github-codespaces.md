@@ -22,6 +22,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: 9930b2ab4d802055d0a4ab3ad3f8d8f44bef5b6f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How use of {% data variables.product.prodname_github_codespaces %} is measured
 
 A {% data variables.product.prodname_github_codespaces %} instance (a "codespace") incurs two types of charges.

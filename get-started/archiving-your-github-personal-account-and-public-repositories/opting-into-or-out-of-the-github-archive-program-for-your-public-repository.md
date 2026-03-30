@@ -13,6 +13,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: b18cb4534a2729ddbe3d3d7d8e4c1b5ce9f60e1a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.repositories.about-github-archive-program %} For more information, see [AUTOTITLE](/repositories/archiving-a-github-repository/about-archiving-content-and-data-on-github#about-the-github-archive-program).
 
 If you opt out of the {% data variables.product.prodname_archive %} for a repository, the repository will be excluded from any long-term archives that {% data variables.product.prodname_dotcom %} may create in the future.

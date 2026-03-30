@@ -13,6 +13,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 81f69330f089e94843e508cd615ceca14625e590 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About package installation

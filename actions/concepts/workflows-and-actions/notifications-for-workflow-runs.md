@@ -13,6 +13,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 73bfa68f50d477da1eefcc8098eca92ac8fcc4a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you enable email or web notifications for {% data variables.product.prodname_actions %}, you'll receive a notification when any workflow runs that you've triggered have completed. The notification will include the workflow run's status (including successful, failed, neutral, and canceled runs). You can also choose to receive a notification only when a workflow run has failed. For more information about enabling or disabling notifications, see [AUTOTITLE](/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications).
 
 Notifications for scheduled workflows are sent to the user who initially created the workflow.

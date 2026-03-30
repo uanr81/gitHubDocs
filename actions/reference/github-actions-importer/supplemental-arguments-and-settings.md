@@ -14,6 +14,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: a0505f656b9d5617df80e58b8c9575c1310c2dc4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article provides general information for configuring {% data variables.product.prodname_actions_importer %}'s supplemental arguments and settings, such as optional parameters, path arguments, and network settings.
 
 ## Optional parameters

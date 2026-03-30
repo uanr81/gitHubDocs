@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: b96bbca6caa1f12b55e84d97769b209c3aa23c88 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing {% data variables.product.prodname_actions %} metrics for your organization
 
 {% data reusables.actions.actions-metrics-discrepancy-note %}

@@ -13,6 +13,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: d4f636fa9d7d0913b5914a79b086a87c1695ab90 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 To migrate repositories from Azure DevOps to {% data variables.product.github %}, you need sufficient access to the **source** (an organization on Azure DevOps) and the **destination** (an organization on {% data variables.product.github %}). After you complete the steps in this article, your access and permissions will ready for your migration.
 
 ## Decide who will perform the migration

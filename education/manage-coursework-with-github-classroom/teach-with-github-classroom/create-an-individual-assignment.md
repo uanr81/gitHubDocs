@@ -12,6 +12,10 @@ category:
   - Create and manage assignments
 ---
 
+<!-- English Revision: 24ed3a55a90289cba40418f6e7ab2338ae3b1ad2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About individual assignments
 
 {% data reusables.classroom.assignments-individual-definition %}

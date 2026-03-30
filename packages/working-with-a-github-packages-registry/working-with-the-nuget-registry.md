@@ -16,6 +16,10 @@ versions:
 shortTitle: NuGet registry
 ---
 
+<!-- English Revision: e3dd8c7f8f36ee2e6e6ff57cff057e36986a1f13 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 {% data reusables.package_registry.admins-can-configure-package-types %}

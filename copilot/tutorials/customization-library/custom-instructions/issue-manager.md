@@ -13,6 +13,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: cb4f4b0ba3f18a00965995d907fc58ee8a34f103 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows custom instructions to guide {% data variables.product.prodname_copilot %} to create well-structured, actionable {% data variables.product.prodname_dotcom %} issues and provide effective issue management.

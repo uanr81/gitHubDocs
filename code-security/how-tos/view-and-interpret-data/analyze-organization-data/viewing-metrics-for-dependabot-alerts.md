@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/security-overview/viewing-metrics-for-dependabot-alerts
 ---
 
+<!-- English Revision: 29dc7533836776b4bbb48092518b8479e3ca462b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can view metrics for {% data variables.product.prodname_dependabot_alerts %} to track and prioritize vulnerabilities across your organization. For more information about the available metrics and how to use them, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-metrics-for-dependabot-alerts).
 
 This article explains how to access and view these metrics for your organization.

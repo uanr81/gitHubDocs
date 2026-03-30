@@ -13,6 +13,10 @@ versions:
 shortTitle: Migration to Container registry
 ---
 
+<!-- English Revision: 89dc5e2c920a4ddbfbebbdec92850ce96464a2a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.container-registry-ghes-beta %}
 
 ## About the {% data variables.product.prodname_container_registry %}

@@ -10,6 +10,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 10d73eb8baff801b53e20c5cbe7bbf275ef8dc11 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About required access for {% data variables.product.prodname_importer_proper_name %}
 
 {% data reusables.enterprise-migration-tool.required-access-intro %}

@@ -10,6 +10,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: f2c930b5dd3959ad25ec7917de1045404a07de87 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About policies for {% data variables.product.prodname_copilot_short %}
 
 When you assign a {% data variables.product.prodname_copilot_short %} license to a member of your organization or enterprise, you can control the features they can use under that license with {% data variables.product.prodname_copilot_short %} policies.

@@ -14,6 +14,10 @@ allowTitleToDifferFromFilename: true
 category:
   - Manage projects
 ---
+
+<!-- English Revision: 2d31b64d81dbcafb048e35ecdc445b7f05c6d93c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 After you disable organization-wide projects, it won’t be possible to create new projects at the organization level, and any existing organization-level projects will become inaccessible at their previous URLs. {% ifversion projects-v1 %}These settings apply to {% data variables.projects.projects_v2 %} and {% data variables.projects.projects_v1_boards %}. {% data variables.projects.projects_v1_boards_caps %} in repositories in the organization are not affected.{% endif %}
 
 {% ifversion projects-v1 %}

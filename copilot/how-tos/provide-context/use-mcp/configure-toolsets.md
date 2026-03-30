@@ -12,6 +12,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: f093ddb98f12eff5a33b79cc0da6f3c7a7a5a144 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.github %} MCP server includes default toolsets (`repos`, `issues`, and `pull_requests`) that are enabled automatically. You can customize toolset configuration by:
 
 * **Enabling individual toolsets** such as `actions`, `code_security`, or `secret_protection`

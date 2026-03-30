@@ -9,6 +9,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 8085bb9113ad110b82502981590e6a906589752e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can access most objects in GitHub (users, issues, pull requests, etc.) using either the REST API or the GraphQL API. You can find the **global node ID** of many objects from within the REST API and use these IDs in your GraphQL operations. For more information, see [Preview GraphQL API Node IDs in REST API resources](https://developer.github.com/changes/2017-12-19-graphql-node-id/).
 
 > [!NOTE]

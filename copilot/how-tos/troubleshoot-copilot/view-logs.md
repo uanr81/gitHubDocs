@@ -18,6 +18,10 @@ category:
   - Troubleshooting Copilot
 ---
 
+<!-- English Revision: 46182cfe5768eb1377353a656d0dcffb38b97e10 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% jetbrains %}
 
 ## Collecting log files

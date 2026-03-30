@@ -22,3 +22,7 @@ children:
   - /managing-moderators-in-your-organization
 shortTitle: Manage organization roles
 ---
+
+<!-- English Revision: fa91047aca835580642d798b605d8141f8cd0cef $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

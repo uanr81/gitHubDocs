@@ -9,6 +9,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 71e66a227564d88202b774b724d984d35da39d19 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.codeql-cli-version-ghes %}
 
 ## About {% data variables.product.prodname_codeql %} packs

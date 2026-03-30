@@ -15,6 +15,10 @@ category:
   - Secure your workflows
 ---
 
+<!-- English Revision: 0031fe057e8976aaa56194abb5f90504ae493946 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Overview

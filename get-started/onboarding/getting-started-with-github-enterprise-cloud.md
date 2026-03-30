@@ -8,6 +8,10 @@ category:
   - Set up your account on GitHub
 ---
 
+<!-- English Revision: 7a85bde98947ece99928db4352946bedae08db44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_enterprise %}
 
 {% data variables.product.github %} provides two types of Enterprise products:

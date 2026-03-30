@@ -15,3 +15,7 @@ redirect_from:
   - /copilot/how-tos/administer
 contentType: how-tos
 ---
+
+<!-- English Revision: 5f456fdca976730708cc6863b6c97e498fc6783f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -9,6 +9,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 60a4c82afc1d0136206471c8e6ffb7934356fd91 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Are you a law enforcement officer conducting an investigation that may involve user content hosted on GitHub?
 Or maybe you're a privacy-conscious person who would like to know what information we share with law enforcement and under what circumstances.
 Either way, you're on the right page.

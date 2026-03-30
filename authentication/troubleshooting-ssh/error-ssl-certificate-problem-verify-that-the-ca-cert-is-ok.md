@@ -12,6 +12,10 @@ shortTitle: SSL certificate problem
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: e1b0499e24856c2a546714a45ca1fb3d5aa735ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The error you receive may look like the following:
 
 ```shell

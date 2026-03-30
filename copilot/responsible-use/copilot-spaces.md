@@ -9,6 +9,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: bfb637064135a2ce29980adf33a0703adb931027 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About GitHub Copilot Spaces
 
 Copilot Spaces let you organize the context that Copilot Chat uses to answer your questions. Spaces can include repositories, code, pull requests, issues, free-text content like transcripts or notes, images, and file uploads. You can ask Copilot questions grounded in that context, or share the space with your team to support collaboration and knowledge sharing. Spaces can also be accessed directly from the IDE via the remote GitHub MCP server.

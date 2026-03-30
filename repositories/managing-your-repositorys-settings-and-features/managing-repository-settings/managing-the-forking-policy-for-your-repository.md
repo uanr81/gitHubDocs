@@ -15,6 +15,10 @@ shortTitle: Manage the forking policy
 category:
   - Manage access and repository policies
 ---
+
+<!-- English Revision: 8b162aa63446f65e9ac78fd29d0b83c94ab8f84b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 An organization owner must allow forks of private{% ifversion ghes or ghec %} and internal{% endif %} repositories on the organization level before you can allow or disallow forks for a specific repository. For more information, see [AUTOTITLE](/organizations/managing-organization-settings/managing-the-forking-policy-for-your-organization).
 
 You can help prevent sensitive information from being exposed by disabling the ability to fork repositories in your organization. For more information, see [AUTOTITLE](/code-security/getting-started/best-practices-for-preventing-data-leaks-in-your-organization).

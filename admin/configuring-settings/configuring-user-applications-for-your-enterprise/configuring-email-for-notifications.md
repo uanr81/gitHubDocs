@@ -19,6 +19,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: d36c7be37d96153d2d8e088c1e002a92045ae9c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Configuring SMTP for your enterprise
 
 {% data reusables.enterprise_site_admin_settings.email-settings %}

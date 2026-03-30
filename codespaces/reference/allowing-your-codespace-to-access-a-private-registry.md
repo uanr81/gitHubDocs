@@ -10,6 +10,10 @@ redirect_from:
 shortTitle: Access a private registry
 ---
 
+<!-- English Revision: 9e3e2f676e9309bf87925198643e34cf84a9363b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About private registries and {% data variables.product.prodname_github_codespaces %}
 
 A registry is a secure space for storing, managing, and fetching container images or other packages. There are many examples of registries, such as:

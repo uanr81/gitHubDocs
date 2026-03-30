@@ -8,6 +8,10 @@ shortTitle: Authenticating to repositories
 contentType: reference
 ---
 
+<!-- English Revision: 2bb55d1725fdff58aeaf5d0526bf2242d36dc446 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you create a codespace for a repository, you can generally use `git pull` and `git push` to pull and push changes to that repository without any additional authentication. However, occasionally you may see authentication errors when trying to run these operations.
 
 You may also get errors if you are trying to interact with a repository other than the one from which you created the codespace.

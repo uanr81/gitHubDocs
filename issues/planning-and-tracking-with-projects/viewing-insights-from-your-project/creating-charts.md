@@ -10,6 +10,10 @@ category:
   - Customize project views and insights
 ---
 
+<!-- English Revision: 74e21d0e5b64179d5cbaef661980e1216c5778a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.projects.access-insights %}
 1. In the menu on the left, click **New chart**.
 1. Optionally, to change the name of the new chart, click {% octicon "triangle-down" aria-label="The triangle icon" %}, type a new name, and press <kbd>Return</kbd>.

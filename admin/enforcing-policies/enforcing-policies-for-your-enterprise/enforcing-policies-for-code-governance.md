@@ -11,6 +11,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 201bdede9d38cc0d2631ac12a6bfa1baca2160d1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data reusables.enterprise-onboarding.rulesets-intro %}

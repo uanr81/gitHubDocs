@@ -10,4 +10,8 @@ category:
   - Use Copilot and AI services
 ---
 
+<!-- English Revision: 636e16e04c275a5b908201e73bcc7d45bb000f73 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- Content after this section is automatically generated -->

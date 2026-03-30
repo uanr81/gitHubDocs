@@ -18,6 +18,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 903a381895a9240857e3c6c0db2b0c5bf752dd44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can track your monthly usage of premium requests to help you get the most value from your {% data variables.product.prodname_copilot_short %} plan.
 
 > [!NOTE]

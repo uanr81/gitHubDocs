@@ -15,6 +15,10 @@ category:
   - Manage payments for your Marketplace app
 ---
 
+<!-- English Revision: fb58907953b03bebf1fd96aef324c79b8b048235 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 For more information about upgrading and downgrading as it relates to billing, see [AUTOTITLE](/apps/github-marketplace/using-the-github-marketplace-api-in-your-app).

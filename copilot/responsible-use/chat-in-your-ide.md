@@ -17,6 +17,10 @@ category:
   - Responsible use
 ---
 
+<!-- English Revision: 3b6258ed84d06fe0860f18e401e273c712c0f6ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% vscode %}
 
 {% data reusables.rai.copilot.about-copilot-chat-ide %}

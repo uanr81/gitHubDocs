@@ -14,6 +14,10 @@ versions:
 category:
   - Create pull requests
 ---
+
+<!-- English Revision: 0a2476e41dfbbbbd1cdc20a3fb5eaebc291817ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About branches
 
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.

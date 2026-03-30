@@ -15,6 +15,10 @@ category:
   - Maintain and share your app
 ---
 
+<!-- English Revision: eee359e6f0735796f58f27d52b04db75e4b8cbfa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About transferring {% data variables.product.prodname_github_apps %}
 
 The owner of a {% data variables.product.prodname_github_app %} registration can transfer ownership of the {% data variables.product.prodname_github_app %} registration to another account. App managers can also transfer ownership of the {% data variables.product.prodname_github_app %} registration. For more information about app managers, see [AUTOTITLE](/apps/maintaining-github-apps/about-github-app-managers).

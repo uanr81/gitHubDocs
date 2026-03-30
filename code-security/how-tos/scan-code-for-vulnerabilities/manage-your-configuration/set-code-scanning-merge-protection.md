@@ -13,6 +13,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3c682d2a9e43f53e51c0f493cc4354c5fa1a2078 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Creating a merge protection ruleset for a repository
 
 {% data reusables.repositories.navigate-to-repo %}

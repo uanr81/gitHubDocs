@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/dependabot/working-with-dependabot/setting-dependabot-to-run-on-self-hosted-runners-using-arc
 ---
 
+<!-- English Revision: 0c334ca7a31dd2cda934a5049d85ce2ed766b51e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Working with the {% data variables.product.prodname_actions_runner_controller %} (ARC)
 
 This article provides step-by-step instructions for setting up ARC on a Kubernetes cluster and configuring {% data variables.product.prodname_dependabot %} to run on self-hosted action runners. The article:

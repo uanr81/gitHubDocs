@@ -11,6 +11,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 297716c55db10a318da8e5f0520b1b1b3395f8b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enterprises and cost centers
 
 There’s no limit to the number of enterprises or cost centers you can connect to a single Azure subscription.

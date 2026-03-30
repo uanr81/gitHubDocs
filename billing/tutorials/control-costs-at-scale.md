@@ -14,6 +14,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 9d4b1085460c19bc76c6b3176acae29659f3fa8c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Cost centers help you track and control {% data variables.product.github %} costs by mapping them to your company's financial structure.
 
 This tutorial guides you through planning, creating, and managing cost centers using both the user interface and the REST API, helping you decide which approach best fits your organization's needs.

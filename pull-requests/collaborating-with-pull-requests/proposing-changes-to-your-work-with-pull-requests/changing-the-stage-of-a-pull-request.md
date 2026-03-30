@@ -15,6 +15,10 @@ shortTitle: Change the state
 category:
   - Create pull requests
 ---
+
+<!-- English Revision: c9ade7970c800e86cede2e2f9159e463189ed2dc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Marking a pull request as ready for review
 
 {% data reusables.pull_requests.mark-ready-review %}

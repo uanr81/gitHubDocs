@@ -12,6 +12,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: 7cdb00a808738e864659cec33252065df052a1f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About hover cards
 
 When you're reading an article on {% data variables.product.prodname_docs %} and find a link to another article, you can open a hover card to get more information about the article. The hover card provides basic information about the article, so you can determine whether it will be useful to you without leaving the article you're reading.

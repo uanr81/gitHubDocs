@@ -8,6 +8,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 77063af6730a1eb5cf823657e6d49b4d65c28a37 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_ghe_cloud %} is a deployment option for {% data variables.product.prodname_enterprise %}, adding advanced features to {% data variables.product.prodname_dotcom %}, including:
 
 * SAML authentication

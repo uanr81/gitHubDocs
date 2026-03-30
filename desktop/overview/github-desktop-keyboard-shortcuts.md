@@ -15,6 +15,10 @@ versions:
 category:
   - Configure and customize GitHub Desktop
 ---
+
+<!-- English Revision: ddc0d04af2d5989e926153b33af2f9289c70ef03 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 GitHub Desktop keyboard shortcuts on macOS

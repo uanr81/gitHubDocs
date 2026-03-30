@@ -16,6 +16,10 @@ category:
   - Track Copilot usage
 ---
 
+<!-- English Revision: d9b8eec833671b3358d8be3b22f6ffedcb72e408 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 After you’ve viewed the {% data variables.product.prodname_copilot_short %} usage metrics dashboard, you can use this article to interpret each chart and identify opportunities to increase adoption and engagement.
 
 ## Reviewing overall usage trends

@@ -14,6 +14,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: fca68e170fe71ccc232d8f77bd78a5fdf23f40ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 If your organization is owned by an enterprise account, you can share actions and reusable workflows within your enterprise, without publishing them publicly, by allowing {% data variables.product.prodname_actions %} workflows to access an internal or private repository that contains the action or reusable workflow.

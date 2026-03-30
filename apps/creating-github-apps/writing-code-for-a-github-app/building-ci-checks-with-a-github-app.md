@@ -15,6 +15,10 @@ versions:
 category:
   - Write code for a GitHub App
 ---
+
+<!-- English Revision: 36a6a68f1f2288d42884fb24e75f35f3acdcce8d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Introduction
 
 This tutorial demonstrates how to build a continuous integration (CI) server that runs tests on new code that's pushed to a repository. The tutorial shows how to build and configure a {% data variables.product.prodname_github_app %} to act as a server that receives and responds to `check_run` and `check_suite` webhook events using {% data variables.product.prodname_dotcom %}'s REST API.

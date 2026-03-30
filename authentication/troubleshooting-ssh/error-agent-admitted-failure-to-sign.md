@@ -14,6 +14,10 @@ shortTitle: Agent failure to sign
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 8d9cc3cc9ffb48937ad43c1d0fc352347816b0f9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When trying to SSH into {% data variables.location.product_location %} on a Linux computer, you may see the following message in your terminal:
 
 ```shell

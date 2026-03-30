@@ -15,6 +15,10 @@ shortTitle: Manage Dependabot PRs
 contentType: how-tos
 ---
 
+<!-- English Revision: 6f61cce589142c1ad9560099a6abbe08301a36d4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.dependabot.enterprise-enable-dependabot %}
 
 ## Viewing {% data variables.product.prodname_dependabot %} pull requests

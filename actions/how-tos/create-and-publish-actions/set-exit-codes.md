@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 41c26d75630803c5364374914da110a7a5490496 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About exit codes
@@ -25,6 +29,10 @@ contentType: how-tos
 
 Exit status | Check run status | Description
 ------------|------------------|------------
+
+<!-- English Revision: 41c26d75630803c5364374914da110a7a5490496 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `0` | `success` | The action completed successfully and other tasks that depend on it can begin.
 Nonzero value (any integer but 0)| `failure` | Any other exit code indicates the action failed. When an action fails, all concurrent actions are canceled and future actions are skipped. The check run and check suite both get a `failure` status.
 

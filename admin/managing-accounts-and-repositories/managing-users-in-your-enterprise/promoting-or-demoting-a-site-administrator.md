@@ -15,6 +15,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: bca52a5f454aeb0797f206b13d98ec77af158181 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] For information about promoting a user to an organization owner, see the `ghe-org-admin-promote` section of [AUTOTITLE](/admin/configuration/configuring-your-enterprise/command-line-utilities#ghe-org-admin-promote).
 
 ## Considerations with external authentication

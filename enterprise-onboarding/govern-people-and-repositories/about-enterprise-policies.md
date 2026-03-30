@@ -7,6 +7,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: e9aea232f502c94ed2a50f507744a8b0021435d8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.about-policies %}
 
 You can view the policies available to your enterprise on the **Policies** tab in your enterprise settings.

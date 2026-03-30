@@ -12,6 +12,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 21750db34a98d05db0c386baa2686d87a7078cd5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Using the administrative shell, you can install an upgrade package with the `ghe-upgrade` utility.
 
 If you're running back-to-back feature version upgrades, you must ensure background jobs are complete before proceeding with the following upgrade to a feature release. {% data variables.product.prodname_dotcom %} recommends waiting for any background upgrade tasks to complete before upgrading a second time. See [AUTOTITLE](/admin/upgrading-your-instance/preparing-to-upgrade/overview-of-the-upgrade-process) and [AUTOTITLE](/admin/enterprise-management/updating-the-virtual-machine-and-physical-resources/upgrade-requirements).

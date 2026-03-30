@@ -11,6 +11,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: a0a8b96961f8cc3da353c9473287e00ae56a6be5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About your {% data variables.product.github %} profile
 
 Your profile is how other people discover and learn about you on {% data variables.product.github %}. You can customize your profile to highlight your best work and share more about yourself.

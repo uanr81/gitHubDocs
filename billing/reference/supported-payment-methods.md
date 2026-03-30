@@ -11,6 +11,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: 5d1f842933c98a88d5a13638c36b68c66e3bfd64 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Metered or usage-based billing options
 
 The supported payment methods for metered billing:

@@ -12,3 +12,7 @@ children:
   - /analyzing-how-your-team-works-with-server-statistics
 shortTitle: Monitor user activity
 ---
+
+<!-- English Revision: 5439a8754baf0e18691f733d36cc61d598fa6174 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

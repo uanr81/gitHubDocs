@@ -30,6 +30,10 @@ category:
   - Get started with billing
 ---
 
+<!-- English Revision: f3d8087f44e45face3575ec51d9bfd2473f5a8ee $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--
 Audience: All users
 JTBD: When I decide I want to pay for increased access, I need to understand what and how GitHub will charge me, so that I feel confident that I have been billed correctly and don't get any surprises. -->

@@ -10,6 +10,10 @@ category:
   - Customize your experience
 ---
 
+<!-- English Revision: 1b0e02a50adf86ae7f7d55ee89994ec6ffb27b74 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.command-palette.beta-note %}
 
 {% data reusables.command-palette.default %}

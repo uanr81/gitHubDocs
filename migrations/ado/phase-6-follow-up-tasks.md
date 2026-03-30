@@ -10,6 +10,10 @@ category:
   - Migrate from Azure DevOps
 ---
 
+<!-- English Revision: 48dd4b4fbdd69dc86cdb97886ce5f3935fc776b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Checking the migration status
 
 First, check whether your migration succeeded or failed.

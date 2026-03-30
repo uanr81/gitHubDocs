@@ -20,6 +20,10 @@ category:
   - Document your project with wikis
 ---
 
+<!-- English Revision: d0eec041a12ededf34bc2a885b0a2eab3d584667 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Adding links
 
 You can create links in wikis using one of the following formats. For example:

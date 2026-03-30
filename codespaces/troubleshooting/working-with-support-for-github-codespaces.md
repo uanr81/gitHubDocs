@@ -10,6 +10,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: 06e74d6979587a036cc09ba8b093849fcb58e0c1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Before support can help you with problems with codespaces, you need to know the permanent name of the codespace and its codespaces ID (identifier). In addition, support may ask you to share some logs with them. For more information, see [AUTOTITLE](/codespaces/troubleshooting/github-codespaces-logs) and [AUTOTITLE](/support/learning-about-github-support/about-github-support).
 
 ## Codespace names

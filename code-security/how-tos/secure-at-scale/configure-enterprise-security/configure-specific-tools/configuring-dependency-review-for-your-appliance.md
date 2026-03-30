@@ -11,6 +11,10 @@ redirect_from:
 contentType: how-tos
 ---
 
+<!-- English Revision: ecedc3d429d0b95163d05600efaefd76b5714e6e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dependency review
 
 {% data reusables.dependency-review.feature-overview %}

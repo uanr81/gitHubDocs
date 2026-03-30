@@ -20,6 +20,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: 6ff2f93b0dbe7a29ccf2b438c5be53cd29964cf3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About custom actions

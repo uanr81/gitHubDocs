@@ -17,6 +17,10 @@ versions:
 category:
   - Work with forks
 ---
+
+<!-- English Revision: 9c6d6c1f79bdde12d42548e4effb46a058d8cc1b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About forks
 
 {% data reusables.repositories.fork-definition-long %} For more information, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/working-with-forks).

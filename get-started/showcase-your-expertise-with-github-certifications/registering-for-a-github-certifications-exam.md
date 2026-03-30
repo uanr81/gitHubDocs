@@ -9,6 +9,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: 91e4e987ade8704d888c1dc026e25f5a70ed88a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghec %}
 
 > [!NOTE]

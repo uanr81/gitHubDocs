@@ -13,6 +13,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 5d37c8bb5d2fef62e81dc85dc24cbcd77f2e4112 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About high availability replication for clusters
 
 You can provide protection against disruption in a datacenter or cloud region by configuring a cluster deployment of {% data variables.product.prodname_ghe_server %} for high availability. In a high availability configuration, an identical set of replica nodes sync with the nodes in your active cluster. If hardware or software failures affect the datacenter with your active cluster, you can manually fail over to the replica nodes and continue processing user requests, minimizing the impact of the outage.

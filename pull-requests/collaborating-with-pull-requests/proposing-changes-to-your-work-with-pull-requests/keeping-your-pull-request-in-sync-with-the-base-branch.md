@@ -11,6 +11,10 @@ category:
   - Create pull requests
 ---
 
+<!-- English Revision: 6a3ce11aad7c975602490d169e3d17402a3ed4cf $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About keeping your pull request in sync
 
 Before merging your pull requests, other changes may get merged into the base branch causing your pull request's head branch to be out of sync. Updating your pull request with the latest changes from the base branch can help catch problems prior to merging.

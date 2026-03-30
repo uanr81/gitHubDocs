@@ -21,6 +21,10 @@ redirect_from:
   - /github/working-with-github-support/submitting-a-ticket
 ---
 
+<!-- English Revision: 6b7968e7552bce9c11f526bae3a5e0e734eb00af $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About support tickets
 
 {% ifversion fpt %}

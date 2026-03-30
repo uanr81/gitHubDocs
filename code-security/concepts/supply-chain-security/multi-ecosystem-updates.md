@@ -7,6 +7,10 @@ versions:
 shortTitle: Multi-ecosystem updates
 ---
 
+<!-- English Revision: d60dcce19afa8996f94126276ea1e1263ce7edb9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are multi-ecosystem updates?
 
 Multi-ecosystem updates allow {% data variables.product.prodname_dependabot %} to group dependency updates across different package ecosystems such as npm, Docker, Python, and Terraform into a single pull request per group.

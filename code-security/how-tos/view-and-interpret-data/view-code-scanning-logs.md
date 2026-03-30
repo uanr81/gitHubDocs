@@ -15,6 +15,10 @@ contentType: how-tos
 shortTitle: View code scanning logs
 ---
 
+<!-- English Revision: 5e8a8bd817e90997d6e1955b74cfe9584ccd8304 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning-actions %}
 
 After configuring {% data variables.product.prodname_code_scanning %} using default setup or a custom {% data variables.product.prodname_actions %} workflow, you can watch the output of the actions as they run. For information about logs for other {% data variables.product.prodname_code_scanning %} setups, see [AUTOTITLE](/code-security/reference/code-scanning/code-scanning-logs).

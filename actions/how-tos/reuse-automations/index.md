@@ -23,4 +23,8 @@ children:
 contentType: how-tos
 ---
 
+<!-- English Revision: bf6a05e6862695e9f7706ae8217d275fb68ce10a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}

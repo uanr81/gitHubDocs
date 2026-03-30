@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Explore GitHub plans and features
 ---
+
+<!-- English Revision: d30441f2136057a4b8d3cc20ed45b24a5635c31b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!-- If you make changes to this article, also update any feature-level articles to reflect the same changes in language support. -->
 
 ## About supported languages

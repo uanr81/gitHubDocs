@@ -10,6 +10,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: e19d3b957d01c4ae35c44a3271812e9c3c23584f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!-- expires 2026-10-31 -->
 
 <!-- When this expires, check with the stakeholder for release #18998 on whether or not the content is still needed -->

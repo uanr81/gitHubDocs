@@ -11,3 +11,7 @@ contentType: concepts
 redirect_from:
   - /copilot/concepts/completions/text-completion
 ---
+
+<!-- English Revision: 43a60e30aed48376275624a9f92b00379f7944e0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

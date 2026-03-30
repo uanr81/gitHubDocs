@@ -11,6 +11,10 @@ shortTitle: Add people to organization
 category:
   - Manage members
 ---
+
+<!-- English Revision: c6e63f5719b9e0287ca507ce116b036e911b56fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion organization-invitation-enhancements %}
 
 ## Adding people to your organization

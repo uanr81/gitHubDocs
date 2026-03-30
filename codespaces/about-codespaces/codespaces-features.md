@@ -9,6 +9,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: c737dd7f04b2dff05f05bbb2e79fbce2de15c491 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## {% data variables.product.prodname_github_codespaces %} features
 
 ### Preconfigured development environments

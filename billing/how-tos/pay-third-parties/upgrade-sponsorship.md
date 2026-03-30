@@ -16,6 +16,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: 359577ddd86e3cf8370d3a97c4020396e0f6953f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **When you upgrade your sponsorship tier, the change will become effective immediately**.
 
 {% data reusables.sponsors.prorated-sponsorship %}

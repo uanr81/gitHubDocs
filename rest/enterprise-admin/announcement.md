@@ -10,6 +10,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: f81570928f02caaef17efa1e1b895e5465f8013e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About announcements
 
 You can use the REST API to manage the global announcement banner in your enterprise. For more information, see [AUTOTITLE](/admin/user-management/managing-users-in-your-enterprise/customizing-user-messages-for-your-enterprise#creating-a-global-announcement-banner).

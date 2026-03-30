@@ -9,6 +9,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: 7a734cab83bdfa22e7164b3b6cc4ee7327d84ff3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About device verification
 
 To keep your account secure when two-factor authentication (2FA) is not enabled, {% data variables.product.prodname_dotcom %} may ask you to verify your sign-in attempt when you access your account from an unrecognized device for the first time. This is called device verification. An unrecognized device requiring verification may include a new computer or phone, a new browser, or new browser profile.

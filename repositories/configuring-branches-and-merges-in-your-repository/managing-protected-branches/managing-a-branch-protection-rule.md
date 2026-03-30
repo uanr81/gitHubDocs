@@ -28,6 +28,10 @@ shortTitle: Branch protection rule
 category:
   - Manage branches and protect code
 ---
+
+<!-- English Revision: f5f7c310366a58d3374025137bccf60cb4581be1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About branch protection rules
 
 {% data reusables.repositories.branch-rules-example %}

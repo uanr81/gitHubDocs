@@ -14,3 +14,7 @@ redirect_from:
   - /copilot/tutorials/rolling-out-github-copilot-at-scale/assign-licenses
 contentType: tutorials
 ---
+
+<!-- English Revision: 9cfc9dd41339bf992ed1c6bb4f48a5a106652c1d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

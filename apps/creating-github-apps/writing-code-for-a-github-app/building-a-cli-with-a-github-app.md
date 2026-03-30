@@ -12,6 +12,10 @@ category:
   - Write code for a GitHub App
 ---
 
+<!-- English Revision: c28d68962111afb300d23685e13b574f01f65ad6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This tutorial demonstrates how to build a command line interface (CLI) backed by a {% data variables.product.prodname_github_app %}, and how to use the device flow to generate a user access token for the app.

@@ -4,6 +4,10 @@ versions:
   fpt: '*'
 ---
 
+<!-- English Revision: 39f0b328f0131a463b6057c03b2251a285914264 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > Last Updated: October 20, 2025
 
 > [!WARNING] We are deprecating GitHub Copilot Extensions on November 10, 2025, in favor of the Model Context Protocol (MCP). You can read more about this change in our [changelog post](https://github.blog/changelog/2025-09-24-deprecate-github-copilot-extensions-github-apps/).

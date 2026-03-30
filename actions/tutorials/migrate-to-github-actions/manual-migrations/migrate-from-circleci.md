@@ -18,6 +18,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: a5c4ebc728875d1c0813d3e41ea0725233835254 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction
@@ -161,6 +165,10 @@ Below is an example in CircleCI and {% data variables.product.prodname_actions %
 
 ```yaml
 ---
+
+<!-- English Revision: a5c4ebc728875d1c0813d3e41ea0725233835254 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 version: 2.1
 
 jobs:
@@ -274,6 +282,10 @@ Below is a real-world example. The left shows the actual CircleCI _config.yml_ f
 
 ```yaml
 ---
+
+<!-- English Revision: a5c4ebc728875d1c0813d3e41ea0725233835254 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 version: 2.1
 
 commands:

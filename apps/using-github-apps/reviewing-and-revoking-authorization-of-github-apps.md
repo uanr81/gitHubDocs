@@ -16,6 +16,10 @@ category:
   - Install and authorize apps
 ---
 
+<!-- English Revision: fdb2c0cc2adbef9aeb00013db712eb04874e6f96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authorized {% data variables.product.prodname_github_apps %}
 
 You may authorize a {% data variables.product.prodname_github_app %} to give the app permission to access information on your {% data variables.product.company_short %} account and to act on your behalf. For more information, see [AUTOTITLE](/apps/using-github-apps/authorizing-github-apps).

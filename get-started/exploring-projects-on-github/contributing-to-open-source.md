@@ -10,6 +10,10 @@ category:
   - Explore and contribute
 ---
 
+<!-- English Revision: d5389bbffa04ae2222ed1d6222c0a8c714d3ef12 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 In this article, you'll learn how to contribute to an open source project by working through an example. We'll guide you through making a contribution to the `github/docs` repository: familiarizing yourself with the repository, finding an area to contribute, making and submitting a pull request, and working with maintainers to get your changes accepted.
 
 ## Orienting yourself with the project guidelines

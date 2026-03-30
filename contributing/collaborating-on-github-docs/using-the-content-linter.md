@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: b9194efcdce320e1c1f8240e2e176cbae1d0c4a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the {% data variables.product.prodname_docs %} content linter
 
 Our content linter enforces style guide rules in our Markdown content.

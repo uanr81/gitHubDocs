@@ -18,6 +18,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: a5358a7ed7c64ffda15e96e5044319e898116ec6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 
 ## Creating a repository for your site

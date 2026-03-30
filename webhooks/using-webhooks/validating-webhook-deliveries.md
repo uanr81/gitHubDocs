@@ -16,6 +16,10 @@ versions:
   ghec: '*'
 ---
 
+<!-- English Revision: 5aac71a8fd4558e2b3154430bc337459edfbd109 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About validating webhook deliveries
 
 Once your server is configured to receive payloads, it will listen for any delivery that's sent to the endpoint you configured. To ensure that your server only processes webhook deliveries that were sent by {% data variables.product.company_short %} and to ensure that the delivery was not tampered with, you should validate the webhook signature before processing the delivery further. This will help you avoid spending server time to process deliveries that are not from {% data variables.product.company_short %} and will help avoid man-in-the-middle attacks.

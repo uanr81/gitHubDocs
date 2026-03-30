@@ -12,6 +12,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: 93db249784ffd978f0e1925ceb125614e01e84c1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About versions of {% data variables.product.prodname_docs %}
 
 {% data variables.product.company_short %} offers different plans for storing and collaborating on code. The plan you use determines which features are available to you. For more information, see [AUTOTITLE](/get-started/learning-about-github/githubs-plans).

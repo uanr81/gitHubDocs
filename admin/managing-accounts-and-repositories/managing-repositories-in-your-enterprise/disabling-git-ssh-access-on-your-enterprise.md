@@ -23,6 +23,10 @@ contentType: how-tos
 category:
   - Manage accounts and repositories
 ---
+
+<!-- English Revision: a9be5e55a10bd6025305908a8a5b474d93932c67 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Disabling Git SSH access to a specific repository
 
 {% data reusables.enterprise_site_admin_settings.override-policy %}

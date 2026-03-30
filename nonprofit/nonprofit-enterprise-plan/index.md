@@ -8,3 +8,7 @@ children:
   - /getting-started-with-discounted-github-enterprise-cloud
 ---
 
+<!-- English Revision: 296727093c78e0a0b6cebdcb8ad47c1b03d122e9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

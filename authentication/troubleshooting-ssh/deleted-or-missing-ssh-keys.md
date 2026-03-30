@@ -12,6 +12,10 @@ shortTitle: Deleted or missing SSH keys
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: f1017ba64f71a179d1e2db9bcb03ee96dbaed0e3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data variables.product.prodname_dotcom %} automatically deletes inactive SSH keys to help keep accounts safe, such as after someone leaves a job or loses a computer.
 
 You can check if you haven't used an SSH key in a year by reviewing your account's security log. For more information, see [AUTOTITLE](/authentication/keeping-your-account-and-data-secure/reviewing-your-security-log).

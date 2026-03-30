@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: d6a7dc7c99f035efd7629f3e3857f865c1a0f4f1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.lifecycle-of-attestations %}
 
 ## Finding attestations

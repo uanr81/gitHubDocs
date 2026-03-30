@@ -16,6 +16,10 @@ category:
   - Track Copilot usage
 ---
 
+<!-- English Revision: 9ded9e5a833bb1b014366f01cdb706ef8df2d681 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Lines of Code (LoC) metrics provide a directional measure of {% data variables.product.prodname_copilot_short %}’s output by quantifying the lines it suggested, added, or deleted across completions, chat, and agent features.
 
 ## Where LoC metrics appear

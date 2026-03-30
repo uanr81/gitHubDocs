@@ -14,6 +14,10 @@ category:
   - Secure your workflows
 ---
 
+<!-- English Revision: d659744c9677215986655e7c653006e1ff984776 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 OpenID Connect (OIDC) allows your {% data variables.product.prodname_actions %} workflows to authenticate with [PyPI](https://pypi.org) to publish Python packages.

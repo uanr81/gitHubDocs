@@ -13,6 +13,10 @@ shortTitle: Create a codespace for a repo
 contentType: how-tos
 ---
 
+<!-- English Revision: df04c9d53a4f165dcac5ae4f8e3be99e9126335b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About creating a codespace for a repository
 
 {% data reusables.codespaces.ways-to-create-a-codespace %} Use the tabs in this article to display instructions for each of these ways of creating a codespace.

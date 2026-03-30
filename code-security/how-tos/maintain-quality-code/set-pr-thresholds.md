@@ -11,6 +11,10 @@ redirect_from:
   - /code-security/code-quality/how-tos/set-pr-thresholds
 ---
 
+<!-- English Revision: 1262bf8190ed5154374dc0be46d75c51581f5f69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-quality.code-quality-preview-note %}
 
 ## Introduction

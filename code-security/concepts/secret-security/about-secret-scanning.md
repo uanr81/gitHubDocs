@@ -17,6 +17,10 @@ shortTitle: Secret scanning
 contentType: concepts
 ---
 
+<!-- English Revision: 2d9e95d5e5819ac2c176854a13ff6db0c44d57ff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When credentials like API keys and passwords are committed to repositories, they become targets for unauthorized access. {% data variables.product.prodname_secret_scanning_caps %} automatically detects these exposed secrets so you can secure them before they're exploited.
 
 {% ifversion secret-risk-assessment %}

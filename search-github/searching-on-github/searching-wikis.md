@@ -12,6 +12,10 @@ versions:
 category:
   - Search for work and community content
 ---
+
+<!-- English Revision: 00806cd19fb3d77d1a1cbcaf65dddfa80bf1352a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 You can search wikis globally across all of {% data variables.product.github %}, or search wikis within a particular repository or organization. For more information, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github).
 
 {% data reusables.search.syntax_tips %}

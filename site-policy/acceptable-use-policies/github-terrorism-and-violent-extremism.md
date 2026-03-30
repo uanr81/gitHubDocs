@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-terrorism-and-violent-extremism
 ---
 
+<!-- English Revision: 190f264ce7a4b32ef59f29164285158e40e3570f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 GitHub does not allow any content or conduct on GitHub that furthers terrorism or violent extremism (TVE). We will remove content and may ban accounts affiliated with TVE groups or individuals. You may not use GitHub for activities including but not limited to:
 
 * Organizing, inciting, planning, coordinating, or calling for violence, attacks, or other illegal harm

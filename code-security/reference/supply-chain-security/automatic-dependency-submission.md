@@ -6,6 +6,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 29222121bcf6c6c776253002dc791499015ddd5b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Configure network access for self-hosted runners
 
 If your self-hosted runners operate behind a firewall with restricted outbound internet access, you must add certain URLs to the allowlist for automatic dependency submission. The required URLs depend on the ecosystems your repositories use.

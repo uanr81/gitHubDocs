@@ -15,3 +15,7 @@ redirect_from:
   - /copilot/how-tos/administer/manage-for-organization/manage-plan
 contentType: how-tos
 ---
+
+<!-- English Revision: 4312dbc5e84ea96b45dcded4f578e79717a118ed $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

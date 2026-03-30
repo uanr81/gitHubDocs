@@ -24,6 +24,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 39026f25b857bcc5ecb2f9a50d719833f2d37d42 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 ## About setting pricing plans

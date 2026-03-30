@@ -13,6 +13,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 2a1d126dbf9e1953a35f78e0dcd1d6ba018a9b14 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Choose from a selection of models, each with its own particular strengths. You may have a favorite model that you like to use, or you might prefer to use a particular model for inquiring about a specific subject.
 
 To view the available models per client, see [AUTOTITLE](/copilot/using-github-copilot/ai-models/supported-ai-models-in-copilot#supported-models-per-client).

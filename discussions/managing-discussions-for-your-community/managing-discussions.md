@@ -11,6 +11,10 @@ redirect_from:
   - /discussions/managing-discussions-for-your-community/managing-discussions-in-your-repository
 ---
 
+<!-- English Revision: 6771110456b5a406e09ceacb918d4d1f030860bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About management of discussions
 

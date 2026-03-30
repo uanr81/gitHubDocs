@@ -15,6 +15,10 @@ shortTitle: Get changes from a remote
 category:
   - Work with Git
 ---
+
+<!-- English Revision: c956aad7cb96bae55abb0a96731fd45e15f1f7da $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Options for getting changes
 
 These commands are very useful when interacting with [a remote repository](/get-started/git-basics/about-remote-repositories). `clone` and `fetch` download remote code from a repository's remote URL to your local computer, `merge` is used to merge different people's work together with yours, and `pull` is a combination of `fetch` and `merge`.

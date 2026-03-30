@@ -14,6 +14,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 6a90985aaa85861b79361a9eb5a5ba056a34ec89 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article describes managing caches with the {% data variables.product.prodname_dotcom %} web interface, but you can also manage them:
 
 * Using the REST API. See [AUTOTITLE](/rest/actions/cache).

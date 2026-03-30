@@ -11,6 +11,10 @@ redirect_from:
 category:
   - Track assignment progress
 ---
+
+<!-- English Revision: 0d16547365552bf65fc47078402486cf1a8832eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About autograding
 
 {% data reusables.classroom.about-autograding %}

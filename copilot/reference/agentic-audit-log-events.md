@@ -10,6 +10,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: b71656d40bca5f5a315b5efaf0bb3dad623ba9ac $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can apply the `actor:Copilot` filter to your enterprise audit log to view agentic activity over the last 180 days. The following key fields can help you interpret agentic events:
 
 | Field | Description | Example value |

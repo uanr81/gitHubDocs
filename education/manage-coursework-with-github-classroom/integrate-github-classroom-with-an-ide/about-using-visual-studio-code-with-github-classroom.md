@@ -10,6 +10,10 @@ category:
   - Integrate GitHub Classroom with an IDE
 ---
 
+<!-- English Revision: ffcf80542d5253e606f38c901279c4b32a163861 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > The [{% data variables.product.prodname_classroom %} extension for {% data variables.product.prodname_vscode_shortname %}](https://aka.ms/classroom-vscode-ext) is no longer in active development. The **Open in {% data variables.product.prodname_vscode_shortname %}** badge in student repositories still works, but other features of the extension may not function as expected.
 

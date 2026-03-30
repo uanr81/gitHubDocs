@@ -14,6 +14,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: e0dabead8a6bd179d7d8c1321f675b2910d51b78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.github %} notifications
 
 {% data reusables.user-settings.notifications-api-classic-pat-only %}
@@ -48,6 +52,10 @@ There are a few potential `reason`s for receiving a notification.
 
 Reason Name | Description
 ------------|------------
+
+<!-- English Revision: e0dabead8a6bd179d7d8c1321f675b2910d51b78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `approval_requested` | You were requested to review and approve a deployment. For more information, see [AUTOTITLE](/actions/managing-workflow-runs/reviewing-deployments).
 `assign` | You were assigned to the issue.
 `author` | You created the thread.

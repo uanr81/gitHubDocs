@@ -7,6 +7,10 @@ category:
   - Provision and manage enterprise users
 ---
 
+<!-- English Revision: 9d47ce1019a249b1997d2bd64957c577a03135f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How should I use the setup user?
 
 The setup user is an administrative account. It is **only** intended to be used for:

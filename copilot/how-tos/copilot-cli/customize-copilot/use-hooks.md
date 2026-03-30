@@ -12,6 +12,10 @@ redirect_from:
   - /copilot/how-tos/copilot-cli/use-hooks
 ---
 
+<!-- English Revision: 16dbd35292c4ca924a7c102dcc3611e31976df70 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.coding-agent.hooks-intro %}
 
 ## Creating a hook in a repository on {% data variables.product.github %}

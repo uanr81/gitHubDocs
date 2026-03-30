@@ -19,3 +19,7 @@ redirect_from:
   - /admin/configuration/configuring-user-applications-for-your-enterprise
 ---
 
+<!-- English Revision: 0809e811baad352cbca3376dc0b047d9911789d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

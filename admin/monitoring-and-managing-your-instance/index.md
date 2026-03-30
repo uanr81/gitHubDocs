@@ -17,3 +17,7 @@ children:
   - /additional-nodes
 shortTitle: 'Monitor and manage your instance'
 ---
+
+<!-- English Revision: 21fd4de0e73cef87c831798e15f8fc5007ab335c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -12,6 +12,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 3515bd2024f7ea32197a76d02531e8a44e88048e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.passkeys.ghes-disable %}
 
 ## About signing in with a passkey

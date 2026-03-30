@@ -13,6 +13,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: c18f66d857af2663a098ad2ab94a7be73de84d8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.customization-examples-note %}
 
 The following example shows custom instructions to guide {% data variables.product.prodname_copilot %} to explain complex technical concepts in clear, beginner-friendly ways with practical examples.

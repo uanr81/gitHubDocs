@@ -19,6 +19,10 @@ shortTitle: Apply to GitHub Education
 category:
   - Apply for GitHub Education
 ---
+
+<!-- English Revision: ba16a36e81c428a3a31fdafff26425108ac5b69a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About teacher discounts
 
 {% data reusables.education.educator-requirements %}

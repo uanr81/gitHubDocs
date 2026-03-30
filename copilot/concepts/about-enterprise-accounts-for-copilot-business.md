@@ -14,6 +14,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 0fa22902197381bde8ee846ba209e560dc07ec70 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## How can my enterprise use {% data variables.product.prodname_copilot %} only?
 
 To use {% data variables.product.prodname_copilot %}, a user must authenticate to an account on {% data variables.product.prodname_dotcom %} that has a license for {% data variables.product.prodname_copilot_short %}. You can assign a license to a user through a {% data variables.copilot.copilot_business_short %} subscription if they're a member of an organization or enterprise that you administer.

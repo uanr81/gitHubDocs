@@ -13,6 +13,10 @@ contentType: how-tos
 category:
   - Use project boards (classic)
 ---
+
+<!-- English Revision: dd0135149dd5bea039adf786e62801c3a4be1dca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.projects.project_boards_old %}
 
 {% data reusables.project-management.automate-project-board-permissions %} For more information, see [AUTOTITLE](/issues/organizing-your-work-with-project-boards/managing-project-boards/about-automation-for-project-boards).

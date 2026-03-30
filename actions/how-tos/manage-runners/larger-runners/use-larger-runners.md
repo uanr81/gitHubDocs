@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 11390c91f365035fb107d48e79ed9dabba70f689 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Running jobs on your runner
 
 {% linux %}

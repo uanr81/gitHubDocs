@@ -114,3 +114,7 @@ children:
   - /release-notes
   - /all-releases
 ---
+
+<!-- English Revision: 3a56f4103fc1979aa57c9ab6bbecdf03eafad11d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -12,6 +12,10 @@ category:
   - Scale your instance
 ---
 
+<!-- English Revision: 6ea094081e8a992b81e478ac1c089c3e3bd30279 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About generation 2 virtual machines
 
 Generation 2 virtual machines (Gen 2 VMs) allow you to vertically scale your appliance to cope with increased demand.

@@ -13,6 +13,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: bd5080ed58430263d0fb9ef5f87fa43f2102549c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 Elasticsearch (ES) powers the search functionality on your {% data variables.product.prodname_ghe_server %} instance. To bring the benefits of better performance and security posture, when you upgrade your instance to version 3.13 or later, the Elasticsearch version in the appliance will be upgraded from 5.6.16 to 8.7.0.

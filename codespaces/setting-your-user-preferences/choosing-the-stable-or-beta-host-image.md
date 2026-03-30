@@ -8,6 +8,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: eab498141a5a25c2bd5a6adf49c11543d5ed06b9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the virtual machine host image
 
 A {% data variables.product.prodname_dotcom %} codespace is a development environment provided by a Docker container that runs on a virtual machine (VM). For more information about the relationship of the development container and the VM, see [AUTOTITLE](/codespaces/quickstart#introduction).

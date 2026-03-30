@@ -14,6 +14,10 @@ versions:
 shortTitle: Delete & restore a package
 ---
 
+<!-- English Revision: 1bf7bb37eedac7ebb11c0936f95ddcba781c3131 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## Package deletion and restoration support on {% data variables.product.prodname_dotcom %}

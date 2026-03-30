@@ -12,6 +12,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 717b4ba6062210077b37cd46f169d5b587dc5693 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can manage invitations to your enterprise or organizations within your enterprise.
 
 For more information about viewing people in your enterprise or managing enterprise owners and billing managers, see [AUTOTITLE](/admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/viewing-people-in-your-enterprise) and [AUTOTITLE](/admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/inviting-people-to-manage-your-enterprise).

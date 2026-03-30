@@ -18,6 +18,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 18ea075b2636321860dcfa16b00fddd23e2adacd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About events that trigger workflows
 
 Workflow triggers are events that cause a workflow to run. For more information about how to use workflow triggers, see [AUTOTITLE](/actions/using-workflows/triggering-a-workflow).

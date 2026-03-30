@@ -12,3 +12,7 @@ children:
   - /specifying-recommended-secrets-for-a-repository
 ---
 
+<!-- English Revision: 4906536d3da02d6b48284105c95425497b658a25 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

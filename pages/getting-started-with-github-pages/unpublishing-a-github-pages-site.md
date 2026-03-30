@@ -19,6 +19,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: ab132dc3b1e7691bf5c992f01280849f1ac78f93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When you unpublish your site, your current deployment is removed and the site will no longer be available. Any existing repository settings or content will not be affected.
 
 Unpublishing a site does not permanently delete the site. For information on deleting a site, see [AUTOTITLE](/pages/getting-started-with-github-pages/deleting-a-github-pages-site).

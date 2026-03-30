@@ -14,6 +14,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 17e4186935ad14fd141ecbc4dc426b88d7b6b1e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% visualstudio %}
 
 {% data reusables.copilot.vs-for-mac-note %}

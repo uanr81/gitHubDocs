@@ -17,6 +17,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: d5a2dc0e2f9ba5faacdb343d5f03c86f9c28c993 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About built-in authentication
 
 By default, {% data variables.product.prodname_ghe_server %} uses built-in authentication. Each person creates a user account on {% data variables.location.product_location %} from an invitation or by signing up, and then authenticates with the credentials for the account to access your instance. Your {% data variables.product.prodname_ghe_server %} instance stores the authentication information for the account.

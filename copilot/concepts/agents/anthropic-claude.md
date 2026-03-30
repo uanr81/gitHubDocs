@@ -8,6 +8,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 029c679c796012b3a40a660fbefb917520f9191d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] The {% data variables.product.prodname_anthropic_claude %} coding agent is currently in {% data variables.release-phases.public_preview %}.
 
 ## Introduction

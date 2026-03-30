@@ -11,6 +11,10 @@ category:
   - Build with Copilot CLI
 ---
 
+<!-- English Revision: 8857cef4a64832384230d6287bbc2c3b35a00d56 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Get {% data variables.product.prodname_copilot_short %} to work autonomously
 
 You can tell {% data variables.product.prodname_copilot_short %} to use its best judgment to complete a task autonomously, rather than the CLI prompting you for input at each decision point within a task. You do this by using the CLI's autopilot mode.

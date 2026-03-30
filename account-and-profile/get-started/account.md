@@ -11,6 +11,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: 423c27bf404f6467b4e2735e2b2d2e82e4e4cd34 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About your {% data variables.product.github %} account
 
 Your account is the foundation of your {% data variables.product.github %} identity. It controls your access to repositories, organizations, and {% data variables.product.github %} features, and manages your personal settings and preferences.

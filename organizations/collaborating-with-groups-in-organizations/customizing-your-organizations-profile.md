@@ -10,6 +10,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 0b8a377a8bbb98c952367a51a3d3f9a6aece7e21 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About your organization's profile page
 

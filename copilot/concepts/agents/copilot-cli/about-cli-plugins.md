@@ -12,6 +12,10 @@ category:
   - Learn about Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 94816f50b5570edb27a9bd40fa70d121314b5149 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Plugins provide a way to distribute custom CLI functionality. You can use a plugin to add a preconfigured set of capabilities to {% data variables.copilot.copilot_cli_short %}.
 
 ## What is a plugin?

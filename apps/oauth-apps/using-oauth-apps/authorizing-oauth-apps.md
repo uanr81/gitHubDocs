@@ -13,6 +13,10 @@ versions:
 category:
   - Install and authorize apps
 ---
+
+<!-- English Revision: 1d10d042c931cb016a324249233aab6a0a300c3e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When an {% data variables.product.prodname_oauth_app %} wants to identify you by your account on {% data variables.product.github %}, you'll see a page with the app's developer contact information and a list of the specific data that's being requested.
 
 {% ifversion fpt or ghec %}

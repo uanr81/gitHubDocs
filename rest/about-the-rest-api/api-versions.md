@@ -12,6 +12,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 04cadfe83b49bdf62078e9dc8acfb22d0b59f29b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About API versioning
 
 {% data reusables.rest-api.about-api-versions %}

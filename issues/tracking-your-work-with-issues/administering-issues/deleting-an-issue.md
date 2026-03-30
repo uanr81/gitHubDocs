@@ -14,6 +14,10 @@ versions:
 category:
   - Triage and organize issues
 ---
+
+<!-- English Revision: 725c22da8421c3744bff3ba190ddfa0145c45aec $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 The ability to delete issues depends on whether the repository is owned by a personal account or an organization:
 * The only account that can delete issues in a repository owned by a personal account is that account.
 * Only accounts with admin or owner permissions can delete issues in a repository owned by an organization.

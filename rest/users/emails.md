@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 70d749034cfaacfd36803e45feb6dcdcd657a1ba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About email administration
 
 {% data reusables.user-settings.user-api %}

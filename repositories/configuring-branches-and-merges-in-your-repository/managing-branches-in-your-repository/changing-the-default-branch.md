@@ -15,6 +15,10 @@ shortTitle: Change the default branch
 category:
   - Manage branches and protect code
 ---
+
+<!-- English Revision: 870d1ffab7354ce335e01d4077bfd683ecce1654 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About changing the default branch
 
 You can choose the default branch for a repository. The default branch is the base branch for pull requests and code commits. For more information about the default branch, see [AUTOTITLE](/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches#about-the-default-branch).

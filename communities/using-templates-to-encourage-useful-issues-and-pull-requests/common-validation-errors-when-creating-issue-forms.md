@@ -9,6 +9,10 @@ category:
   - Create issue and pull request templates
 ---
 
+<!-- English Revision: d0783ca776cc856217eb90859e33603684776dd7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 <!--UI-LINK: We link to individual anchors within this file from the issue template editor when the given YAML error is thrown. Links to and anchors within this file should be preserved or should be updated in github/github if they are changed -->
 {% data reusables.community.issue-forms-beta %}
 
@@ -640,6 +644,10 @@ The error can be fixed by adding the `body:` section.
 name: Support Request
 description: Something went wrong and you need help?
 ---
+
+<!-- English Revision: d0783ca776cc856217eb90859e33603684776dd7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 body:
 - type: textarea
   attributes:

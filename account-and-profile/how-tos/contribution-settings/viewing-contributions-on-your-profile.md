@@ -20,6 +20,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: 13d5025968091bceecd99432798986e8b2392e63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you view contributions on your profile, you should understand what counts as a contribution, and what other information your profile displays. See [AUTOTITLE](/account-and-profile/concepts/contributions-visible-on-your-profile).

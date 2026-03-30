@@ -17,3 +17,7 @@ children:
   - /faq-about-changes-to-githubs-plans
   - /github-glossary
 ---
+
+<!-- English Revision: 84be3d2492032115146ea8cf4f74c4330596b948 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

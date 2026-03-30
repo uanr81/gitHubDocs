@@ -29,4 +29,8 @@ children:
   - /troubleshooting-saml-authentication
 ---
 
+<!-- English Revision: 3b0456f7e3ff14d8bf58f025508c30d13dbc9d3e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.emu-saml-note %}

@@ -9,6 +9,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: a60272c6b4cda1f0cefaca8f5b506e8909e93ef2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Why should my business choose {% data variables.product.github %}?
 
 * **Provide a platform developers already know.** Adopting {% data variables.product.github %} can help you attract talent, reduce onboarding time, and leverage a large open source community by using tools already familiar to more than 100 million developers.

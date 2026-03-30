@@ -13,6 +13,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: b1562a85754d57aa278df0bbf22ed51d6bca6588 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article lists the supported variables you can use in {% data variables.product.prodname_actions %} workflows, including environment variables, configuration variables, and default variables provided by {% data variables.product.github %}. Use this reference to look up variable names, naming conventions, limits, and supported contexts when configuring your workflows.
 
 For more information about variables, see [AUTOTITLE](/actions/concepts/workflows-and-actions/variables).

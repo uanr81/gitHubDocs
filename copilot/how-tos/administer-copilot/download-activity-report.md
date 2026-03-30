@@ -14,6 +14,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: c8ed1838cd9cc348ec60cadb0258e9ea2c263b8e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can download a CSV report for {% data variables.product.prodname_copilot_short %} user activity in your organization. The data in the report allows you to:
 
 * Accurately monitor {% data variables.product.prodname_copilot_short %} license usage accurately.

@@ -13,6 +13,10 @@ category:
   - Write code for a GitHub App
 ---
 
+<!-- English Revision: 945a356a053cec8b74c3a80dbd023089992e31cb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This tutorial demonstrates how to build a "Login with {% data variables.product.github %}" button for a website. The website will use a {% data variables.product.prodname_github_app %} to generate a user access token via the web application flow. Then, the website uses the user access token to make API requests on behalf of the authenticated user.

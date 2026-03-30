@@ -10,6 +10,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 3a8fab49629db7f48a34611e9aaa0d52a1df6fd9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About search for {% data variables.product.prodname_ghe_server %}
 
 Users can search your instance to find, navigate, and understand issues, pull requests, code, and other content on {% data variables.product.prodname_ghe_server %}. Elasticsearch powers the search functionality on your instance. You can view the current status of Elasticsearch, and you can control search and index behavior.

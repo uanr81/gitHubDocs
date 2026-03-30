@@ -15,6 +15,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: f11477b55db2f5f89560378a41f38dab3e2f2291 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About base permissions for an organization
 
 You can set base permissions that apply to all members of an organization when accessing any of the organization's repositories. Base permissions do not apply to outside collaborators.

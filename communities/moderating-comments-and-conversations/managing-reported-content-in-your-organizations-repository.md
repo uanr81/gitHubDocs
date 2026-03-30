@@ -12,6 +12,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: 3b496d907f99cc753721cfe8f777dd3a2ceaf7ac $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About management of reported content
 
 Before you can view or manage reported content, you must enable reported content for the repository. For more information, see [AUTOTITLE](/communities/moderating-comments-and-conversations/managing-how-contributors-report-abuse-in-your-organizations-repository).

@@ -13,6 +13,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: 5aa709d4835d2bed494fa963174a9439d0b97625 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.github %}
 
 {% data variables.product.github %} is a {% ifversion not ghes %}cloud-based {% endif %}platform where you can store, share, and work together with others to write code.

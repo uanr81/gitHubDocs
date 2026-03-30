@@ -14,6 +14,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 9417682b39e189d5223f4d0f32d4e4c5d1b31cc8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About cipher suite and algorithm configuration
 

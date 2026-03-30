@@ -10,6 +10,10 @@ category:
   - Authenticate with a GitHub App
 ---
 
+<!-- English Revision: 4656ebb0d386d31ffe56b80d3b73f8272a8c8865 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user access tokens
 
 > [!NOTE] {% data reusables.pre-release-program.expiring-user-access-tokens %}

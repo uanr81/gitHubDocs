@@ -22,6 +22,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: c15a91d4da9a2624364f700ef2fc5651ba99aedc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Usage-based billing means you pay each month for the number of licenses actually consumed in your enterprise account, instead of committing to a fixed number in advance. This model provides flexibility and can be more cost-efficient than traditional volume licensing.
 
 {% ifversion enhanced-billing-platform %}

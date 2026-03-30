@@ -17,3 +17,7 @@ children:
   - /issue-event-types
   - /github-event-types
 ---
+
+<!-- English Revision: a06689b58e44aac0da911bca25d955d28ddafd47 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

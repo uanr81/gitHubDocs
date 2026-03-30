@@ -8,6 +8,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: dd2af0faae8f1056e82e58171f8f3f6480a20934 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Metrics
 
 {% ifversion ghes-opentelemetry %}OpenTelemetry metrics were introduced in {% data variables.product.prodname_ghe_server %} 3.18 and are the future foundation for monitoring your {% data variables.product.prodname_ghe_server %} instance. {% endif %}

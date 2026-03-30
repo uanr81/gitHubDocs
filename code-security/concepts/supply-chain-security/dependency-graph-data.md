@@ -10,6 +10,10 @@ shortTitle: Dependency graph data
 contentType: concepts
 ---
 
+<!-- English Revision: 3eba36604f6441a9b7ad0310ba4aac0c45f64936 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The dependency graph can identify your project's dependencies using the following methods.
 
 | Method | How it works |

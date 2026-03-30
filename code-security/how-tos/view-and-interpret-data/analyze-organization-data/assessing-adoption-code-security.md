@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/security-overview/assessing-adoption-code-security
 ---
 
+<!-- English Revision: bf6d0059080e2364da74994c15981cc4ba49e3ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use security overview to see which repositories and teams have already enabled each security feature, and where people need more encouragement to adopt these features.
 
 {% ifversion security-configurations %}

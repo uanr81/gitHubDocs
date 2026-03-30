@@ -9,6 +9,10 @@ redirect_from:
   - /code-security/code-quality/reference/codeql-queries/go-queries
 ---
 
+<!-- English Revision: 1bec20ecc11c1b54afbe67db344f1737e47ecb78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_code_quality_short %} uses the following {% data variables.product.prodname_codeql %} queries to analyze Go code and detect code quality issues on:
 
 * Your **default branch**, with results shown on the repository's "{% data variables.code-quality.all_findings %}" dashboard

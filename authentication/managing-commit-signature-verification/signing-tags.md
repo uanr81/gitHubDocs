@@ -13,6 +13,10 @@ versions:
 category:
   - Sign your commits
 ---
+
+<!-- English Revision: 3dd1b0cb47a17e9a1b7d641a734c8c13b061bf45 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.gpg.desktop-support-for-commit-signing %}
 
 1. To sign a tag, add `-s` to your `git tag` command.

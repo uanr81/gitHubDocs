@@ -14,6 +14,10 @@ shortTitle: Dismiss a PR review
 category:
   - Review pull requests
 ---
+
+<!-- English Revision: 77ebac8fb36b2987662cb53cf66ae45e59b1d1d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.pull_requests.dismiss_review %}
 This changes the status of the review to a review comment. When you dismiss a review, you must add a comment explaining why you dismissed it. Your comment will be added to the pull request conversation.
 

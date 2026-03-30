@@ -16,6 +16,10 @@ category:
   - Troubleshoot a GitHub Pages site error
 ---
 
+<!-- English Revision: 8f57306edec7bb74db0955b1515b9c332cdb27a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## CNAME errors
 
 If you are publishing from a custom {% data variables.product.prodname_actions %} workflow, any CNAME file is ignored and is not required.

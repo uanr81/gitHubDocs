@@ -13,6 +13,10 @@ shortTitle: Uninstalling
 category:
   - Set up GitHub Desktop
 ---
+
+<!-- English Revision: 41b8db6386132e45411287fb38d677c3ad500771 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 1. Open the Finder on your Mac and navigate to the "Applications" folder.

@@ -16,6 +16,10 @@ shortTitle: Change the remote URL for a repository
 category:
   - Add and clone repositories
 ---
+
+<!-- English Revision: fb4f1ea9befc41c4ddc88fed1b2b20d5069e4ef9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% mac %}
 
 {% data reusables.desktop.mac-repository-settings-menu %}

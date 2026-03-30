@@ -14,6 +14,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 6b76c289d668d011aa6927254ef4c544c88c3a3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About billing
 
 You can get billing information for an enterprise. For more information, see [AUTOTITLE](/rest/enterprise-admin/billing).

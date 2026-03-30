@@ -18,6 +18,10 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: aa4143f89241e3e7df040a6c1c704075e8f9eaa8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.github %} can parse SARIF files produced by third-party tools to display {% data variables.product.prodname_code_scanning %} alerts in repositories. For more information, see [AUTOTITLE](/code-security/concepts/code-scanning/sarif-files).
 
 This article highlights key properties of SARIF files to help you upload SARIF files that meet {% data variables.product.github %}'s requirements and can be converted into useful alerts.

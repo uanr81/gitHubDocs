@@ -13,6 +13,10 @@ category:
   - Authenticate API requests
 ---
 
+<!-- English Revision: 5a7b237c78f746c6b2733aed7ed7835956f20868 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About permissions required for {% data variables.product.pat_v2 %}
 
 When you create a {% data variables.product.pat_v2 %}, you grant it a set of permissions. Permissions define what resources the {% data variables.product.prodname_github_app %} can access via the API. For more information, see [AUTOTITLE](/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).

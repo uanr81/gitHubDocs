@@ -21,6 +21,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: 9c5aa7b478b8083e6cacbda9870959856e4bbae8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.types-of-actions %}
 
 ## `name`

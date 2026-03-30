@@ -11,6 +11,10 @@ redirect_from:
   - /discussions/managing-discussions-for-your-community/managing-categories-for-discussions-in-your-repository
 ---
 
+<!-- English Revision: b07da2f85f74b97ce5f13d26cc94702665cacb05 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 ## About categories for discussions
 

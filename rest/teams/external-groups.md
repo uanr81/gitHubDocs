@@ -14,6 +14,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: eda393597aabce5ec9ea1365940df56d51f4a049 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About external groups
 
 {% data reusables.scim.ghes-beta-note %}

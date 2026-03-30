@@ -9,6 +9,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 0ce7d47685556048c187d16c1f6ea434b19c5846 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 
 > [!NOTE]
 > Job logs are only available for repositories with {% data variables.product.prodname_dependabot_version_updates %} enabled.

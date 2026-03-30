@@ -13,6 +13,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: e76be0e6674413379ef6ce84192ad50485a0c1c3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About agents
 
 AI agents are autonomous systems that can evaluate their environment, make decisions, and take actions to complete tasks. Agents can break down complex tasks into steps, use various tools and resources, plan their approach, and adapt based on human feedback until they accomplish their assigned objective.

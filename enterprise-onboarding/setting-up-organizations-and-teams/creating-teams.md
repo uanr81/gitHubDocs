@@ -9,6 +9,10 @@ allowTitleToDifferFromFilename: true
 contentType: how-tos
 ---
 
+<!-- English Revision: 4c2ac7abc342d195ae1d1d243dda5be86ea40e69 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.create-enterprise-teams %}
 
 ## Next steps

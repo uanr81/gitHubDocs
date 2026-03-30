@@ -35,3 +35,7 @@ carousels:
     - /migrations/using-github-enterprise-importer/migrating-from-bitbucket-server-to-github-enterprise-cloud/overview-of-a-migration-from-bitbucket-server-to-github-enterprise-cloud
 ---
 
+<!-- English Revision: b19ae6185d9a4d5f597f526b47f6e62150845bc1 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

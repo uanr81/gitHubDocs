@@ -9,6 +9,10 @@ category:
   - Learn about authentication
 ---
 
+<!-- English Revision: 89c9862777305033a3d2c3c77d53fe0ae7876695 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.two_fa.mandatory-2fa-contributors-2023-nested %}
 
 ## About eligibility for mandatory 2FA

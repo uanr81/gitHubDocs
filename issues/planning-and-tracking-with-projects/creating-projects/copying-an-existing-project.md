@@ -12,6 +12,10 @@ category:
   - Set up and manage projects
 ---
 
+<!-- English Revision: 19e896d4e8b6e44d1e4459b8bc2f1bb09d71eceb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About copying projects
 
 You can copy an existing project and use it as a template to save time configuring your views and custom fields.

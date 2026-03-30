@@ -9,6 +9,10 @@ category:
   - Set repository policies
 ---
 
+<!-- English Revision: 913d7bfc380be7255baa039464304bf63ab1902d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About code review limits
 
 By default, in public repositories, any user can submit reviews that approve or request changes to a pull request.

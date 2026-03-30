@@ -23,6 +23,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 40b6b348fd0a9b115ad3bc9562a3b564cdc77b4d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.profile.access_org %}
 {% data reusables.profile.org_settings %}
 {% data reusables.copilot.access-settings %}

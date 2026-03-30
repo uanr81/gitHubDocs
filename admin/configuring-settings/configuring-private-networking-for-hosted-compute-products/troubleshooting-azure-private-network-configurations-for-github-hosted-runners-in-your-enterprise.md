@@ -12,6 +12,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: ffad3a029badcf1f285162c1222c152bbcab8399 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting configuring private networking for {% data variables.product.company_short %}-hosted runners in your enterprise
 
 {% data reusables.actions.azure-vnet-hosted-compute-troubleshooting %}

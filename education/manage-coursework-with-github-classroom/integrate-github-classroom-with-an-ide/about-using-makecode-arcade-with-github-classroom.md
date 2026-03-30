@@ -10,6 +10,10 @@ redirect_from:
 category:
   - Integrate GitHub Classroom with an IDE
 ---
+
+<!-- English Revision: f65702722158ab919e8509fef964e0e606aa26dc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About MakeCode Arcade
 
 MakeCode Arcade is an online integrated development environment (IDE) for developing retro arcade games using drag-and-drop block programming and JavaScript. Students can write, edit, run, test, and debug code in a browser with MakeCode Arcade. For more information about IDEs and {% data variables.product.prodname_classroom %}, see [AUTOTITLE](/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/integrate-github-classroom-with-an-ide).

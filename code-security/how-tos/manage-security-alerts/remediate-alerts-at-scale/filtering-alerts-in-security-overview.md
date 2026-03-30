@@ -15,6 +15,10 @@ redirect_from:
   - /code-security/security-overview/filtering-alerts-in-security-overview
 ---
 
+<!-- English Revision: 8170b549ab84618d88ab4d621b476573f7cb3298 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Security overview can show alerts across many repositories in your organization or enterprise. Filtering helps you focus on specific alerts based on severity, alert type, repository characteristics, and other factors.
 
 You can combine multiple filters to narrow your results. For example, you can show only critical {% data variables.product.prodname_dependabot_alerts %} in public repositories owned by a specific team.

@@ -11,6 +11,10 @@ category:
   - Administer Copilot CLI # Copilot CLI bespoke landing page
 ---
 
+<!-- English Revision: 8823a86904854eb32c3bd3bcb88ed7754a16180f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Enabling or disabling {% data variables.copilot.copilot_cli_short %}
 
 **Enterprise owners** can control the use of {% data variables.copilot.copilot_cli_short %} by configuring a policy.

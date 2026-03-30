@@ -12,6 +12,10 @@ category:
   - Manage project items and fields
 ---
 
+<!-- English Revision: 871649bbfcbe47dbbf07a40e442e3055ebfb3aad $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > A project can contain a maximum of{% ifversion projects-single-limit %} {% data variables.projects.item_limit %} items across both active views and the archive page{% else %} {% data variables.projects.legacy_item_limit %} items and {% data variables.projects.legacy_archived_item_limit %} archived items{% endif %}.
 

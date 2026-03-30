@@ -16,6 +16,10 @@ category:
   - Get started with search
 ---
 
+<!-- English Revision: 5bdade6a6ade8352c3b5e7cfec5fa8cbe150152d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can search for designated private repositories on {% data variables.product.prodname_ghe_cloud %} from {% data variables.location.product_location %}. For more information about searching across environments, see [AUTOTITLE](/search-github/getting-started-with-searching-on-github/about-searching-on-github#searching-repositories-on-githubcom-from-your-private-enterprise-environment).
 
 ## Prerequisites

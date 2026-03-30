@@ -12,6 +12,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 8f968d09979ccbd388c5417294712882a57a3715 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.azure-emu-support-oidc %}
 
 ## About migration of an {% data variables.enterprise.prodname_emu_enterprise %} from SAML to OIDC

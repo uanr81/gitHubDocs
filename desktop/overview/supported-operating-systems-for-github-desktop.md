@@ -14,6 +14,10 @@ shortTitle: Supported OS
 category:
   - Set up GitHub Desktop
 ---
+
+<!-- English Revision: a7a3e7feb567f66e2097818b502be303aef91d7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About supported operating systems
 
 The following operating systems are supported for {% data variables.product.prodname_desktop %}.

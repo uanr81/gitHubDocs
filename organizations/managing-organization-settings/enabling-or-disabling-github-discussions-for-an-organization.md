@@ -11,6 +11,10 @@ category:
   - Configure organization features
 ---
 
+<!-- English Revision: 7fe552f5abc1baf441142cc3396e41eae44c074b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization discussions
 
 {% data reusables.discussions.about-organization-discussions %}

@@ -14,6 +14,10 @@ category:
   - Manage enterprise licenses
 ---
 
+<!-- English Revision: 9db903a651b4ab1fd6ed7d127ac231e627b5993c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About unexpected license usage
 
 If the number of consumed licenses for your enterprise is unexpected, you can review your consumed license report to audit your license usage across all your enterprise deployments and subscriptions. For more information, see [AUTOTITLE](/billing/managing-your-license-for-github-enterprise/viewing-license-usage-for-github-enterprise) and [AUTOTITLE](/billing/reference/license-usage-calculation).

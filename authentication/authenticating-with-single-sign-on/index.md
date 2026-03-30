@@ -17,3 +17,7 @@ children:
   - /viewing-and-managing-your-active-sso-sessions
 shortTitle: Authenticate with SSO
 ---
+
+<!-- English Revision: ec5e85d9e6a891065ac0c22b8bf52d68404ef3b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

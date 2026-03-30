@@ -23,6 +23,10 @@ category:
   - List your app on GitHub Marketplace
 ---
 
+<!-- English Revision: 159c5c6d3636ba609cc9f1904a35947ddf18ee9c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.marketplace.marketplace-apps-not-actions %}
 
 ## Create a new draft {% data variables.product.prodname_marketplace %} listing

@@ -16,6 +16,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 8930644242d72d3d423c9c12a41774485cdb3597 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About the hostname for {% data variables.product.prodname_ghe_server %}
 
 To provide reliable access to {% data variables.location.product_location %} via a known name on the network, you can configure a hostname. If you configure a hostname instead of using a hard-coded IP address, you will be able to change the physical hardware that {% data variables.location.product_location %} runs on without affecting users or client software.

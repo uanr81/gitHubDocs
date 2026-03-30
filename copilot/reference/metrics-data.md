@@ -10,6 +10,10 @@ allowTitleToDifferFromFilename: true
 contentType: reference
 ---
 
+<!-- English Revision: d044176b851d153bf0ed060feabdf748213eb1bb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## `last_activity_at`
 
 > [!NOTE] This data is in {% data variables.release-phases.public_preview %} and subject to change.

@@ -15,6 +15,10 @@ redirect_from:
   - /code-security/securing-your-organization/fixing-security-alerts-at-scale/creating-managing-security-campaigns
 ---
 
+<!-- English Revision: 8375d56184046eeec7f08e2fc00ba25735f8bb9d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security.secrets-campaign-preview %}
 
 ## Creating a security campaign

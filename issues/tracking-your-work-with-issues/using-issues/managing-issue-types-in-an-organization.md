@@ -12,6 +12,10 @@ category:
   - Triage and organize issues
 ---
 
+<!-- English Revision: 2c7341334cdc1e95872813eb5bc25d58b3564638 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can use issue types to classify and manage different types of issues across your organization. You can create up to {% data variables.projects.issue_type_limit %} issue types that your organization members can apply to issues, making it easier for you and your members to find issues and plan work.
 
 Default issue types are included in every organization, but these can edited, disabled, or deleted. The default types are task, bug, and feature.

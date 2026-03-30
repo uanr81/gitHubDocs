@@ -17,6 +17,10 @@ category:
   - Set up two-factor authentication
 ---
 
+<!-- English Revision: 1c57472c626c07ceb1f8ae2451ca0258e9f2d0fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can reconfigure your two-factor authentication (2FA) settings or add new 2FA methods without disabling 2FA entirely, allowing you to keep both your recovery codes and your membership in organizations that require 2FA.
 
 ## Changing an existing two-factor authentication method

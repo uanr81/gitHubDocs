@@ -13,6 +13,10 @@ octicon: copilot
 contentType: tutorials
 ---
 
+<!-- English Revision: dfe0d283d3ee0a070cd614ce4656b5ebfbeeeaf7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.prompt-files-preview-note %}
 
 This prompt file generates OpenAPI 3.0 specifications for REST API endpoints by analyzing your API code and creating standardized, machine-readable documentation.
@@ -21,9 +25,17 @@ This prompt file generates OpenAPI 3.0 specifications for REST API endpoints by 
 
 ```text copy
 ---
+
+<!-- English Revision: dfe0d283d3ee0a070cd614ce4656b5ebfbeeeaf7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 agent: 'agent'
 description: 'Generate OpenAPI 3.0 specification for API endpoints'
 ---
+
+<!-- English Revision: dfe0d283d3ee0a070cd614ce4656b5ebfbeeeaf7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 ## Task
 

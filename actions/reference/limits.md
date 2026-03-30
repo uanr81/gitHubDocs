@@ -16,6 +16,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 284a39f46a5b26a93aee2f4e46a3345bee5be6c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You may be rate limited by {% data variables.product.prodname_actions %} when you scale your usage. Some limits can be increased by contacting {% data variables.contact.contact_support %}.
 
 Unless otherwise stated, the expected behavior when a limit is reached is that the workflow/job will get cancelled.

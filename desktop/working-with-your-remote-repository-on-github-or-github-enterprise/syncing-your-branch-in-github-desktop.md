@@ -15,6 +15,10 @@ versions:
 category:
   - Work with branches and pull requests
 ---
+
+<!-- English Revision: b8a330ac8a33fd2ccf11dc7239838fcdf337332f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About branch synchronization
 
 You can sync your local branch with the remote repository by pulling any commits that have been added to the branch on {% data variables.product.github %} since the last time you synced. If you make commits from another device or if multiple people contribute to a project, you will need to sync your local branch to keep the branch updated.

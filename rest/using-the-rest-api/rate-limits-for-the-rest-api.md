@@ -12,6 +12,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: cc91141e79259d4d03b9ce7e9defe6b6b21680e5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}
 
 Rate limits are disabled by default for {% data variables.product.prodname_ghe_server %}. Contact your site administrator to confirm the rate limits for your instance.
@@ -90,6 +94,10 @@ You can use the headers that are sent with each response to determine the curren
 
 Header name | Description
 -----------|-----------|
+
+<!-- English Revision: cc91141e79259d4d03b9ce7e9defe6b6b21680e5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `x-ratelimit-limit` | The maximum number of requests that you can make per hour
 `x-ratelimit-remaining` | The number of requests remaining in the current rate limit window
 `x-ratelimit-used` | The number of requests you have made in the current rate limit window

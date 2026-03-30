@@ -18,6 +18,10 @@ category:
   - Migrate to GitHub Actions
 ---
 
+<!-- English Revision: 6e4d0f4015d30a20d349191935d5a55f5f598b96 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Introduction

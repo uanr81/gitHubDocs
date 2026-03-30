@@ -9,6 +9,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: a3d92f6addc6f7d2abdd5ab57bdd60800fbe5ae0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.copilot.coding-agent.hooks-intro %}
 
 ## Creating a hook in a repository on {% data variables.product.github %}

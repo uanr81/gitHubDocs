@@ -12,6 +12,10 @@ category:
   - Set up your project for contributions
 ---
 
+<!-- English Revision: 661ba579860f8e21754bdfd6117e4b7f52a9ffaa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 A _code of conduct_ defines standards for how to engage in a community. It signals an inclusive environment that respects all contributions. It also outlines procedures for addressing problems between members of your project's community. For more information on why a code of conduct defines standards and expectations for how to engage in a community, see the [Open Source Guide](https://opensource.guide/code-of-conduct/).
 
 Before adopting a code of conduct for your project:

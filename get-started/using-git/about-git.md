@@ -10,6 +10,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: dfa0ccf77492bdead95bd5eb0382153629de02f6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About version control and Git
 
 A version control system, or VCS, tracks the history of changes as people and teams collaborate on projects together. As developers make changes to the project, any earlier version of the project can be recovered at any time.

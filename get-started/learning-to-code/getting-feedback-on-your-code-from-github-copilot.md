@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 518aa813170706f93990326be4cf6f1f72ee20b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About coding collaboratively
 
 When you're working with others on {% data variables.product.github %}, you typically make your changes in a branch or fork of the main project and then submit them as a pull request. A pull request shows the differences between the original code and your changes, and invites the repository maintainer to merge your code into the project.

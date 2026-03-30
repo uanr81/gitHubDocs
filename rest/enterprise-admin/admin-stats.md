@@ -11,6 +11,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: f3d38e2af90815771e9262966bc03edc92879c01 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes %}## About admin stats
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators. Normal users will receive a `404` response.

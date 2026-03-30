@@ -7,6 +7,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Conceptual article template
 
 Use the content model for full instructions and examples on how to write conceptual content. For more information, see [AUTOTITLE](/contributing/style-guide-and-content-model/conceptual-content-type).
@@ -23,6 +27,10 @@ contentType: concepts
 versions:
   - version
 ---
+
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% comment %}
 - Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#conceptual to write this article.
@@ -74,6 +82,10 @@ versions:
   - <version>
 ---
 
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% comment %}
 Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#referential to write this article.-- >
 Great intros give readers a quick understanding of what's in the article, so they can tell whether it's relevant to them before moving ahead. For more tips, see https://docs.github.com/contributing/writing-for-github-docs/content-model
@@ -124,6 +136,10 @@ versions:
   - <version>
 ---
 
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% comment %}
 Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#procedural to write this article.-- >
 Great intros give readers a quick understanding of what's in the article, so they can tell whether it's relevant to them before moving ahead. For more tips, see https://docs.github.com/contributing/writing-for-github-docs/content-model
@@ -172,6 +188,10 @@ contentType: get-started
 versions:
   - <version>
 ---
+
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% comment %}
 Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#quickstart to write this article.
@@ -239,6 +259,10 @@ contentType: tutorials
 versions:
   - <version>
 ---
+
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% comment %}
 Follow the instructions in https://docs.github.com/contributing/writing-for-github-docs/content-model#quickstart to write this article.
@@ -312,6 +336,10 @@ contentType: tutorials
 versions:
   - <version>
 ---
+
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% comment %}
 - Great intros clarify who the guide is intended for, state what the user will accomplish, and state the technologies that will be used.
@@ -412,6 +440,10 @@ contentType: rai
 category:
   - Responsible use
 ---
+
+<!-- English Revision: 21f3dd4f63f01477e0048d5534ffc917041ee0ca $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 
 {% comment %}
 For the article title, replace APPLICATION with the name of the AI application, for example `Application card: Copilot chat`. 

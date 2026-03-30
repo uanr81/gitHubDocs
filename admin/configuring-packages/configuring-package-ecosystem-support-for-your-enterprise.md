@@ -14,6 +14,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: b3b8a44b2e9f523fd2f946e27c1cc8273c54857b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 ## About package ecosystem support

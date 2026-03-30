@@ -10,6 +10,10 @@ category:
   - Track spending and control costs
 ---
 
+<!-- English Revision: 70bbc85ce2f509d437380361ff7edd24471af719 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Cost centers allow you to attribute usage and spending to business units, improving accountability, forecasting, and cost allocation. You can also apply one or more budgets to them to control costs.
 
 ## Cost center creation

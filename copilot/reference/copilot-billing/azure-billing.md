@@ -10,6 +10,10 @@ allowTitleToDifferFromFilename: true
 contentType: reference
 ---
 
+<!-- English Revision: 7db2897ad3461d32f1c2698408952e7b3425c29a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can connect an Azure subscription to your organization or enterprise account and pay for {% data variables.product.prodname_copilot_short %} through Azure.
 
 {% data variables.product.prodname_copilot_short %} billing follows the same rules as other {% data variables.product.github %} products billed through Azure, including billing periods, invoicing, and usage reporting. For details, see [AUTOTITLE](/billing/reference/azure-billing).

@@ -13,6 +13,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: a5e899f0ea2b3b63ec955cde4d26d61cd7ab77a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% ifversion ghes < 3.21 %}
 ## About converting your personal account
 

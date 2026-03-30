@@ -12,6 +12,10 @@ versions:
 category:
   - Share and reuse content
 ---
+
+<!-- English Revision: edf8f7374cd88dfef422dd56b30ac5476dc3ed7d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.saved_replies %}
 1. Under "Saved replies", next to the saved reply you want to delete, click {% octicon "x" aria-label="The X" %}.

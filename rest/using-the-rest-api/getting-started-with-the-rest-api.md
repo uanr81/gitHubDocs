@@ -18,6 +18,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: d685065e5ac19d260d47744ad22e97f47ccf1d00 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 This article describes how to use the {% data variables.product.github %} REST API with {% data variables.product.prodname_cli %}, `curl`, or JavaScript. For a quickstart guide, see [AUTOTITLE](/rest/quickstart).

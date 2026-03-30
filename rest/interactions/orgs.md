@@ -13,6 +13,10 @@ category:
   - Manage organizations and teams
 ---
 
+<!-- English Revision: a17d7520caf41a9687ba56d810bb7cd02f8d9228 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organization interactions
 
 Organization owners can temporarily restrict which type of user can comment, open issues, or create pull requests in the organization's public repositories. {% data reusables.interactions.interactions-detail %} Here's more about the types of {% data variables.product.github %} users:

@@ -13,6 +13,10 @@ category:
 contentType: tutorials
 ---
 
+<!-- English Revision: aeb9892e38c44477628317c994efd175a9e34e08 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Creating issues manually can be time-consuming. {% data variables.copilot.copilot_chat_short %} lets you create issues from natural language, and automatically fills in the title, body, labels, and other metadata based on your prompt.
 
 ## Example scenario

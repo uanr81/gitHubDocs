@@ -10,6 +10,10 @@ category:
   - Administer enterprises and billing
 ---
 
+<!-- English Revision: 2f493d70516bf2a56cc8e88a06d02d84e52ef0c6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About global webhooks
 
 These endpoints are only available to [authenticated](/rest/overview/authenticating-to-the-rest-api) site administrators Normal users will receive a `404` response. To learn how to configure global webhooks, see [About global webhooks](/admin/monitoring-activity-in-your-enterprise/exploring-user-activity/managing-global-webhooks).

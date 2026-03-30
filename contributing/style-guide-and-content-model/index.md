@@ -18,3 +18,7 @@ children:
     - /tutorial-content-type
     - /about-combining-multiple-content-types
 ---
+
+<!-- English Revision: 0e422c886e969796ca06e10e3bed61eb9b3b7509 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

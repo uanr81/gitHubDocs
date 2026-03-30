@@ -10,3 +10,7 @@ children:
   - /managing-your-submissions-to-github-community-exchange
 ---
 
+<!-- English Revision: c0deade414b0db726f5683e35d1176a1a2f72911 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

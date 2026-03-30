@@ -10,6 +10,10 @@ redirect_from:
   - /codespaces/codespaces-reference/disaster-recovery-for-github-codespaces
 ---
 
+<!-- English Revision: 6e3fb90617d6c10e2cdcf28b03f54ffa1c17a1fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 We work hard to make sure that {% data variables.product.prodname_github_codespaces %} is always available to you. However, forces beyond our control sometimes impact the service in ways that can cause unplanned service disruptions.
 
 Although disaster recovery scenarios are rare occurrences, we recommend that you prepare for the possibility that there is an outage of an entire region. If an entire region experiences a service disruption, the locally redundant copies of your data would be temporarily unavailable.

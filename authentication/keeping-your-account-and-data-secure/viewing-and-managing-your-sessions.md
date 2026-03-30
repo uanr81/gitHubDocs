@@ -11,6 +11,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 684d561246c6dcde57887778cb1aed2b17639e4f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can view a list of devices that have logged into your account, and revoke any sessions that you don't recognize.
 
 {% data reusables.user-settings.access_settings %}

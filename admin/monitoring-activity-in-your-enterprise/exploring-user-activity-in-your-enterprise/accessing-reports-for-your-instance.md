@@ -9,6 +9,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 19ac5cbc7e46bf805ceff7ff4b3929f4cfef0f7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About reports for {% data variables.product.prodname_ghe_server %}
 
 If you need to get information about the users, organizations, and repositories on {% data variables.location.product_location %}, you can fetch data using the REST API. For more information, see [AUTOTITLE](/rest/about-the-rest-api/about-the-rest-api).
@@ -52,6 +56,10 @@ To access the other reports programmatically, replace `all_users` with `active_u
 
 Key               | Description
 -----------------:| ------------------------------------------------------------
+
+<!-- English Revision: 19ac5cbc7e46bf805ceff7ff4b3929f4cfef0f7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `created_at`      | When the user account was created (as an ISO 8601 timestamp)
 `id`              | Account ID for the user or organization
 `login`           | Account's login name
@@ -71,6 +79,10 @@ Key               | Description
 
 Key            | Description
 --------------:| ------------------------------------
+
+<!-- English Revision: 19ac5cbc7e46bf805ceff7ff4b3929f4cfef0f7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `id`           | Organization ID
 `created_at`   | When the organization was created
 `login`        | Organization's login name
@@ -85,6 +97,10 @@ Key            | Description
 
 Key             | Description
 ---------------:| ------------------------------------------------------------
+
+<!-- English Revision: 19ac5cbc7e46bf805ceff7ff4b3929f4cfef0f7c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `created_at`    | When the repository was created
 `owner_id`      | ID of the repository's owner
 `owner_type`    | Whether the repository is owned by a user or an organization

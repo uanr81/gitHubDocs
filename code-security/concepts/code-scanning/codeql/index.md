@@ -18,3 +18,7 @@ children:
   - /query-reference-files
   - /codeql-query-packs
 ---
+
+<!-- English Revision: 0eb6f1c76a09d98d43a1c8c7d4f78404d83744fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

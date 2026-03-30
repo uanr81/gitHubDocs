@@ -15,3 +15,7 @@ children:
   - /github-cli-reference
 ---
 
+<!-- English Revision: 5073342a7ca851f508b08e11af0fcc6f63545785 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

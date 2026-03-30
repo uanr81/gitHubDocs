@@ -17,3 +17,7 @@ children:
 shortTitle: Manage repository settings
 ---
 
+<!-- English Revision: 0309a8e73ce83a48ac225066ec48d8d2562c279d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

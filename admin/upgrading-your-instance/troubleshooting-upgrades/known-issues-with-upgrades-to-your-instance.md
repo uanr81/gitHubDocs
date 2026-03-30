@@ -13,6 +13,10 @@ category:
   - Back up and upgrade your instance
 ---
 
+<!-- English Revision: 60f76f44810a3d7c5ebd73e2a2a6b05c910c75b7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About known issues with {% data variables.product.prodname_ghe_server %} upgrades
 
 {% data variables.product.company_short %} is aware of the following issues that could impact upgrades to new releases of {% data variables.product.prodname_ghe_server %}. For more information, see "Known issues" in the [{% data variables.product.prodname_ghe_server %} release notes](/admin/release-notes).

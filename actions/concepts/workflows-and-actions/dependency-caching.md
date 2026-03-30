@@ -10,6 +10,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 5c98bcdec79dac8550c423c0e39505cbfc4df1c0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About workflow dependency caching
 
 Workflow runs often reuse the same outputs or downloaded dependencies from one run to another. For example, package and dependency management tools such as Maven, Gradle, npm, and Yarn keep a local cache of downloaded dependencies.

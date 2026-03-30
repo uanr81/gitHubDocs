@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/securing-your-organization/understanding-your-organizations-exposure-to-leaked-secrets/about-secret-security-with-github
 ---
 
+<!-- English Revision: 7f78cc2ac3334838692b3878e5013bc34f9bc8c2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.github %} provides tools to help you understand and address your organization's exposure to leaked secrets:
 
 - **Secret risk assessment**: A free, on-demand scan that reveals your organization's current exposure to leaked secrets.

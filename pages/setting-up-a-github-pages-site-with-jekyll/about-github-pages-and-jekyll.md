@@ -28,6 +28,10 @@ category:
   - Learn about GitHub Pages
 ---
 
+<!-- English Revision: 5c2237157985651b542c299cd813e71eff37d80b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.actions-is-preferred %}
 
 ## About Jekyll

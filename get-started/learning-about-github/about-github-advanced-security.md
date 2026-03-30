@@ -14,6 +14,10 @@ category:
   - Explore GitHub plans and features
 ---
 
+<!-- English Revision: d11bfe5141532b3d7a5012caf29b682a500ab4b2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_GHAS %} {% ifversion ghas-products %}products{% endif %}
 
 {% data variables.product.github %} has many features that help you improve and maintain the quality of your code. Some of these are included in all plans, such as dependency graph and {% data variables.product.prodname_dependabot_alerts %}.

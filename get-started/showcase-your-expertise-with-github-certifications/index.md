@@ -9,3 +9,7 @@ children:
   - /about-github-certifications
   - /registering-for-a-github-certifications-exam
 ---
+
+<!-- English Revision: 4735f1d42f261f94c6ff1ef7774ea9a032a2e6da $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

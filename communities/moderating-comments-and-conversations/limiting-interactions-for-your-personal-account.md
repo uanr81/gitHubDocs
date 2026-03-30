@@ -13,6 +13,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: 8960c7fd2b1ba46e82ac719a12371a85d029c4ce $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About temporary interaction limits
 
 Limiting interactions for your personal account enables temporary interaction limits for all public repositories owned by your personal account. {% data reusables.community.interaction-limits-restrictions %}

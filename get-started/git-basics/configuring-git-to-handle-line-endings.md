@@ -18,6 +18,10 @@ shortTitle: Handle line endings
 category:
   - Set up Git
 ---
+
+<!-- English Revision: aae5138691bce72135042a2c2c197c9b4b238b5a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About line endings
 
 Every time you press <kbd>return</kbd> on your keyboard you insert an invisible character called a line ending. Different operating systems handle line endings differently.

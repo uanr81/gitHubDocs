@@ -13,6 +13,10 @@ category:
   - Release software
 ---
 
+<!-- English Revision: c92c0d018b0db26dbf07fa50901cac4a7bc39e7a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Linking to the latest release
 
 You can share a link to the latest release for a repository by adding `releases/latest` to the end of a repository's URL. For example, the URL for the latest release of `octo-org/octo-repo` is `https://{% data variables.product.product_url %}/octo-org/octo-repo/releases/latest`.

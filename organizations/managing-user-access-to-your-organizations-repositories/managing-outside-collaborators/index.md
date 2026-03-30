@@ -14,3 +14,7 @@ children:
   - /reinstating-a-former-outside-collaborators-access-to-your-organization
 shortTitle: Manage outside collaborators
 ---
+
+<!-- English Revision: de6c92afaa1fa5c7309f3d8b50a574874e529b28 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

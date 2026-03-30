@@ -16,6 +16,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 0064a4343857e3e509db2ca1e7085a58b1da1330 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Literals
 
 As part of an expression, you can use `boolean`, `null`, `number`, or `string` data types.

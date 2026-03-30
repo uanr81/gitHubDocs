@@ -16,6 +16,10 @@ shortTitle: View project contributors
 category:
   - Track repository activity
 ---
+
+<!-- English Revision: c6ce937a7601ec0697c6f8be1300886fb57c149e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About contributors
 
 {% data reusables.repositories.repo-insights-commit-limit %}

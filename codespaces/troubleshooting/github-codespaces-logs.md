@@ -10,6 +10,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: d78c1d53a62b85e13f2e6397d353ca3ab0bfa7bd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Information on {% data variables.product.prodname_github_codespaces %} is output to various logs:
 
 {% webui %}

@@ -10,6 +10,10 @@ category:
   - Manage your plan and licenses
 ---
 
+<!-- English Revision: e76291130a08a52bddf338a6df00c8763de521ab $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When working with billing through the REST API to create budgets or query usage, you'll need to use specific product and SKU identifiers. This reference provides the valid values for these identifiers.
 
 ## Product-level identifiers

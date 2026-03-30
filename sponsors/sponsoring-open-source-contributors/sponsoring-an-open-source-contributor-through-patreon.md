@@ -9,6 +9,10 @@ shortTitle: Sponsor through Patreon
 contentType: how-tos
 ---
 
+<!-- English Revision: 75d16a74be6042ac155b6f998eec5378113aa7a6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About sponsoring through Patreon
 
 Rather than paying through {% data variables.product.prodname_dotcom %}, you can choose to sponsor eligible maintainers through Patreon on {% data variables.product.prodname_dotcom %}.

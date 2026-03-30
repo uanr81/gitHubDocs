@@ -17,6 +17,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 12f2c8c463a70e98610d13ac53c5b29cb05c027c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing your repository's deployment history
 
 On the deployments page of your repository, you can view the following aspects of your deployments.

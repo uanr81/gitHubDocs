@@ -15,6 +15,10 @@ category:
   - Create and set up a repository
 ---
 
+<!-- English Revision: 7ff0d9add7470a9e0bf96735b182c42a3bb11efa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About template repositories
 
 {% data reusables.repositories.about-template-repositories %}

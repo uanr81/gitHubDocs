@@ -9,6 +9,10 @@ category:
   - Set up GitHub Classroom
 ---
 
+<!-- English Revision: b2ee4d1b5ad7bbd463e8c36eebe26d5ff78c7cc6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Get started with {% data variables.product.github %}
 
 Teachers, students, and researchers can use tools from {% data variables.product.github %} to enrich a software development curriculum and develop real-world collaboration skills.

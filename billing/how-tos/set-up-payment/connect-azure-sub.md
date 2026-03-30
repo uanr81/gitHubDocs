@@ -19,6 +19,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: c6b76fd1df260f1add3fade9954374038a431e18 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can pay for metered usage of {% data variables.product.github %} features through Azure by connecting an Azure Subscription ID to your organization or enterprise account on {% data variables.product.github %}. See [AUTOTITLE](/billing/concepts/azure-subscriptions).
 
 {% data reusables.billing.usage-based-billing %}

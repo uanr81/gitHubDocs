@@ -26,3 +26,7 @@ children:
   - /troubleshooting-404-errors-for-github-pages-sites
 shortTitle: Get started
 ---
+
+<!-- English Revision: b48817cc4bd163efc50d701c935dbf5a049cda63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

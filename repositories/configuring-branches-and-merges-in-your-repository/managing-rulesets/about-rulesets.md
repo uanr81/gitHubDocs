@@ -12,6 +12,10 @@ category:
   - Manage branches and protect code
 ---
 
+<!-- English Revision: 4704333ac5a0d19db656389013d6581aeb097e58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About rulesets
 
 A ruleset is a named list of rules that applies to a repository or to multiple repositories in an organization for customers on {% data variables.product.prodname_team %} and {% data variables.product.prodname_enterprise %} plans. You can have up to 75 rulesets per repository, and 75 organization-wide rulesets.

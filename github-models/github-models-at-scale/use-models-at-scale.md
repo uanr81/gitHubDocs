@@ -8,6 +8,10 @@ permissions: 'Organization owners and enterprise owners'
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 286dadf945343850f35b129d5e5b52b4ae25f186 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.models.models-preview-note %}
 
 {% data variables.product.prodname_github_models %} allows your developers to build AI-powered applications at scale while your enterprise maintains control, compliance, and cost efficiency.

@@ -10,6 +10,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: 7adad6473672b90483106aa3084fbb9bd9a4516f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Slash commands are currently in {% data variables.release-phases.public_preview %} and subject to change.
 

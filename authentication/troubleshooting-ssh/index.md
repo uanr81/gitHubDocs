@@ -24,3 +24,7 @@ children:
   - /error-unknown-key-type
   - /error-were-doing-an-ssh-key-audit
 ---
+
+<!-- English Revision: d8fcb03e4055ed2295b64df3978cb819ab246d43 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

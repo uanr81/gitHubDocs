@@ -10,6 +10,10 @@ category:
   - Configure Copilot CLI
 ---
 
+<!-- English Revision: afe59b6ac872f68569aced52be7bc9f1b4559f5f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About authentication
 
 {% data variables.copilot.copilot_cli %} supports three authentication methods. The method you use depends on whether you are working interactively or in an automated environment.

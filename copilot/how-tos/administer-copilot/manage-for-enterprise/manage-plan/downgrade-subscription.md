@@ -19,6 +19,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: bfa41b8933a0ecaf87cfe8055b04c47a97ac925e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-accounts.copilot-licensing %}
 1. Click the **{% octicon "organization" aria-hidden="true" aria-label="organization" %} Organizations** tab.
 1. Locate the organization for which you want to downgrade {% data variables.product.prodname_copilot_short %}.

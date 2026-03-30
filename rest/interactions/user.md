@@ -13,6 +13,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 01d10488aeff0bd7e22b6d5e3e11b3d6169acd3c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user interactions
 
 You can use the REST API to temporarily restrict which type of user can comment, open issues, or create pull requests on your public repositories. {% data reusables.interactions.interactions-detail %} Here's more about the types of {% data variables.product.github %} users:

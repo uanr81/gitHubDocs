@@ -33,3 +33,7 @@ children:
   - /collaborating-with-pull-requests
 ---
 
+<!-- English Revision: 934e0217c934796e81eb2436b6ebf55f08ea6d9c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

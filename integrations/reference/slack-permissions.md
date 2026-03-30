@@ -11,6 +11,10 @@ category:
   - Learn about integrations
 ---
 
+<!-- English Revision: b846d670d422713fe67432ed13b72697f73e5cf9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By granting the {% data variables.product.github %} app access to your Slack workspace, you are providing necessary authorizations to your {% data variables.product.github %} account and your Slack workspace. These permissions enable the app to perform its functions and provide you with a seamless experience when using GitHub in Slack.
 
 ## Slack permissions

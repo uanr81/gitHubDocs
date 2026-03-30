@@ -11,6 +11,10 @@ category:
   - Learn about Copilot CLI # Copilot CLI bespoke page
 ---
 
+<!-- English Revision: 3b808f97dcc4c5f2bbe6c644b715e2c27a5a12d5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 The `/fleet` slash command in {% data variables.copilot.copilot_cli_short %} is designed to take an implementation plan and break it down into smaller, independent tasks that can be executed in parallel by subagents. This allows for faster completion of complex requests that involve multiple steps.

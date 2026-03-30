@@ -16,6 +16,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 057e19285cead158bcd6650bf8094eb6169abfe2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 For an overview of {% data variables.copilot.copilot_spaces %}, see [AUTOTITLE](/copilot/concepts/about-organizing-and-sharing-context-with-copilot-spaces).
 
 ## Creating a space

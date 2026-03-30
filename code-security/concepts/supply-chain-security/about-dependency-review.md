@@ -13,6 +13,10 @@ redirect_from:
 contentType: concepts
 ---
 
+<!-- English Revision: dc5b2e3db59017543965f909dc819d5eba9b08fe $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About dependency review
 
 {% data reusables.dependency-review.feature-overview %}

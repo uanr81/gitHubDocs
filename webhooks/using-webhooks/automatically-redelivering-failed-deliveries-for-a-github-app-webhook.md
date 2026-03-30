@@ -11,6 +11,10 @@ redirect_from:
   - /webhooks/using-webhooks/creating-a-script-to-automatically-redeliver-failed-deliveries-for-a-github-app-webhook
 ---
 
+<!-- English Revision: 9d6b99c5afa98bb2fc61c00956304c59590f7dcd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About automatically redelivering failed deliveries
 
 This article describes how to write a script to find and redeliver failed deliveries for a {% data variables.product.prodname_github_app %} webhook. For more information about failed deliveries, see [AUTOTITLE](/webhooks/using-webhooks/handling-failed-webhook-deliveries).

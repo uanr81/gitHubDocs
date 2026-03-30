@@ -14,3 +14,7 @@ redirect_from:
   - /copilot/how-tos/use-ai-models/create-a-custom-model
 contentType: how-tos
 ---
+
+<!-- English Revision: 0e1037865904eccaf5195f275af73b2927500eb3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

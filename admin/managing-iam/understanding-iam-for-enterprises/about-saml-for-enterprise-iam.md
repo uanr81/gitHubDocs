@@ -22,6 +22,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: 586f9e37c53018de110480aab3b088a99b23ebc2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SAML SSO for your enterprise
 
 {% ifversion ghec %}
@@ -84,6 +88,10 @@ We test and officially support the following IdPs. For SAML SSO, we offer limite
 
 IdP | SAML | Team synchronization |
 --- | :--: | :-------: |
+
+<!-- English Revision: 586f9e37c53018de110480aab3b088a99b23ebc2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 Active Directory Federation Services (AD FS) | {% octicon "check" aria-label= "Supported" %} | {% octicon "x" aria-label="Not supported" %} |
 Entra ID | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %} |
 Okta | {% octicon "check" aria-label="Supported" %} | {% octicon "x" aria-label="Not supported" %} |

@@ -13,6 +13,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: cbc16bc4fd9bf5f9159df19ae8433489ee0f6b20 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are enterprise policies and why are they important?
 
 {% data reusables.enterprise-onboarding.about-policies %}

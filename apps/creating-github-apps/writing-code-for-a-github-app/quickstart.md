@@ -13,6 +13,10 @@ category:
   - Write code for a GitHub App
 ---
 
+<!-- English Revision: 39118d2d66c847b52b4b4fb5e4c9734eb3572876 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 {% data variables.product.prodname_github_apps %} let you automate processes or integrate other platforms with {% data variables.product.company_short %}. For more info, see [AUTOTITLE](/apps/creating-github-apps/creating-github-apps/about-apps).

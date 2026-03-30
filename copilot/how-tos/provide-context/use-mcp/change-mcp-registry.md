@@ -11,6 +11,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: f7e28fa5d8e0e63fcf200badc3c3ab15a087f357 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 MCP registries for {% data variables.product.prodname_copilot_short %} in your IDE streamline the process of discovering and setting up MCP servers. By default, {% data variables.product.prodname_copilot_short %} uses the {% data variables.product.github %} MCP Registry, but you can configure your own MCP registry to customize the list of servers available in your environment.
 
 {% jetbrains %}

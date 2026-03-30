@@ -16,6 +16,10 @@ category:
   - Manage access and repository policies
 ---
 
+<!-- English Revision: cdae54043b3d34b7f4da1fa25f051394dc4060b6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About {% data variables.product.prodname_actions %} permissions for your repository

@@ -8,6 +8,10 @@ versions:
   ghes: '*'
 ---
 
+<!-- English Revision: 902ff5db235769b15a9d02a86c107880a217ab1c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About screenshots in {% data variables.product.prodname_docs %}
 
 There are positives and negatives to adding a screenshot. Screenshots make articles more visually scannable and make instructions easier to understand, especially for people who have difficulty reading. When supplied with alt text, screenshots help blind and low-vision users collaborate with sighted colleagues.
@@ -185,6 +189,10 @@ Images are located in the `/assets/images` directory. This directory has some su
 
 Directory | Usage
 --------- | ------
+
+<!-- English Revision: 902ff5db235769b15a9d02a86c107880a217ab1c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `/assets/images` | Images that are not specific to any {% data variables.product.prodname_enterprise %} product.
 `/assets/images/enterprise/enterprise-server` | Images that are applicable to all releases of {% data variables.product.prodname_ghe_server %} (GHES), or are applicable to the current release and future releases.
 `/assets/images/enterprise/<release number>`, such as `/assets/images/enterprise/3.0/` | When an image is changed in a new GHES release, add the new image to the original location, and move the old image to the directory corresponding to the latest release that the image applies to.

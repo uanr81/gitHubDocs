@@ -15,6 +15,10 @@ category:
   - Sign your commits
 ---
 
+<!-- English Revision: dba808dda89de6c26f63c5a43e0856877d05f28e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Telling Git about your GPG key
 
 {% mac %}

@@ -9,3 +9,7 @@ children:
   - /best-practices-for-projects
 allowTitleToDifferFromFilename: true
 ---
+
+<!-- English Revision: d8ec1d3ba8fca15abe3a9b78309f26366b700afc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

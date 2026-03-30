@@ -12,3 +12,7 @@ children:
   - /github-account-recovery-policy
 ---
 
+<!-- English Revision: 4ed6bf68749570080c0c4423c5f3fb6357140665 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

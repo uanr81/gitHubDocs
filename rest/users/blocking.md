@@ -11,6 +11,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: 055b78650ebb519c30dfe180dbd8a740e101e967 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About blocking users
 
 {% data reusables.user-settings.user-api %}

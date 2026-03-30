@@ -13,6 +13,10 @@ shortTitle: Existing GPG keys
 category:
   - Sign your commits
 ---
+
+<!-- English Revision: 6d49c9868dca7736f18000abe787c973731d155b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.gpg.supported-gpg-key-algorithms %}
 
 > [!NOTE]

@@ -15,6 +15,10 @@ shortTitle: Set your username
 category:
   - Set up Git
 ---
+
+<!-- English Revision: d2c7aa644f72aa02d3f8fd2d1ed48e6725a728a9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About Git usernames
 
 You can change the name that is associated with your Git commits using the `git config` command. The new name you set will be visible in any future commits you push to {% data variables.product.github %} from the command line. If you'd like to keep your real name private, you can use any text as your Git username.

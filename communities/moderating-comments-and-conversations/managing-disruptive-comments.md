@@ -15,6 +15,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: 1ea48bea64d1f7899105db57b25bdae2fbc200eb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Hiding a comment
 
 {% ifversion fpt or ghec %}Organization moderators, and anyone{% else %}Anyone{% endif %} with write access to a repository, can hide comments on issues, pull requests, and commits.

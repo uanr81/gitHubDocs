@@ -16,6 +16,10 @@ category:
   - Write workflows
 ---
 
+<!-- English Revision: 512004a774642f4037f7e20acdf0dc60527ace81 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ### USER

@@ -16,6 +16,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: 042bc01194d0df02be3bb1fc05392a4618cfcfb2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.actions-is-preferred %}
 
 ## About Jekyll build errors

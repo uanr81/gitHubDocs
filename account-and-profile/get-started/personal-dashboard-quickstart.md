@@ -21,6 +21,10 @@ category:
   - Set up your account
 ---
 
+<!-- English Revision: 44d3f1cf0cf5de1c025daad80aa1683f4d825587 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing your personal dashboard
 
 Your personal dashboard is the first page you'll see when you sign in on {% data variables.product.github %}.

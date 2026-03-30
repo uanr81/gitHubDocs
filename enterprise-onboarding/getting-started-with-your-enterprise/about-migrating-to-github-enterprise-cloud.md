@@ -7,6 +7,10 @@ shortTitle: Migrations
 contentType: concepts
 ---
 
+<!-- English Revision: 39acd5144862c988d020bec944ae60e612335116 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.migrations.about-migrations %}
 
 {% data variables.product.company_short %} provides a variety of different tools to support these migrations. Different tools support different migration pathways and provide different levels of migration fidelity. To determine the best tool for your migration, understand what you can migrate, and learn how to make your migration successful, see [AUTOTITLE](/migrations/overview/planning-your-migration-to-github).

@@ -19,6 +19,10 @@ category:
   - Create and set up a repository
 ---
 
+<!-- English Revision: f928db8bfd240c39376859165f5b97f050bb94d6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Owners can restrict repository creation permissions in an organization. For more information, see [AUTOTITLE](/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization).
 

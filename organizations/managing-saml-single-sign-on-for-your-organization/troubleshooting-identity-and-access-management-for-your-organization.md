@@ -10,6 +10,10 @@ category:
   - Configure SAML single sign-on
 ---
 
+<!-- English Revision: da9ca1d5262a4cb78aa1941160f4d8d5ba463d3f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.saml.current-time-earlier-than-notbefore-condition %}
 
 {% data reusables.saml.authentication-loop %}

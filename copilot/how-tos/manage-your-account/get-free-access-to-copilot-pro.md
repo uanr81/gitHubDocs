@@ -15,6 +15,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 981a4a528dcbb5041cca117916dabd2e29a2557d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About free {% data variables.copilot.copilot_pro %} access
 
 There are two ways to qualify for free access to {% data variables.copilot.copilot_pro_short %}:

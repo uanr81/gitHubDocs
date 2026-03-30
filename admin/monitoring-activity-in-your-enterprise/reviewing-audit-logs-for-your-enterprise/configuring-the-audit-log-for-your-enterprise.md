@@ -10,6 +10,10 @@ category:
   - Monitor and audit your enterprise
 ---
 
+<!-- English Revision: 3b422b7b72185d205c3f9156cae4522c1cd877df $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About audit log configuration
 
 You can configure a retention period for audit log data and see index storage details.

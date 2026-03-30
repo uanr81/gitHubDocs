@@ -21,3 +21,7 @@ redirect_from:
   - /github/importing-your-projects-to-github/importing-source-code-to-github/source-code-migration-tools
   - /migrations/importing-source-code/using-the-command-line-to-import-source-code/source-code-migration-tools
 ---
+
+<!-- English Revision: 5e4b90f371e7deb0ed8108e4b27b86adcb82cfa2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

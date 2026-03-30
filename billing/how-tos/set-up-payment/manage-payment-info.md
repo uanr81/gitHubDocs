@@ -24,6 +24,10 @@ category:
   - Set up payment
 ---
 
+<!-- English Revision: a569454ad674b88955d7a5fbc598332a178daf62 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The payment methods available depend on your account type. Enterprise and organization accounts have more payment options than personal accounts. Invoiced enterprise accounts make their payments using other methods. For more information, see [AUTOTITLE](/billing/reference/supported-payment-methods).
 
 ## Managing payment information

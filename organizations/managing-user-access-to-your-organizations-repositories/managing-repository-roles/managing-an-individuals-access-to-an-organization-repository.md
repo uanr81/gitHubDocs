@@ -18,6 +18,10 @@ category:
   - Control repository access
 ---
 
+<!-- English Revision: bf3b92a9324c217f683befecb7cf8285a62b1afa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About access to organization repositories
 
 When you remove a collaborator from a repository in your organization, the collaborator loses read and write access to the repository. If the repository is private and the collaborator has forked the repository, then their fork is also deleted, but the collaborator will still retain any local clones of your repository.

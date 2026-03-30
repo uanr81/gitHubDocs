@@ -14,6 +14,10 @@ contentType: how-tos
 category:
   - Scale your instance
 ---
+
+<!-- English Revision: 2adf3a17e4e9404015eaed8dc49ddbe3312edc5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## Stopping replication temporarily
 
 1. If necessary, stop a geo-replication replica from serving user traffic by removing the Geo DNS entries for the replica.

@@ -13,6 +13,10 @@ versions:
 category:
   - Create and set up a repository
 ---
+
+<!-- English Revision: f87d66eaedc54c8676d00b0d0ee562ae1c9c46e4 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About cloning a repository
 
 {% webui %}

@@ -16,6 +16,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 54a62a0af836630a7501d2583982a603a559989a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Defining and using job outputs
 
 1. Open the workflow file containing the job you want to get outputs from.

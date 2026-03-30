@@ -11,6 +11,10 @@ category:
 contentType: concepts
 ---
 
+<!-- English Revision: fa6f689dc7657071b1cd60ea93f25ff49f885c8a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Agent Skills work with {% data variables.copilot.copilot_coding_agent %}, the {% data variables.copilot.copilot_cli %} and agent mode in {% data variables.product.prodname_vscode %} Insiders. Support in the stable version of {% data variables.product.prodname_vscode_shortname %} is coming soon.
 

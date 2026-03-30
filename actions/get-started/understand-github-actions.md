@@ -21,6 +21,10 @@ category:
   - Get started with GitHub Actions
 ---
 
+<!-- English Revision: 4cce521f7c39020275a7b2fcc8208290a1a2d14f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Overview

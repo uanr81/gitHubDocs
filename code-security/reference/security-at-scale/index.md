@@ -13,3 +13,7 @@ children:
   - /security-configuration-enforcement
   - /troubleshoot-security-configurations
 ---
+
+<!-- English Revision: 07c3ab2149889947e5d107509d7bbb98c7cb8891 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

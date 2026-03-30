@@ -18,6 +18,10 @@ category:
   - Reuse and share automations
 ---
 
+<!-- English Revision: e49980094cb1fff9e649816ce197fbdcd422c2ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## Creating workflow templates

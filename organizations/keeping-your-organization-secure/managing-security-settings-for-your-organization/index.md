@@ -16,3 +16,7 @@ children:
   - /audit-log-events-for-your-organization
   - /accessing-compliance-reports-for-your-organization
 ---
+
+<!-- English Revision: 2dd80255cf9cb1c4be7bb25f607b4de371d7049e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

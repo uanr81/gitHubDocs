@@ -14,6 +14,10 @@ shortTitle: Collaboration
 category:
   - Store large files with Git LFS
 ---
+
+<!-- English Revision: c9f505e0497e046e653bde41e66674f3620e5903 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 If collaborators on your repository don't have {% data variables.large_files.product_name_short %} installed, they won't have access to the original large file. If they attempt to clone your repository, they will only fetch the pointer files, and won't have access to any of the actual data.
 
 > [!TIP]

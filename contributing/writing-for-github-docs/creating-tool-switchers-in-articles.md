@@ -10,6 +10,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/creating-tool-switchers-in-articles
 ---
 
+<!-- English Revision: 12a6015046acad4e00b77bad86335a59df956fe5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About tool switchers
 
 In some articles, we write content tailored to different tools (the {% data variables.product.prodname_dotcom %} UI, {% data variables.product.prodname_cli %}, {% data variables.product.prodname_desktop %}, cURL, {% data variables.product.prodname_codespaces %}, {% data variables.product.prodname_vscode_shortname %}, GraphQL API, etc.) The tool switcher lets people select a tool to see only the content that is relevant to that tool since tools may have different conceptual or procedural information.

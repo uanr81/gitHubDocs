@@ -9,6 +9,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: bc19a5b0fa28a83fc51204afddca7950b62754c5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 This article explains how seat assignment for {% data variables.product.prodname_copilot_short %} works in organizations and enterprises.
 
 ## What is a {% data variables.product.prodname_copilot_short %} seat?

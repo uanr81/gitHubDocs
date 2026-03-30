@@ -18,6 +18,10 @@ category:
   - Track your contributions
 ---
 
+<!-- English Revision: 0454f16b9372fda920d1c8812daca35b7fb2c35b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing the visibility of the activity overview on your profile
 
 {% data reusables.profile.access_profile %}

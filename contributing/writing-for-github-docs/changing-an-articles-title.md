@@ -10,6 +10,10 @@ redirect_from:
   - /contributing/syntax-and-versioning-for-github-docs/changing-an-articles-title
 ---
 
+<!-- English Revision: df803986999f83408a1fa5e327e459e0b71fbd93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Changing the title of an article
 
 Sometimes, it's necessary to change the title of a help article. There are several considerations to keep in mind when you retitle an article.
@@ -30,11 +34,19 @@ Each article contains a metadata section or frontmatter located at the **top of 
 
 ```yaml
 ---
+
+<!-- English Revision: df803986999f83408a1fa5e327e459e0b71fbd93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 title: Your article name
 intro:
 redirect_from:
   - /articles/older-outdated-article-name/
 ---
+
+<!-- English Revision: df803986999f83408a1fa5e327e459e0b71fbd93 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ```
 
 #### Frontmatter update checklist

@@ -12,6 +12,10 @@ children:
 shortTitle: OpenTelemetry metrics
 ---
 
+<!-- English Revision: 968337abe0bc7d02da359e63f46ebc77a85167ae $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise.opentelemetry-migration %}
 
 {% ifversion ghes = 3.18 %}

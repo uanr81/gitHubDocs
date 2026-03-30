@@ -10,6 +10,10 @@ category:
   - Import source code
 ---
 
+<!-- English Revision: c434aa27916f57f2d650f49c7449f61cc8ffec7a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 To follow these steps, you must use a macOS or Linux system and have the following tools installed:

@@ -14,6 +14,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: c955844de0a930c306c56504ceec91f2e503b092 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing the audit log
 
 > [!NOTE]

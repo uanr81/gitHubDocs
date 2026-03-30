@@ -12,6 +12,10 @@ category:
   - Organize teams
 ---
 
+<!-- English Revision: a4bed4462ca3cf2b0ae38610f4d426ada2a369c9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!TIP]
 > Only organization owners can delete parent teams. For more information, see [AUTOTITLE](/organizations/organizing-members-into-teams/about-teams).
 

@@ -16,6 +16,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: 259a803d4ca32b35f048502306912161071f4b4f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Pricing for {% data variables.copilot.copilot_pro_short %} and {% data variables.copilot.copilot_pro_plus_short %}
 
 {% data variables.product.github %} offers two paid plans for individuals: {% data variables.copilot.copilot_pro_short %} and {% data variables.copilot.copilot_pro_plus_short %}. Both plans are available on a monthly or yearly billing cycle.

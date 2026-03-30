@@ -12,6 +12,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: b77214f171aea8ad7e15a319ee38bfa876b2a9f5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About SSH signing key administration
 
 {% data reusables.user-settings.user-api %}

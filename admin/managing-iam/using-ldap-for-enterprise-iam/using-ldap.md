@@ -20,6 +20,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: d0c25ec97b7c9cb2fcfa99513ff05c3432dea638 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About LDAP authentication for {% data variables.product.prodname_ghe_server %}
 
 LDAP is a popular application protocol for access and maintenance of directory information services, and is one of the most common protocols for integration of third-party software with large company user directories. For more information, see [Lightweight Directory Access Protocol](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) on Wikipedia.

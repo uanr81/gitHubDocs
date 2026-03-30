@@ -13,6 +13,10 @@ shortTitle: Permission denied (publickey)
 category:
   - Troubleshoot authentication issues
 ---
+
+<!-- English Revision: 05c2612edac1582f844c264e196b5bdf2a6ea714 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% ifversion ghec %}
 
 > [!NOTE] {% data reusables.enterprise-data-residency.access-domain %}

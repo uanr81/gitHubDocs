@@ -15,6 +15,10 @@ shortTitle: Deleted or changes visibility
 category:
   - Work with forks
 ---
+
+<!-- English Revision: d5c4da2c6ccede16e9dc7d3733d3ec23322b3e58 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.repositories.deleted_forks_from_private_repositories_warning %}
 
 ## Deleting a private repository

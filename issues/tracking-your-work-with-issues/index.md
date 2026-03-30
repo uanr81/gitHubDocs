@@ -15,3 +15,7 @@ redirect_from:
   - /issues/tracking-your-work-with-issues/managing-issues
   - /issues/tracking-your-work-with-issues/configuring-issues
 ---
+
+<!-- English Revision: eb2c450b91e889478ef67df5c44b45113aedb20c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

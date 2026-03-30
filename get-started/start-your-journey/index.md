@@ -32,3 +32,7 @@ journeyTracks:
       - href: '/get-started/start-your-journey/uploading-a-project-to-github'
       - href: '/get-started/start-your-journey/git-and-github-learning-resources'
 ---
+
+<!-- English Revision: a13fd707f44026f231c85e5c9a2e3d1e58368a5e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

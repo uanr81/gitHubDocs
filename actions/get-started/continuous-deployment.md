@@ -18,6 +18,10 @@ category:
   - Get started with GitHub Actions
 ---
 
+<!-- English Revision: c982f61ad1ab4496af6456f32f704b71680e47e5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About continuous deployment

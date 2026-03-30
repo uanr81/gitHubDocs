@@ -15,6 +15,10 @@ category:
   - Enable GitHub features for your enterprise
 ---
 
+<!-- English Revision: ce771339bd538a08ea5d0cbcca032054f2c104fa $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.actions.enterprise-github-hosted-runners %}
 
 ## About actions on {% data variables.product.prodname_ghe_server %}

@@ -18,6 +18,10 @@ category:
   - Deploy to environments
 ---
 
+<!-- English Revision: b2c14e777cf11f006d8b27c6800fdc6fe9b879f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Prerequisites
 
 Before you proceed with creating the workflow, you will need to complete the following steps for your Kubernetes project. This guide assumes the root of your project already has a `Dockerfile` and a Kubernetes Deployment configuration file.

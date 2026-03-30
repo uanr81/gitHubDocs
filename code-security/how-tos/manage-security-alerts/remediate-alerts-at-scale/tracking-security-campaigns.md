@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/securing-your-organization/fixing-security-alerts-at-scale/tracking-security-campaigns
 ---
 
+<!-- English Revision: 05a8a466fb8d12d0e7682e3cd53d13764f187888 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security.secrets-campaign-preview %}
 
 ## Tracking campaigns across your organization

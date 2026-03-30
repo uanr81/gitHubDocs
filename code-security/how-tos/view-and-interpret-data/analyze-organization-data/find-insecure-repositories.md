@@ -13,6 +13,10 @@ redirect_from:
   - /code-security/how-tos/view-and-interpret-data/analyze-organization-data/interpreting-security-findings
 ---
 
+<!-- English Revision: f1984ebbc95c72eea37eaf73c77fb9177138290f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > {% data reusables.security-overview.information-varies-GHAS %}
 

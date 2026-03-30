@@ -15,6 +15,10 @@ category:
   - Troubleshoot authentication issues
 ---
 
+<!-- English Revision: f7b660f8c15235537ee3029723338e82bad1e6a2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Checking your commit signature verification status
 
 1. On {% data variables.product.github %}, navigate to your pull request.

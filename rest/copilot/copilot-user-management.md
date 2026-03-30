@@ -14,6 +14,10 @@ category:
   - Use Copilot and AI services
 ---
 
+<!-- English Revision: 131fda7c9cd387cb18f229d37a6d78b99c3e42f8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE] These endpoints are in {% data variables.release-phases.public_preview %} and subject to change.
 
 <!-- Content after this section is automatically generated -->

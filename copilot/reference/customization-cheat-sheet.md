@@ -9,6 +9,10 @@ category:
 contentType: reference
 ---
 
+<!-- English Revision: 079b0ec0838f8c6539f094469063c50e5dd1708b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_copilot %} offers several customization features that let you tailor its behavior to your workflow, your team's standards, and your project's needs. Use the tables below to find the right one for your use case.
 
 ## Feature overview

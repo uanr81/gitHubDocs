@@ -14,3 +14,7 @@ children:
   - /managing-security-settings-for-your-organization
 shortTitle: Organization security
 ---
+
+<!-- English Revision: 6df155e8537a18fea073e7a92c62a054177eb8d7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

@@ -12,12 +12,20 @@ category:
   - Sign in with SSO or a passkey
 ---
 
+<!-- English Revision: 2be2538ee3d8f131e083801354698e5462de6aff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you use a {% data variables.enterprise.prodname_managed_user %}, you must authenticate through your identity provider (IdP) to access {% data variables.product.prodname_dotcom %}. The location where you can authenticate depends on whether your enterprise uses SAML or OIDC authentication.
 
 ## Supported authentication locations
 
 Authentication location | SAML | OIDC
 --- | --- | --- |
+
+<!-- English Revision: 2be2538ee3d8f131e083801354698e5462de6aff $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 IdP application portal | {% octicon "check" aria-label="Supported" %} | {% octicon "x" aria-label="Not supported" %}
 Login page on {% data variables.product.prodname_dotcom %} |{% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %}
 The profile page for an organization or enterprise on {% data variables.product.prodname_dotcom %} | {% octicon "check" aria-label="Supported" %} | {% octicon "check" aria-label="Supported" %}

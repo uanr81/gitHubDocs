@@ -21,3 +21,7 @@ children:
   - /managing-issue-fields-in-your-organization
   - /adding-and-managing-issue-fields
 ---
+
+<!-- English Revision: a5f690ae3523b514deac9cca4c619c3761d13dba $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

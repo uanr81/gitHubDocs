@@ -8,6 +8,10 @@ redirect_from:
   - /github/site-policy/github-community-guidelines#disrupting-the-experience-of-other-users
 ---
 
+<!-- English Revision: 107b05c08fd0845a23d525f8d5d1b1df1a166f0d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Being part of a community includes recognizing how your behavior affects others and engaging in meaningful and productive interactions with people and the platform they rely on.
 
 We do not allow behavior that significantly or continually disrupts the experience of other users. This includes:

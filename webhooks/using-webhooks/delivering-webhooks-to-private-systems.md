@@ -6,6 +6,10 @@ versions:
   fpt: '*'
   ghec: '*'
 ---
+
+<!-- English Revision: 44206adac6fd8cb8ab16539c8b83298cb9ce8a7e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About integrating with private systems via reverse proxy
 
 You may want to deliver {% data variables.product.company_short %} webhooks to private systems that are not directly accessible from the internet, such as CI systems, work management tools, and custom apps. You can use a reverse proxy to receive webhook payloads from {% data variables.product.company_short %} and deliver them to the your private system.

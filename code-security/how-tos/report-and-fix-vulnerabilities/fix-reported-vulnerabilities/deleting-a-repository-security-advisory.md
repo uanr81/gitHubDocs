@@ -16,6 +16,10 @@ contentType: how-tos
 shortTitle: Delete repository advisories
 ---
 
+<!-- English Revision: 91e4e84c5ac5519284beb81c4f519c284e8e613f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-advisory.repository-level-advisory-note %}
 
 If you publish a security advisory in error, you can delete the security advisory by contacting {% data variables.contact.contact_support %}.

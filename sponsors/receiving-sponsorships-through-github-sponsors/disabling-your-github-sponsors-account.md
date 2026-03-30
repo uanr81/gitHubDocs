@@ -8,6 +8,10 @@ shortTitle: Disable your account
 contentType: how-tos
 ---
 
+<!-- English Revision: e2954ce3e9cdfd42235d7f2e7e0bf65e176d1937 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 If you are receiving sponsorship payments, you'll need to contact GitHub Support to disable your {% data variables.product.prodname_sponsors %} account.
 
 If you don't have any sponsors, then you can disable your {% data variables.product.prodname_sponsors %} account on GitHub.

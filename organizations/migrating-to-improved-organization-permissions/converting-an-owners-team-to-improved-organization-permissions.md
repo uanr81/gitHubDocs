@@ -15,6 +15,10 @@ category:
   - Assign roles and permissions
 ---
 
+<!-- English Revision: 378d15e476a32a6565a3814d20ab94b71ed9d5fd $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You have a few options to convert your legacy Owners team:
 
 * Give the team a new name that denotes the members have a special status in the organization.

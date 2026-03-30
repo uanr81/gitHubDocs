@@ -14,3 +14,7 @@ children:
   - /interpreting-secret-risk-assessment-results
   - /organizing-remediation-efforts-for-leaked-secrets
 ---
+
+<!-- English Revision: 5ca7639433d902bbc0afc25e21e92e39dfb303a0 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

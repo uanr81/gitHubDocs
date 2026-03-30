@@ -15,6 +15,10 @@ category:
   - Author and optimize with Copilot
 ---
 
+<!-- English Revision: 30aa098eea4469c7a76608592c114a8dbffddd8f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% jetbrains %}
 
 This version of this article is for {% data variables.product.prodname_copilot_short %} in JetBrains IDEs. For {% data variables.product.prodname_copilot_short %} on other platforms, click the appropriate tab above.

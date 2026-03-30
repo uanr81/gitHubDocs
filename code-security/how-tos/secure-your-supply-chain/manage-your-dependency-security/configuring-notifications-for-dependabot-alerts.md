@@ -14,6 +14,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 9815cd795ce7807df09f55a3135dd8905fddaf83 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 By default, {% data variables.product.github %} sends notifications about new alerts by email to people with write, maintain, or admin permissions to a repository. See [AUTOTITLE](/code-security/concepts/supply-chain-security/about-dependabot-alerts#notifications-for-alerts).
 
 ## Configuring notifications for {% data variables.product.prodname_dependabot_alerts %}

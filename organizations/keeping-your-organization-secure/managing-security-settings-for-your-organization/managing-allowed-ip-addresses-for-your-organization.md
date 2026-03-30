@@ -12,6 +12,10 @@ category:
   - Secure and monitor your organization
 ---
 
+<!-- English Revision: 23c110c5b491eae91b26fbeb9c8b4e221c12f4c8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About allowed IP addresses
 
 By default, authorized users can access your organization's resources from any IP address. You can restrict access to your organization's private resources by configuring a list that allows or denies access from specific IP addresses. {% data reusables.identity-and-permissions.ip-allow-lists-example-and-restrictions %}

@@ -28,3 +28,7 @@ children:
   - /analyze-security
 contentType: tutorials
 ---
+
+<!-- English Revision: e55140c45d9d96a5f581ca01a2ea12b424502da7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

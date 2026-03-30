@@ -19,6 +19,10 @@ versions:
   ghes: '*'
 contentType: how-tos
 ---
+
+<!-- English Revision: 693ec31443a19abe6a1bba7ed1f72fea51b92454 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From /features/security/software-supply-chain page "Browsing security vulnerabilities in the GitHub Advisory Database".-->
 
 ## Accessing an advisory in the {% data variables.product.prodname_advisory_database %}

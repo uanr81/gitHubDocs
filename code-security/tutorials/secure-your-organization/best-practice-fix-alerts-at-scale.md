@@ -14,6 +14,10 @@ redirect_from:
   - /code-security/securing-your-organization/fixing-security-alerts-at-scale
 ---
 
+<!-- English Revision: f079d04ab9c2be89e870d7ea494ef3b11fcfcea9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Launching your first campaign
 
 In this tutorial, you’ll plan and run your first organization-wide security campaign focused on XSS alerts. Along the way, you’ll learn how to select the right alerts, prepare developers for success, and structure a campaign that drives meaningful improvements in your security posture.

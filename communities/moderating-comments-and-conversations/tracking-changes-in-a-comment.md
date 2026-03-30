@@ -13,6 +13,10 @@ category:
   - Moderate comments and conversations
 ---
 
+<!-- English Revision: ca5ff38686d4b8564c97a8e63e06fc1ecbb1fa9b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Viewing a comment's edit history details
 
 Anyone with read access to a repository can view a comment's edit history.

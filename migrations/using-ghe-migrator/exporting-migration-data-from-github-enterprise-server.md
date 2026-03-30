@@ -21,6 +21,10 @@ category:
   - Run an enterprise migration
 ---
 
+<!-- English Revision: 2b7bac8d7cf1402fdb26d5c2d69c2c4e686af852 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Preparing the {% data variables.product.prodname_ghe_server %} source instance
 
 1. Verify that you are a site administrator on the {% data variables.product.prodname_ghe_server %} source. The best way to do this is to verify that you can [SSH into the instance]({% ifversion not ghes %}/enterprise-server@latest{% endif %}/admin/configuration/configuring-your-enterprise/accessing-the-administrative-shell-ssh).

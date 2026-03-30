@@ -11,6 +11,10 @@ category:
   - Troubleshoot a GitHub Pages site error
 ---
 
+<!-- English Revision: 1f01f48248159b1366b2de9a41f04ec18a2ce695 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Troubleshooting 404 errors
 
 In this guide you'll find common reasons you may be seeing a 404 error while building your {% data variables.product.prodname_pages %} site.

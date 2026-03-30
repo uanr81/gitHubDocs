@@ -29,6 +29,10 @@ category:
   - Create and work with issues
 ---
 
+<!-- English Revision: fb142b353067c709238e369e26016c160a0f9145 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Issues can be used to keep track of bugs, enhancements, or other requests. For more information, see [AUTOTITLE](/issues/tracking-your-work-with-issues/about-issues).
 
 {% data reusables.repositories.administrators-can-disable-issues %}
@@ -147,6 +151,10 @@ If you create an invalid URL using query parameters, or if you don't have the pr
 
 Query parameter | Example
 ---  | ---
+
+<!-- English Revision: fb142b353067c709238e369e26016c160a0f9145 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 `title` | `https://github.com/octo-org/octo-repo/issues/new?labels=bug&title=New+bug+report` creates an issue with the label "bug" and title "New bug report."
 `body` | `https://github.com/octo-org/octo-repo/issues/new?title=New+bug+report&body=Describe+the+problem.` creates an issue with the title "New bug report" and the comment "Describe the problem" in the issue body.
 `labels` | `https://github.com/octo-org/octo-repo/issues/new?labels=help+wanted,bug` creates an issue with the labels "help wanted" and "bug".

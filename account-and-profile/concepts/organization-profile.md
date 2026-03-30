@@ -19,6 +19,10 @@ category:
   - Participate in organizations
 ---
 
+<!-- English Revision: 97b59ef1b1ab1ef62686039b7fb8356bb641058c $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can customize your organization's profile by adding any of the following:
 
 * A description

@@ -10,6 +10,10 @@ category:
   - Set up a GitHub Pages site
 ---
 
+<!-- English Revision: d56cd8320c2d47172a1dea008129fa9cd70e3189 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Usage limits
 
 {% data variables.product.prodname_pages %} is not intended for or allowed to be used as a free web-hosting service to run your online business, e-commerce site, or any other website that is primarily directed at either facilitating commercial transactions or providing commercial software as a service (SaaS). {% data reusables.pages.no_sensitive_data_pages %}

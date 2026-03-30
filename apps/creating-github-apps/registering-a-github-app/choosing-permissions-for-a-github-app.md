@@ -19,6 +19,10 @@ category:
   - Register and configure a GitHub App
 ---
 
+<!-- English Revision: cda4fbcbf2f5d779c684a894d3fcffa4a6d3fe44 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About {% data variables.product.prodname_github_app %} permissions
 
 {% data variables.product.prodname_github_apps %} don't have any permissions by default. When you register a {% data variables.product.prodname_github_app %}, you can select permissions for the app. The permissions that you select determine what the app can do with {% data variables.product.company_short %}'s APIs and what webhooks the app can subscribe to. You should select the minimum permissions required for the app.

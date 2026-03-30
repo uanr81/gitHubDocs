@@ -13,6 +13,10 @@ category:
 contentType: how-tos
 ---
 
+<!-- English Revision: 965bf965a9eef48772b532a1e90bc573392bac53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!WARNING]
 > * {% data reusables.actions.outside-collaborators-actions %}
 > * {% data reusables.actions.scoped-token-note %}

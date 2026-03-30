@@ -14,6 +14,10 @@ category:
   - Managing a GitHub Pages site
 ---
 
+<!-- English Revision: 3051b5fb8541c35b556d929d46fecbc7fbf58d04 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.pages.actions-is-preferred %}
 
 People with write permissions for a repository can add content to a {% data variables.product.prodname_pages %} site using Jekyll.

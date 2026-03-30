@@ -9,6 +9,10 @@ versions:
 allowTitleToDifferFromFilename: true
 ---
 
+<!-- English Revision: 55b983f96d048a05f14336fd1e575e7999efca63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About diagrams in {% data variables.product.prodname_docs %}
 
 Diagrams use shapes, lines, and labels to explain concepts visually. We use diagrams to support textual information in {% data variables.product.prodname_docs %}.

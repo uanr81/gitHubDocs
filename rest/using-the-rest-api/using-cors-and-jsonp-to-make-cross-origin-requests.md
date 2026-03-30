@@ -10,6 +10,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: f7ea59d2ec2f19725c44270c828e50421afd89d9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About cross-origin requests
 
 A cross-origin request is a request made to a different domain than the one originating the request. For security reasons, most web browsers block cross-origin requests. However, you can use cross-origin resource sharing (CORS) and JSONP callbacks to make cross-origin requests.

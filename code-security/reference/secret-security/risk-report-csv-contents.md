@@ -11,6 +11,10 @@ redirect_from:
 contentType: reference
 ---
 
+<!-- English Revision: fc28032e62146d28eca9dfddb0f53e293f92097d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 The {% data variables.product.prodname_secret_risk_assessment %} report CSV file includes the following information:
 
 | CSV column | Name                   | Description                                               |

@@ -13,6 +13,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 3bb060d3538f04bd596a4fc29e7d419a4591ade5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Accessing your organization dashboard
 
 {% data reusables.dashboard.access-org-dashboard %}

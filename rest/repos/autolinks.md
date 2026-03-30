@@ -12,6 +12,10 @@ category:
   - Manage repositories and code
 ---
 
+<!-- English Revision: fb32ff5779316d30873a70fab2c131b2d423b7d3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository autolinks
 
 To help streamline your workflow, you can use the REST API to add autolinks to external resources like JIRA issues and Zendesk tickets. For more information, see [AUTOTITLE](/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources).

@@ -11,3 +11,7 @@ children:
   - /about-enterprise-billing
   - /about-migrating-to-github-enterprise-cloud
 ---
+
+<!-- English Revision: e677f83eae062b74d40154927e034876ad078896 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

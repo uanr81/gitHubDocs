@@ -19,6 +19,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 946f0d0264eb90877acae6ca0b571aee0d624463 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 >[!NOTE]
 > You must already have a paid {% data variables.copilot.copilot_business_short %} plan to upgrade to {% data variables.copilot.copilot_enterprise_short %}. Trial plans are not eligible for upgrade.
 

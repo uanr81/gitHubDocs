@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 31596f6e8e685c541b9369412e2273ecbb1f4b78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Can {% data variables.product.prodname_copilot_short %} help me learn to code?
 
 Yes! {% data variables.product.prodname_copilot_short %} can adapt to meet your changing needs throughout your coding journey. When you're an experienced developer, you'll use {% data variables.product.prodname_copilot_short %} as a coding assistant. While you're learning to code, it's more beneficial as a **supportive companion**.

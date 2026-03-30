@@ -14,6 +14,10 @@ versions:
 contentType: concepts
 ---
 
+<!-- English Revision: 5a92d60412c9cd298cd329ff76d9a2b9658d9d66 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning %}
 
 {% data reusables.code-scanning.about-codeql-analysis %}

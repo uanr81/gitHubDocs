@@ -19,6 +19,10 @@ category:
   - Install and configure your instance
 ---
 
+<!-- English Revision: 6da5366758ab99a1e4b2485fafd034e4c00594ea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Default NTP servers
 
 We recommend configuring your own preferred NTP servers. The default NTP server values on GitHub Enterprise Server are the following:

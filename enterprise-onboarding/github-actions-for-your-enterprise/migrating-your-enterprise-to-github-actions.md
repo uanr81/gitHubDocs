@@ -8,6 +8,10 @@ allowTitleToDifferFromFilename: true
 contentType: how-tos
 ---
 
+<!-- English Revision: 506281a0e381e80f305bb2cad9d5677f4cbc943f $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About enterprise migrations to {% data variables.product.prodname_actions %}
 
 To migrate your enterprise to {% data variables.product.prodname_actions %} from an existing system, you can plan the migration, complete the migration, and retire existing systems.

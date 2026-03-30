@@ -17,6 +17,10 @@ contentType: concepts
 category:
   - Participate in organizations
 ---
+
+<!-- English Revision: 6736a1efa6fa839de5332b4089cab96c0234bd77 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 An organization owner can invite you to join their organization as a member, billing manager, or owner. An organization owner or member with admin privileges for a repository can invite you to collaborate in one or more repositories as an outside collaborator. For more information, see [AUTOTITLE](/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization).
 
 You can access organizations you're a member of on your profile page. For more information, see [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/accessing-an-organization).

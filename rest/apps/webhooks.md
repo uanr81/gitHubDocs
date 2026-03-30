@@ -14,6 +14,10 @@ category:
   - Build apps and integrations
 ---
 
+<!-- English Revision: 74efb39144c1e0290520c53b1a2c4a0f79ee4a00 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About webhooks for {% data variables.product.prodname_github_apps %}
 
 A {% data variables.product.prodname_github_app %}'s webhook allows your server to receive HTTP `POST` payloads whenever certain events happen for a {% data variables.product.prodname_github_app %}. For more information, see [AUTOTITLE](/webhooks) and [AUTOTITLE](/apps/creating-github-apps/registering-a-github-app/using-webhooks-with-github-apps).

@@ -14,6 +14,10 @@ category:
   - Learn about Copilot
 ---
 
+<!-- English Revision: fe4bd7f0136ed80550221572e8b172b9a16d451b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Overview
 
 The use of AI tools is increasingly becoming a standard part of a software developer's daily workflow. To be competitive in the job market, it's important to know which AI tools to use for each task you face as a developer.

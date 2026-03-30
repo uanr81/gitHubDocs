@@ -15,6 +15,10 @@ shortTitle: Issues-only repository
 category:
   - Create and set up a repository
 ---
+
+<!-- English Revision: 3fcf1b0befa91c71666c5874c9cee3726d9840f3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 1. Create a **private** repository to host the source code from your project.
 1. Create a second repository with the permissions you desire to host the issue tracker.
 1. Add a README file to the issues repository explaining the purpose of this repository and linking to the issues section.

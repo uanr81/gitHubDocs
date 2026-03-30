@@ -37,3 +37,7 @@ children:
   - /github-code-search
 shortTitle: Search on GitHub
 ---
+
+<!-- English Revision: 29dea111e7266353a4022d32497a6b15fc4f6328 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

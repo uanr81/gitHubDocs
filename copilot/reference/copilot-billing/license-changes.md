@@ -10,6 +10,10 @@ allowTitleToDifferFromFilename: true
 contentType: reference
 ---
 
+<!-- English Revision: 7c9174d5c5aa1fd0617f04b2b5a6483107d6b280 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data variables.product.prodname_copilot_short %} follows the same billing rules as other license-based products on {% data variables.product.company_short %}.
 For the general concepts, see:
 

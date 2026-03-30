@@ -13,6 +13,10 @@ shortTitle: Approve {% data variables.product.prodname_oauth_app %} access
 category:
   - Manage app and API access
 ---
+
+<!-- English Revision: 4c0d185706f74719d7703456a670ebe851f3418b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 When {% data variables.product.prodname_oauth_app %} access restrictions are enabled, organization members and outside collaborators must [request approval](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/requesting-organization-approval-for-oauth-apps) from an organization owner before they can authorize an {% data variables.product.prodname_oauth_app %} that has access to the organization's resources.
 
 {% data reusables.organizations.restricted-app-access-requests %}

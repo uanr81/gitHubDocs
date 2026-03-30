@@ -12,6 +12,10 @@ category:
   - Change or close your account
 ---
 
+<!-- English Revision: 3c7fad43b3f8b5e2b86dbe1f6ab4eb6f58fa6d10 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Contributing to multiple accounts using HTTPS and {% data variables.product.pat_generic %}s
 
 Alternatively, if you want to use the HTTPS protocol for both accounts, you can use different {% data variables.product.pat_generic %}s for each account by configuring Git to store different credentials for each repository.

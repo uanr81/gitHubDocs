@@ -13,6 +13,10 @@ versions:
 shortTitle: Dependency graph
 contentType: concepts
 ---
+
+<!-- English Revision: 23aca01d6a8cbe9bed69a63c811252def8ebae17 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 <!--Marketing-LINK: From /features/security and /features/security/software-supply-chain pages "How GitHub's dependency graph is generated".-->
 
 ## About the dependency graph

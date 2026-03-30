@@ -22,6 +22,10 @@ category:
   - Customize your profile
 ---
 
+<!-- English Revision: 17a21d38c942e8897aa667568b4614150c334fa6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > Your profile name for your is {% data variables.product.github %} account is **required**. All other profile information described in this article is **optional**.
 

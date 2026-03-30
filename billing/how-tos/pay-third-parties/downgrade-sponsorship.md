@@ -16,6 +16,10 @@ category:
   - Pay third parties and manage client accounts
 ---
 
+<!-- English Revision: c3c20020be40fd1d76312aaea6027c71d84ff1f3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 **When you downgrade a sponsorship, the change will become effective on your next billing date**. {% data reusables.sponsors.no-refunds %}
 
 ## Downgrading a sponsorship

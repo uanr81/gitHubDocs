@@ -23,6 +23,10 @@ category:
   - Secure and govern your enterprise
 ---
 
+<!-- English Revision: 0408ca44cf4e2f57ec978dda01795515b1194bc8 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## What are policies for {% data variables.product.prodname_actions %}?
 
 Enterprise policies control the options that are available to enterprise members when they use {% data variables.product.prodname_actions %}.

@@ -12,6 +12,10 @@ redirect_from:
   - /code-security/security-overview/exporting-data-from-security-overview
 ---
 
+<!-- English Revision: 52d2e4b3f90911dfa550183175f21204accf2979 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.security-overview.download-csv-files %}
 
 The CSV file you download will contain data corresponding to the filters you have applied to security overview. For example, if you add the filter `dependabot-alerts:enabled`, your file will only contain data for repositories that have enabled {% data variables.product.prodname_dependabot_alerts %}.

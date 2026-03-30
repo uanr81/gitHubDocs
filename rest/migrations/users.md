@@ -14,6 +14,10 @@ category:
   - Manage users and activity
 ---
 
+<!-- English Revision: e2100ec893bb41408fde6d3c02e686d29df9484b $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About user migrations
 
 These endpoints are only available to authenticated account owners. For more information, see [AUTOTITLE](/rest/overview/authenticating-to-the-rest-api).

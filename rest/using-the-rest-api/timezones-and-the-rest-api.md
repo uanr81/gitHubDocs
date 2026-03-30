@@ -10,6 +10,10 @@ category:
   - Learn about the REST API
 ---
 
+<!-- English Revision: 00218725a1025ab06c49a3f874403b3a1785ac53 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Some requests that create new data, such as creating a new commit, allow you to provide timezone information when specifying or generating timestamps.
 
 Note that these rules apply only to data passed to the API, not to data returned by the API. Timestamps returned by the API are in UTC time, ISO 8601 format.

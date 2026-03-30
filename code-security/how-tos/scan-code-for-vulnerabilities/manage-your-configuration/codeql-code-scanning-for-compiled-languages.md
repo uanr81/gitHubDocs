@@ -21,6 +21,10 @@ versions:
 contentType: how-tos
 ---
 
+<!-- English Revision: 54b693f5e3a3dc95e1da94bc83d0c986fefa7d37 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.code-scanning.enterprise-enable-code-scanning-actions %}
 
 ## Compare build modes

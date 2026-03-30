@@ -14,6 +14,10 @@ category:
   - Manage members
 ---
 
+<!-- English Revision: 5ab54bb9f60df3d845011f683dda5b361314969e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About member reinstatement
 
 If a user is removed from your organization in one of the following ways, the user's access privileges and settings are saved for three months.

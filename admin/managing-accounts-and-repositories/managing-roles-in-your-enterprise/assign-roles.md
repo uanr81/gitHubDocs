@@ -11,4 +11,8 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 7e4a8a21092978eeb8d8a41b91f20c5300a7a325 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.enterprise-onboarding.assign-roles %}

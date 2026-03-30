@@ -8,6 +8,10 @@ category:
   - Learn to code
 ---
 
+<!-- English Revision: 630275a78d98b95450d274afe90374625fdb7568 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 Finding and fixing bugs in code can be frustrating, especially when you're a new developer. Thankfully, tools like {% data variables.product.prodname_copilot %} can quickly identify and squash bugs, letting you focus on more creative, interesting work.
 
 ## Prerequisites

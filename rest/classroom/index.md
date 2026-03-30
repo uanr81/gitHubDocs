@@ -10,3 +10,7 @@ versions:
   fpt: '*'
   ghec: '*'
 ---
+
+<!-- English Revision: b486340f8c72ff2222faecad73a402645c283ee6 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

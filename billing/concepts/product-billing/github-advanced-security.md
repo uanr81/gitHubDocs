@@ -23,6 +23,10 @@ category:
   - Understand product costs
 ---
 
+<!-- English Revision: a4d5b709f9397ce1befd7e5010fd05748641b337 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Licenses for {% data variables.product.prodname_GHAS %}
 
 {% ifversion ghas-products %}

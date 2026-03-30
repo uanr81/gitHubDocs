@@ -18,6 +18,10 @@ octicon: book
 contentType: tutorials
 ---
 
+<!-- English Revision: e971d31d020953a8a8a13434cb46b6df0d3f78f7 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 It can be difficult to keep documentation up to date with changes to code. However, good documentation is essential for maintaining codebases and ensuring that developers can work effectively with the code. {% data variables.copilot.copilot_chat_short %} can assist in updating existing code documentation.
 
 ## Example scenario

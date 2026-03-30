@@ -11,6 +11,10 @@ category:
   - Use integrations
 ---
 
+<!-- English Revision: 1b8ff766c2396829eef0e30a2cf751b12f356e7e $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Managing issues in Slack
 
 With the {% data variables.product.github %} integration in Slack, you can comment on, edit, and close issues directly from Slack. You must be connected to the {% data variables.product.github %} app in Slack and have the necessary permissions to manage issues in the relevant repository.

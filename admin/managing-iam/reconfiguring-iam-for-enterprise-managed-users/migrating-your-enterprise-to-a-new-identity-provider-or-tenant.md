@@ -13,6 +13,10 @@ category:
   - Configure authentication
 ---
 
+<!-- English Revision: b93005d661364dc231b82afa494694d48f6ea720 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About migrations between IdPs and tenants
 
 While using {% data variables.product.prodname_emus %}, you may need to migrate your enterprise to a new tenant on your IdP, or to a different identity management system. For example, you might be ready to migrate from a test environment to your production environment, or your company may decide to use a new identity system.

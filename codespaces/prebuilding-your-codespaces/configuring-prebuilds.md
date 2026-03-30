@@ -10,6 +10,10 @@ product: '{% data reusables.gated-features.codespaces-repo %}'
 contentType: how-tos
 ---
 
+<!-- English Revision: 226ea852962a08debd9e123d533456235a3fb992 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can set up a prebuild configuration for the combination of a specific branch of your repository with a specific dev container configuration file.
 
 Any branches created from a prebuild-enabled parent branch will typically also get prebuilds for the same dev container configuration. This is because prebuilds for child branches that use the same dev container configuration as the parent branch are, for the most part, identical, so developers can benefit from faster codespace creation times on those branches also. See [AUTOTITLE](/codespaces/setting-up-your-project-for-codespaces/adding-a-dev-container-configuration/introduction-to-dev-containers).

@@ -9,6 +9,10 @@ versions:
 shortTitle: Manage enterprise accounts
 ---
 
+<!-- English Revision: dc02e6f9a8a64b516c8010fa827e1268081a47fb $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About managing enterprise accounts with GraphQL
 
 To help you monitor and make changes in your organizations and maintain compliance, you can use the Enterprise Accounts API and the Audit Log API, which are only available as GraphQL APIs.

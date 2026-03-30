@@ -14,6 +14,10 @@ shortTitle: Merge PR automatically
 category:
   - Merge and close pull requests
 ---
+
+<!-- English Revision: 06c7d51021c8e4ccc72f8f6eb6f503b151729f78 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 ## About auto-merge
 
 If you enable auto-merge for a pull request, the pull request will merge automatically when all required reviews are met and all required status checks have passed. Auto-merge helps you avoid waiting around for requirements to be met, so you can move on to other tasks.

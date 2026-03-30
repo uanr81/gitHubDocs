@@ -16,6 +16,10 @@ category:
   - Apply for GitHub Education
 ---
 
+<!-- English Revision: 751f837fbd3ce0adda87339a27042cd6fae82e08 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Do I qualify for GitHub Education?
 
 You qualify for {% data variables.product.prodname_global_campus %} if you:

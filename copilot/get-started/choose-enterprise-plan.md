@@ -14,6 +14,10 @@ category:
   - Manage Copilot for a team
 ---
 
+<!-- English Revision: 1b3155add8895d15fc15c13fc1399e69964ae6f2 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Introduction
 
 When you adopt {% data variables.product.prodname_copilot %} in a company, you will sign up to a {% data variables.product.prodname_copilot_short %} plan designed for businesses. These plans allow you to grant access to users and meet security requirements with policies and audit logs.

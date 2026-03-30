@@ -10,3 +10,7 @@ children:
   - /audit-log-for-an-enterprise
 contentType: concepts
 ---
+
+<!-- English Revision: f340f0ed253f8e69f759322668cdecf3392050fc $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

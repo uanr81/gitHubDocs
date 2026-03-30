@@ -15,6 +15,10 @@ category:
   - Commit changes
 ---
 
+<!-- English Revision: 65a07c679a71a9d0ed7b53c134c433d728124c6a $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 > [!NOTE]
 > If your commits are linked to another user, that does not mean the user can access your repository. A user can only access a repository you own if you add them as a collaborator or add them to a team that has access to the repository.
 

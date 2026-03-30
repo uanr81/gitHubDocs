@@ -11,6 +11,10 @@ category:
   - Set up GitHub Classroom
 ---
 
+<!-- English Revision: d8263c3d57b8d06540b9bf4e9144e5e56a8e5ea9 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About classrooms
 
 {% data reusables.classroom.about-classrooms %}

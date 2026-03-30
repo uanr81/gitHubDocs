@@ -9,3 +9,7 @@ children:
   - /about-copilot-integrations
 contentType: concepts
 ---
+
+<!-- English Revision: 841e9a8a84846bfa52978e201d8c15d7510c5db3 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

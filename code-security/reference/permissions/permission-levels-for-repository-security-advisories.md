@@ -17,12 +17,20 @@ versions:
 contentType: reference
 ---
 
+<!-- English Revision: 329dfc53e92e65da2567060b2b97805c2d7c84a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## Permissions overview
 
 {% data reusables.repositories.security-advisory-admin-permissions %}
 
 Action | Write permissions | Admin permissions |
 ------ | ----------------- | ----------------- |
+
+<!-- English Revision: 329dfc53e92e65da2567060b2b97805c2d7c84a5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 See a draft security advisory | {% octicon "check" aria-label="Yes" %}  | {% octicon "check" aria-label="Yes" %}  |
 Add collaborators to the security advisory (see [AUTOTITLE](/code-security/security-advisories/working-with-repository-security-advisories/adding-a-collaborator-to-a-repository-security-advisory)) | {% octicon "x" aria-label="No" %} | {% octicon "check" aria-label="Yes" %}  |
 Edit and delete any comments in the security advisory | {% octicon "check" aria-label="Yes" %}  | {% octicon "check" aria-label="Yes" %}  |

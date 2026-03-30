@@ -16,6 +16,10 @@ category:
   - Manage, move, and archive a repository
 ---
 
+<!-- English Revision: 300fdc94b8f2c6a319d0b35cb6dae00559a0fd57 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About repository archival
 
 {% ifversion fpt or ghec %}

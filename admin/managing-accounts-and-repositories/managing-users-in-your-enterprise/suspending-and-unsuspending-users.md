@@ -18,6 +18,10 @@ category:
   - Manage accounts and repositories
 ---
 
+<!-- English Revision: 46003d3b87977ab7508b50b8b0bd29e916b17bb5 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About suspended users
 
 If employees leave the company, you can suspend their {% data variables.product.prodname_ghe_server %} accounts to open up user licenses in your {% data variables.product.prodname_enterprise %} license while preserving the issues, comments, repositories, gists, and other data they created. Suspended users cannot sign into your instance, nor can they push or pull code.

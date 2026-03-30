@@ -17,6 +17,10 @@ shortTitle: Email notifications for pushes
 category:
   - Customize and configure a repository
 ---
+
+<!-- English Revision: 8c097ccb944be451c7595c087308c7710ea33b63 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
 {% data reusables.notifications.outbound_email_tip %}
 
 Each email notification for a push to a repository lists the new commits and links to a diff containing just those commits. In the email notification you'll see:

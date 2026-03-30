@@ -12,6 +12,10 @@ category:
   - Block users and report abuse
 ---
 
+<!-- English Revision: 1a4ba4360f32b1a79d0da6ef718e9a2c4a0e6042 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can block non-members from within your organization's settings or from a specific comment made by a user. When you block a user in a comment, you can choose to send the user a notification explaining that they were blocked and why. Otherwise, the user is not directly notified that you've blocked them. Blocked users can still delete their existing content.
 
 {% data reusables.organizations.blocking-a-user %}

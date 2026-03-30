@@ -12,6 +12,10 @@ category:
   - Manage access credentials
 ---
 
+<!-- English Revision: 74a19c539c1a8f5d7d3e6ffd2dc207287509ce85 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 When a token has expired or has been revoked, it can no longer be used to authenticate Git and API requests. It is not possible to restore an expired or revoked token, you or the application will need to create a new token.
 
 This article explains the possible reasons your {% data variables.product.github %} token might be revoked or expire.

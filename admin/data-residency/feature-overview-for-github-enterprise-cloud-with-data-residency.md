@@ -10,6 +10,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 788e895cedff8037716dbeacc0502d31fc840b22 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.data-residency.data-resident-enterprise-feature-availability %} Some features work differently or require additional configuration compared to the equivalent feature on {% data variables.product.prodname_dotcom_the_website %}.
 
 ## Available features

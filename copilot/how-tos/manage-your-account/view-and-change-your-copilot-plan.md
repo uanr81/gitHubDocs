@@ -25,6 +25,10 @@ category:
   - Configure Copilot
 ---
 
+<!-- English Revision: 68ef0f4d4b958320e56aaa5f71e25fe9811cc483 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 You can view your current plan details in your {% data variables.product.github %} account settings. From there, you can change or cancel your plan, or switch between monthly and yearly billing based on your needs.
 
 If you have access to {% data variables.product.prodname_copilot %} through an organization{% ifversion ghec %} or enterprise{% endif %}, you will not be able to modify your plan or billing cycle.

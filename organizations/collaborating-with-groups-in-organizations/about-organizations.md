@@ -12,6 +12,10 @@ category:
   - Set up your organization
 ---
 
+<!-- English Revision: 364f2965acb00862d4e7b4d709cc808c0bb68bea $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About organizations
 
 {% data reusables.organizations.about-organizations %} For more information about account types, see [AUTOTITLE](/get-started/learning-about-github/types-of-github-accounts).

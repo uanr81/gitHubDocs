@@ -10,6 +10,10 @@ redirect_from:
   - /actions/publishing-packages/about-packaging-with-github-actions
 ---
 
+<!-- English Revision: c8d19b71b75a261422238f89b2efdc1859db9730 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 {% data reusables.package_registry.packages-ghes-release-stage %}
 
 {% data reusables.package_registry.about-packaging-and-actions %}

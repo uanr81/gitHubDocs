@@ -13,3 +13,7 @@ redirect_from:
   - /admin/configuration/configuring-private-networking-for-hosted-compute-products
 ---
 
+<!-- English Revision: 5bd5b66b6f2eac200243e30b2b911a727f05d193 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+

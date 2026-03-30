@@ -13,3 +13,7 @@ children:
 redirect_from:
   - /code-security/code-quality/tutorials
 ---
+
+<!-- English Revision: 580cb5bca993a089f625053513cd6f13f6d7426d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

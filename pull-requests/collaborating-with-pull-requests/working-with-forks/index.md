@@ -19,3 +19,7 @@ children:
   - /what-happens-to-forks-when-a-repository-is-deleted-or-changes-visibility
   - /detaching-a-fork
 ---
+
+<!-- English Revision: 5cdd2b561b3bbb262df2ad69683bed3f1f6ffc46 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

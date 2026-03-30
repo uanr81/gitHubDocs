@@ -9,3 +9,7 @@ children:
   - /creating-a-local-environment
   - /troubleshooting-your-environment
 ---
+
+<!-- English Revision: 98ab888039413d34f407449c92e0ef4a3caeea2d $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+

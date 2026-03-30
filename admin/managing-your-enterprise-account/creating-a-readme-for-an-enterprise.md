@@ -12,6 +12,10 @@ category:
   - Get started with GitHub Enterprise
 ---
 
+<!-- English Revision: 0649b63c0c12ce022d9c5ecc3176f43b176eb014 $ -->
+<!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
+
+
 ## About READMEs for enterprises
 
 {% data reusables.enterprise.about-readmes %}

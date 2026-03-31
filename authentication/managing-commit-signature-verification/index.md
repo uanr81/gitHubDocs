@@ -1,6 +1,6 @@
 ---
-title: Managing commit signature verification
-intro: '{% data variables.product.github %} will verify GPG, SSH, or S/MIME signatures so other people will know that your commits come from a trusted source.{% ifversion fpt %} {% data variables.product.github %} will automatically sign commits you make using the web interface.{% endif %}'
+title: Управление верификацией сигнатуры коммита
+intro: '{% data variables.product.github %} верифицирует сигнатуры GPG, SSH, или S/MIME, чтобы другие пользователи знали, что ваши коммиты исходят из надежного источника.{% ifversion fpt %} {% data variables.product.github %} автоматически подписывает коммиты, которые вы делаете через веб-интерфейс.{% endif %}'
 redirect_from:
   - /articles/generating-a-gpg-key
   - /articles/signing-commits-with-gpg

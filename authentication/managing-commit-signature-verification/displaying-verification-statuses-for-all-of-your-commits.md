@@ -1,7 +1,7 @@
 ---
-title: Displaying verification statuses for all of your commits
-shortTitle: Displaying verification for all commits
-intro: You can enable vigilant mode for commit signature verification to mark all of your commits and tags with a signature verification status.
+title: Отображение статусов верификации для всех ваших коммитов
+shortTitle: Отображение результатов верификации для всех коммитов
+intro: Вы можете включить режим бдительности для верификации сигнатуры коммитов, чтобы помечать все ваши коммиты и теги статусом верификации сигнатуры.
 versions:
   fpt: '*'
   ghec: '*'
@@ -17,22 +17,22 @@ category:
 <!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
 
 
-## About vigilant mode
+## О режиме бдительности
 
-When you work locally on your computer, Git allows you to set the author of your changes and the identity of the committer. This, potentially, makes it difficult for other people to be confident that commits and tags you create were actually created by you. To help solve this problem you can sign your commits and tags. For more information, see [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-commits) and [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-tags). {% data variables.product.prodname_dotcom %} marks signed commits and tags with a verification status.
+При работе локально на компьютере Git позволяет указывать автора изменений и идентификатор коммитера. Это потенциально может затруднить другим людям уверенность в том, что созданные вами коммиты и теги действительно созданы вами. Для решения этой проблемы вы можете подписывать свои коммиты и теги. Дополнительную информацию смотреть в разделах [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-commits) и [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-tags). {% data variables.product.prodname_dotcom %} помечает подписанные коммиты и теги статусом верификации.
 
-By default commits and tags are marked "Verified" if they are signed with a GPG, SSH, or S/MIME key that was successfully verified. If a commit or tag has a signature that can't be verified by {% data variables.product.prodname_dotcom %}, we mark the commit or tag "Unverified." In all other cases no verification status is displayed.
+По умолчанию коммиты и теги помечаются как "Verified" если они подписаны ключом GPG, SSH, или S/MIME key успешно прошедшим проверку. Если подпись коммита или тега не может быть проверена {% data variables.product.prodname_dotcom %}, мы помечаем коммит или тег как "Unverified." Во всех остальных случаях статус проверки не отображается.
 
-However, you can give other users increased confidence in the identity attributed to your commits and tags by enabling vigilant mode in your {% data variables.product.prodname_dotcom %} settings. With vigilant mode enabled, all of your commits and tags are marked with one of three verification statuses:
+Однако вы можете повысить уверенность других пользователей в подлинности ваших коммитов и тегов, включив режим проверки в настройках {% data variables.product.prodname_dotcom %}. В режиме проверки все ваши коммиты и теги помечаются одним из трех статусов верификации:
 
 {% data reusables.identity-and-permissions.vigilant-mode-verification-statuses %}
 
-You should only enable vigilant mode if you sign all of your commits and tags and use an email address that is verified for your {% data variables.product.github %} account as your committer email address. After enabling this mode, any unsigned commits or tags that you generate locally and push to {% data variables.product.github %} will be marked "Unverified."
+Включать режим бдительности следует только в том случае, если вы подписываете все свои коммиты и теги и используете в качестве адреса электронной почты, подтверждаемого вашей учетной записью {% data variables.product.github %}, адрес электронной почты, используемый для создания коммитов. После включения этого режима все неподписанные коммиты или теги, которые вы создадите локально и отправите в {% data variables.product.github %}, будут помечены как "Unverified."
 
 {% data reusables.identity-and-permissions.verification-status-check %}
 
-## Enabling vigilant mode
+## Включение режима бдительности
 
 {% data reusables.user-settings.access_settings %}
 {% data reusables.user-settings.ssh %}
-1. Under "Vigilant mode," select **Flag unsigned commits as unverified**.
+1. В разделе "Vigilant mode," выбрать **Помечать неподписанные коммиты как непроверенные (Flag unsigned commits as unverified)**.

@@ -1,6 +1,6 @@
 ---
-title: Telling Git about your signing key
-intro: 'To sign commits locally, you need to inform Git that there''s a GPG, SSH, or X.509 key you''d like to use.'
+title: Как сообщить Git о вашем ключе подписи
+intro: 'Для локальной подписи коммитов необходимо сообщить Git, какой ключ GPG, SSH или X.509 вы хотите использовать.'
 redirect_from:
   - /articles/telling-git-about-your-gpg-key
   - /articles/telling-git-about-your-signing-key
@@ -19,7 +19,7 @@ category:
 <!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
 
 
-## Telling Git about your GPG key
+## Как сообщить Git о вашем ключе GPG
 
 {% mac %}
 
@@ -80,12 +80,12 @@ If you have multiple GPG keys, you need to tell Git which one to use.
 
 {% linux %}
 
-If you're using a GPG key that matches your committer identity and your verified email address associated with your account on {% data variables.location.product_location %}, then you can begin signing commits and signing tags.
+Если вы используете ключ GPG, соответствующий вашей личности как автора коммита и подтвержденному адресу электронной почты, связанному с вашей учетной записью на {% data variables.location.product_location %}, то вы можете начать подписывать коммиты и теги.
 
 > [!NOTE]
-> If you don't have a GPG key that matches your committer identity, you need to associate an email with an existing key. For more information, see [AUTOTITLE](/authentication/managing-commit-signature-verification/associating-an-email-with-your-gpg-key).
+> Если у вас нет ключа GPG, соответствующего вашей личности коммиттера, вам необходимо связать адрес электронной почты с существующим ключом. Для получения дополнительной информации смотреть [AUTOTITLE](/authentication/managing-commit-signature-verification/associating-an-email-with-your-gpg-key).
 
-If you have multiple GPG keys, you need to tell Git which one to use.
+Если у вас несколько ключей GPG, вам нужно указать Git, какой из них использовать.
 
 {% data reusables.command_line.open_the_multi_os_terminal %}
 {% data reusables.gpg.configure-gpg-signing %}
@@ -93,7 +93,7 @@ If you have multiple GPG keys, you need to tell Git which one to use.
 {% data reusables.gpg.copy-gpg-key-id %}
 {% data reusables.gpg.paste-gpg-key-id %}
 {% data reusables.gpg.set-auto-sign %}
-1. To add your GPG key to your `.bashrc` startup file, run the following command:
+1. Чтобы добавить ключ GPG в файл автозагрузки `.bashrc`, выполнить следующую команду:
 
    ```bash
    [ -f ~/.bashrc ] && echo -e '\nexport GPG_TTY=$(tty)' >> ~/.bashrc
@@ -101,9 +101,9 @@ If you have multiple GPG keys, you need to tell Git which one to use.
 
 {% endlinux %}
 
-## Telling Git about your SSH key
+## Как сообщить Git о вашем SSH-ключе
 
-You can use an existing SSH key to sign commits and tags, or generate a new one specifically for signing. For more information, see [AUTOTITLE](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+Для подписи коммитов и тегов можно использовать существующий SSH-ключ или сгенерировать новый специально для подписи. Дополнительную информацию смотреть в разделе [AUTOTITLE](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 {% data reusables.gpg.ssh-git-version %}
 
@@ -123,7 +123,7 @@ You can use an existing SSH key to sign commits and tags, or generate a new one 
 
 {% endmac %}
 
-## Further reading
+## Дальнейшее чтение
 
 * [AUTOTITLE](/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-commits)

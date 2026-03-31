@@ -1,6 +1,6 @@
 ---
-title: About commit signature verification
-intro: 'Using GPG, SSH, or S/MIME, you can sign tags and commits locally. These tags or commits are marked as verified on {% data variables.product.github %} so other people can be confident that the changes come from a trusted source.'
+title: О проверке сигнатуры коммита
+intro: 'Вы можете использовать GPG, SSH, или S/MIME для локальной подписи тегов или коммитов. Эти теги или коммиты помечаются как проверенные на {% data variables.product.github %}, поэтому другие пользователи могут быть уверены, что изменения исходят из надежного источника.'
 redirect_from:
   - /articles/about-gpg-commit-and-tag-signatures
   - /articles/about-gpg
@@ -19,146 +19,146 @@ category:
 <!-- English Revision: df6ae9ad246a1e3ee697a53ce99271c00b9e50f4 $ -->
 <!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
 
-## About commit signature verification
+## О проверке сигнатуры коммита
 
-You can sign commits and tags locally, to give other people confidence about the origin of a change you have made. If a commit or tag has a GPG, SSH, or S/MIME signature that is cryptographically verifiable, {% data variables.product.github %} marks the commit or tag {% ifversion fpt or ghec %}"Verified" or "Partially verified."{% else %}"Verified."{% endif %}
+Вы можете подписывать коммиты и теги локально, чтобы другие люди были уверены в происхождении внесенных вами изменений. Если коммит или тег имеет криптографически проверяемую подпись GPG, SSH, или S/MIME, {% data variables.product.github %} помечает коммит или тег как {% ifversion fpt or ghec %}"Verified" или "Partially verified."{% else %}"Verified."{% endif %}
 
 ![Screenshot of a commit in the commit list for a repository. "Verified" is highlighted with an orange outline.](/assets/images/help/commits/verified-commit.png)
 
 {% ifversion ghes %}
-If a commit or tag has a signature that can't be verified, {% data variables.product.github %} marks the commit or tag "Unverified."
+Если у коммита или тега есть подпись, которую невозможно проверить, {% data variables.product.github %} помечает этот коммит или тег как "Unverified."
 {% endif %}
 
-For most individual users, GPG or SSH will be the best choice for signing commits. S/MIME signatures are usually required in the context of a larger organization. SSH signatures are the simplest to generate. You can even upload your existing authentication key to {% data variables.product.github %} to also use as a signing key. Generating a GPG signing key is more involved than generating an SSH key, but GPG has features that SSH does not. A GPG key can expire or be revoked when no longer used. The GPG signature may include the information about it being expired or revoked.
+Для большинства индивидуальных пользователей GPG или SSH будут лучшим выбором для подписи коммитов. Подписи S/MIME обычно требуются в контексте крупной организации. Подписи SSH проще всего сгенерировать. Вы даже можете загрузить свой существующий ключ аутентификации на {% data variables.product.github %}, чтобы использовать его также в качестве ключа для подписи. Генерация ключа подписи GPG сложнее, чем генерация ключа SSH, но GPG обладает функциями, которых нет у SSH. Ключ GPG может истечь или быть отозван, когда он больше не используется. Подпись GPG может содержать информацию о том, что ключ истек или был отозван.
 
 {% ifversion fpt or ghec %}
 
-Commits and tags have the following verification statuses, depending on whether you have enabled vigilant mode. By default vigilant mode is not enabled. For information on how to enable vigilant mode, see [AUTOTITLE](/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits).
+В зависимости от того, включен ли режим мониторинга, коммиты и теги имеют следующие статусы проверки. По умолчанию режим мониторинга отключен. Информацию о том, как включить режим мониторинга, смотреть в разделе [AUTOTITLE](/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits).
 
-Signing commits differs from signing off on a commit. For more information about signing off on commits, see [AUTOTITLE](/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-commit-signoff-policy-for-your-repository).
+Подписание коммитов (Signing commits) отличается от подтверждения авторства коммита (Signing off on a commit). Дополнительную информацию о подтверждении авторства смотреть в разделе [AUTOTITLE](/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-commit-signoff-policy-for-your-repository).
 
-### Default statuses
+### Статусы по умолчанию
 
-| Status         | Description |
+| Статус         | Описание    |
 | -------------- | ----------- |
-| **Verified**   | The commit is signed and the signature was successfully verified.
-| **Unverified** | The commit is signed but the signature could not be verified.
-| No verification status | The commit is not signed.
+| **Verified**   | Коммит подписан, и подпись успешно проверена.
+| **Unverified** | Коммит подписан, но подтвердить подпись не удалось.
+| Нет статуса верификации | Коммит не подписан.
 
 {% endif %}
 
 {% ifversion fpt or ghec or ghes > 3.16 %}
 
-### Persistent commit signature verification
+### Постоянная верификация сигнатуры коммита
 
-Regardless of the signature choice - GPG, SSH, or S/MIME - once a commit signature is verified, it remains verified within its repository's network. See [AUTOTITLE](/repositories/viewing-activity-and-data-for-your-repository/understanding-connections-between-repositories).
+Независимо от выбранного способа подписи — GPG, SSH или S/MIME — после проверки подписи коммита она остается проверенной в сети репозитория. Смотреть [AUTOTITLE](/repositories/viewing-activity-and-data-for-your-repository/understanding-connections-between-repositories).
 
-When a commit signature is verified upon being pushed to {% data variables.product.github %}, a verification record is stored alongside the commit. This record can't be edited and will persist so that signatures remain verified over time, even if signing keys are rotated, revoked, or if contributors leave the organization.
+Когда сигнатура коммита верифицируется при отправке на {% data variables.product.github %}, рядом с коммитом сохраняется запись о верифкации. Эту запись нельзя редактировать, и она будет сохраняться, обеспечивая проверку подписей с течением времени, даже если ключи подписи меняются, отзываются или если участники покидают организацию.
 
-The verification record includes a timestamp marking when the verification was completed. This persistent record ensures a consistent verified state, providing a stable history of contributions within the repository. You can view this timestamp by hovering over the "Verified" badge on {% data variables.product.github %} or by accessing the commit via the REST API, which includes a `verified_at` field. See [AUTOTITLE](/rest/commits/commits).
+Запись о проверке включает метку времени, указывающую на завершение проверки. Эта постоянная запись обеспечивает согласованное состояние проверки, предоставляя стабильную историю изменений в репозитории. Вы можете просмотреть эту метку времени, наведя курсор на значок "Verified" на {% data variables.product.github %} или получив доступ к коммиту через REST API, который включает поле `verified_at`. Смотреть [AUTOTITLE](/rest/commits/commits).
 
-Persistent commit signature verification applies to new commits pushed to {% data variables.product.github %}. For any commits that predate this feature, a persistent record will be created the next time the commit's signature is verified on {% data variables.product.github %}, helping ensure that verified statuses remain stable and reliable across the repository's history.
+Постоянная проверка подписи коммита применяется к новым коммитам, отправленным в {% data variables.product.github %}. Для всех коммитов, созданных до появления этой функции, при следующей проверке подписи коммита в {% data variables.product.github %} будет создана постоянная запись, что поможет обеспечить стабильность и надежность статусов проверки на протяжении всей истории репозитория.
 
 {% ifversion ghes %}
 
-For information about disabling persistent commit signature verification, see [AUTOTITLE](/admin/configuring-settings/configuring-user-applications-for-your-enterprise/disabling-persistent-commit-verification).
+Для получения информации об отключении постоянной проверки подписи коммита, смотреть [AUTOTITLE](/admin/configuring-settings/configuring-user-applications-for-your-enterprise/disabling-persistent-commit-verification).
 
 {% endif %}
 
-#### Records persist even after revocation and expiration
+#### Записи сохраняются даже после отзыва и истечения срока действия
 
-Persistent commit signature verification reflects the verified state of a commit at the time of verification. This means that if a signing key is later revoked, expired, or otherwise altered, previously verified commits retain their verified status based on the record created during the initial verification. {% data variables.product.github %} will not re-verify previously signed commits or retroactively adjust their verification status in response to changes in the key's state. Organizations may need to manage key states directly to align with their security policies, especially if frequent key rotation or revocation is planned.
+Постоянная проверка подписи коммита отражает проверенное состояние коммита на момент проверки. Это означает, что если ключ подписи впоследствии будет отозван, истечет срок его действия или иным образом изменен, ранее проверенные коммиты сохранят свой проверенный статус на основе записи, созданной во время первоначальной проверки. {% data variables.product.github %} не будет повторно проверять ранее подписанные коммиты или ретроактивно корректировать их статус проверки в ответ на изменения состояния ключа. Организациям может потребоваться управлять состояниями ключей напрямую в соответствии со своими политиками безопасности, особенно если планируется частая смена или отзыв ключей.
 
-#### The verification record is scoped to its repository network
+#### Запись верификации ограничена сетью репозиториев
 
-The verification record is persistent across the repository network, meaning that if the same commit is pushed again to the same repository or to any of its forks, the existing verification record is reused. This allows {% data variables.product.github %} to maintain a consistent verified status across related repositories without re-verifying the commit each time it appears within the network. This persistence reinforces a unified and reliable view of commit authenticity across all instances of the commit within the repository network.
+Запись о подтверждении сохраняется во всей сети репозиториев, это означает, что если тот же коммит снова отправляется в тот же репозиторий или в любой из его форков, существующая запись о подтверждении используется повторно. Это позволяет {% data variables.product.github %} поддерживать согласованный статус подтверждения во всех связанных репозиториях без повторной проверки коммита каждый раз, когда он появляется в сети. Такая стабильность обеспечивает единое и надежное представление подлинности коммита для всех его экземпляров в сети репозиториев.
 
 {% endif %}
 
-### Signature verification for rebase and merge
+### Верификация сигнатуры для перебазирования и слияния
 
 {% data reusables.pull_requests.rebase_and_merge_verification %}
 
 {% data reusables.pull_requests.rebase_and_merge_verification_2 %}
 
-For more information, see [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github#rebasing-and-merging-your-commits).
+Для детальной информации, смотреть [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github#rebasing-and-merging-your-commits).
 
 {% ifversion fpt or ghec %}
 
-### Statuses with vigilant mode enabled
+### Статусы с включенным режимом бдительности
 
 {% data reusables.identity-and-permissions.vigilant-mode-verification-statuses %}
 
 {% endif %}
 
-Repository administrators can enforce required commit signing on a branch to block all commits that are not signed and verified. For more information, see [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-signed-commits).
+Администраторы репозитория могут принудительно устанавливать обязательное подписание коммитов для ветки, чтобы блокировать все коммиты, которые не подписаны и не проверены. Для получения дополнительной информации смотреть раздел [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-signed-commits).
 
 {% data reusables.identity-and-permissions.verification-status-check %}
 
-{% ifversion ghes %}If a site administrator has enabled web commit signing, {% data variables.product.github %} will automatically use GPG to sign commits you make using the web interface. Commits signed by {% data variables.product.github %} will have a verified status. You can verify the signature locally using the public key available at `https://HOSTNAME/web-flow.gpg`. For more information, see [AUTOTITLE](/admin/configuration/configuring-your-enterprise/configuring-web-commit-signing).
-{% else %}{% data variables.product.prodname_dotcom %} will automatically use GPG to sign commits you make using the web interface. Commits signed by {% data variables.product.prodname_dotcom %} will have a verified status. You can verify the signature locally using the public key available at https://github.com/web-flow.gpg.
+{% ifversion ghes %}Если администратор сайта включил подписание коммитов через веб-интерфейс, {% data variables.product.github %} автоматически используется GPG. Коммиты проверенные на {% data variables.product.github %} будт иметь статус верифицировано. Вы можете проверить подпись локально, используя открытый ключ, доступный по адресу `https://HOSTNAME/web-flow.gpg`. Для детальной информации смотреть [AUTOTITLE](/admin/configuration/configuring-your-enterprise/configuring-web-commit-signing).
+{% else %}{% data variables.product.prodname_dotcom %} автоматически использует GPG для подписи коммитов, которые вы делаете через веб-интерфейс. Коммиты, подписанные {% data variables.product.prodname_dotcom %} будут иметь статус "проверено". Вы можете проверить подпись локально, используя открытый ключ, доступный по адресу https://github.com/web-flow.gpg.
 
-You can optionally choose to have {% data variables.product.prodname_dotcom %} GPG sign commits you make in {% data variables.product.prodname_github_codespaces %}. For more information about enabling GPG verification for your codespaces, see [AUTOTITLE](/codespaces/managing-your-codespaces/managing-gpg-verification-for-github-codespaces).{% endif %}
+При желании вы можете включить GPG-подпись для коммитов, которые вы делаете в {% data variables.product.prodname_github_codespaces %}. Для получения дополнительной информации о включении GPG-проверки для ваших кодовых пространств смотреть [AUTOTITLE](/codespaces/managing-your-codespaces/managing-gpg-verification-for-github-codespaces).{% endif %}
 
-## GPG commit signature verification
+## GPG верификация сигнатуры коммита
 
-You can use GPG to sign commits with a GPG key that you generate yourself.
+Вы можете использовать GPG для подписи коммитов с помощью ключа GPG, который вы генерируете самостоятельно.
 
-{% data variables.product.github %} uses OpenPGP libraries to confirm that your locally signed commits and tags are cryptographically verifiable against a public key you have added to your account on {% data variables.location.product_location %}.
+{% data variables.product.github %} использует библиотеки OpenPGP для подтверждения того, что ваши локально подписанные коммиты и теги криптографически проверяемы с помощью открытого ключа, который вы добавили в свою учетную запись на {% data variables.location.product_location %}.
 
-To sign commits using GPG and have those commits verified on {% data variables.product.github %}, follow these steps:
+Чтобы подписывать коммиты с помощью GPG и проверять их на {% data variables.product.github %}, выполнить следующие шаги:
 
-1. [Check for existing GPG keys](/authentication/managing-commit-signature-verification/checking-for-existing-gpg-keys)
-1. [Generate a new GPG key](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)
-1. [Add a GPG key to your GitHub account](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account)
-1. [Tell Git about your signing key](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
-1. [Sign commits](/authentication/managing-commit-signature-verification/signing-commits)
-1. [Sign tags](/authentication/managing-commit-signature-verification/signing-tags)
+1. [Проверить наличие существующих ключей GPG](/authentication/managing-commit-signature-verification/checking-for-existing-gpg-keys)
+1. [Создать новый ключ GPG](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)
+1. [Добавить ключ GPG в свою учетную запись GitHub](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account)
+1. [Сообщить Git о своем ключе подписи](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
+1. [Подписать коммиты](/authentication/managing-commit-signature-verification/signing-commits)
+1. [Подписать теги](/authentication/managing-commit-signature-verification/signing-tags)
 
-## SSH commit signature verification
+## SSH верификация сигнатуры коммита
 
-You can use SSH to sign commits with an SSH key that you generate yourself. For more information, see the [Git reference documentation](https://git-scm.com/docs/git-config#Documentation/git-config.txt-usersigningKey) for `user.Signingkey`. If you already use an SSH key to authenticate with {% data variables.product.github %},
-you can also upload that same key again for use as a signing key. There's no limit on the number of signing keys you can add to your account.
+Вы можете использовать SSH для подписи коммитов с помощью сгенерированного вами самостоятельно ключа SSH. Для получения дополнительной информации смотреть [справочную документацию Git](https://git-scm.com/docs/git-config#Documentation/git-config.txt-usersigningKey) для `user.Signingkey`. Если вы уже используете ключ SSH для аутентификации в {% data variables.product.github %},
+вы также можете загрузить тот же ключ снова для использования в качестве ключа подписи. Количество ключей подписи, которые вы можете добавить в свою учетную запись, не ограничено.
 
-{% data variables.product.github %} uses [ssh_data](https://github.com/github/ssh_data), an open source Ruby library, to confirm that your locally signed commits and tags are cryptographically verifiable against a public key you have added to your account on {% data variables.location.product_location %}.
+{% data variables.product.github %} использует [ssh_data](https://github.com/github/ssh_data), библиотеку Ruby с открытым исходным кодом, для подтверждения того, что ваши локально подписанные коммиты и теги криптографически проверяемы с помощью открытого ключа, который вы добавили в свою учетную запись на  {% data variables.location.product_location %}.
 
 {% data reusables.gpg.ssh-git-version %}
 
-To sign commits using SSH and have those commits verified on {% data variables.product.github %}, follow these steps:
+Чтобы подписывать коммиты с помощью SSH и проверять их на {% data variables.product.github %}, выполнить следующие шаги:
 
-1. [Check for existing SSH keys](/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys)
-1. [Generate a new SSH key](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
-1. [Add a SSH signing key to your GitHub account](/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
-1. [Tell Git about your signing key](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
-1. [Sign commits](/authentication/managing-commit-signature-verification/signing-commits)
-1. [Sign tags](/authentication/managing-commit-signature-verification/signing-tags)
+1. [Проверить наличие существующих ключей SSH](/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys)
+1. [Создать новый ключ SSH](/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+1. [Добавить ключ подписи SSH в свою учетную запись GitHub.](/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+1. [Сообщить Git о своем ключе подписи](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
+1. [Подписать коммиты](/authentication/managing-commit-signature-verification/signing-commits)
+1. [Подписать теги](/authentication/managing-commit-signature-verification/signing-tags)
 
-## S/MIME commit signature verification
+## S/MIME верификация сигнатуры коммита
 
-You can use S/MIME to sign commits with an X.509 key issued by your organization.
+Вы можете использовать S/MIME для подписи коммитов с помощью ключа X.509, выданного вашей организацией.
 
-{% data variables.product.github %} uses [the Debian ca-certificates package](https://packages.debian.org/bullseye/ca-certificates), the same trust store used by Mozilla browsers, to confirm that your locally signed commits and tags are cryptographically verifiable against a public key in a trusted root certificate.
+{% data variables.product.github %} используется [Debian пакет ca-certificates](https://packages.debian.org/bullseye/ca-certificates), то же самое хранилище доверенных сертификатов, что и браузеры Mozilla, для подтверждения того, что ваши локально подписанные коммиты и теги криптографически проверяемы с помощью открытого ключа в доверенном корневом сертификате.
 
 {% data reusables.gpg.smime-git-version %}
 
-To sign commits using S/MIME and have those commits verified on {% data variables.product.github %}, follow these steps:
+Чтобы подписывать коммиты с использованием S/MIME и проверять их на {% data variables.product.github %}, выполнить следующие шаги:
 
-1. [Tell Git about your signing key](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
-1. [Sign commits](/authentication/managing-commit-signature-verification/signing-commits)
-1. [Sign tags](/authentication/managing-commit-signature-verification/signing-tags)
+1. [Сообщить Git о своем ключе подписи](/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
+1. [Подписать коммиты](/authentication/managing-commit-signature-verification/signing-commits)
+1. [Подписать теги](/authentication/managing-commit-signature-verification/signing-tags)
 
-You don't need to upload your public key to {% data variables.product.github %}.
+Вам не нужно загружать свой открытый ключ на {% data variables.product.github %}.
 
 {% ifversion fpt or ghec %}
 
-## Signature verification for bots
+## Верификация сигнатуры для ботов
 
-Organizations and {% data variables.product.prodname_github_apps %} that require commit signing can use bots to sign commits. If a commit or tag has a bot signature that is cryptographically verifiable, {% data variables.product.github %} marks the commit or tag as verified.
+Организации и {% data variables.product.prodname_github_apps %} требующие подписания коммитов, могут использовать ботов для подписи коммитов. Если коммит или тег имеет криптографически проверяемую подпись бота, {% data variables.product.github %} помечает коммит или тег как верифицированный.
 
-Signature verification for bots will only work if the request is verified and authenticated as the {% data variables.product.prodname_github_app %} or bot and contains no custom author information, custom committer information, and no custom signature information, such as Commits API.
+Проверка подписи для ботов будет работать только в том случае, если запрос проверен и аутентифицирован как {% data variables.product.prodname_github_app %} или ботом не содержит пользовательской информации об авторе, пользовательской информации о коммитах и ​​пользовательской информации о подписи, например, API коммитов.
 {% endif %}
 
-## Further reading
+## Дальнейшее чтение
 
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-commits)
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/signing-tags)

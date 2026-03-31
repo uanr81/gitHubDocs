@@ -1,6 +1,6 @@
 ---
-title: Associating an email with your GPG key
-intro: 'Your GPG key must be associated with a verified email that matches your committer identity.'
+title: Привязка адреса электронной почты к ключу GPG
+intro: 'Ваш ключ GPG должен быть связан с подтвержденным адресом электронной почты, совпадающим с вашим именем как разработчика.'
 redirect_from:
   - /articles/associating-an-email-with-your-gpg-key
   - /github/authenticating-to-github/associating-an-email-with-your-gpg-key
@@ -18,24 +18,24 @@ category:
 <!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
 
 
-If you're using a GPG key that matches your committer identity and your verified email address associated with your account on {% data variables.location.product_location %}, then you can begin signing commits and signing tags.
+Если вы используете ключ GPG, соответствующий вашей личности как автора коммита и подтвержденному адресу электронной почты, связанному с вашей учетной записью на {% data variables.location.product_location %}, то вы можете начать подписывать коммиты и теги.
 
 {% data reusables.command_line.open_the_multi_os_terminal %}
 {% data reusables.gpg.list-keys-with-note %}
 {% data reusables.gpg.copy-gpg-key-id %}
-1. Enter `gpg --edit-key GPG key ID`, substituting in the GPG key ID you'd like to use. In the following example, the GPG key ID is `3AA5C34371567BD2`:
+1. Ввести `gpg --edit-key GPG key ID`, подставить желаемый идентификатор ключа GPG. В следующем примере идентификатор ключа GPG это `3AA5C34371567BD2`:
 
    ```shell
    gpg --edit-key 3AA5C34371567BD2
    ```
 
-1. Enter `gpg> adduid` to add the user ID details.
+1. Ввести `gpg> adduid`, чтобы добавить данные ID пользователя.
 
    ```shell
    gpg> adduid
    ```
 
-1. Follow the prompts to supply your real name, email address, and any comments. You can modify your entries by choosing `N`, `C`, or `E`. {% data reusables.gpg.private-email %} {% ifversion fpt or ghec %} For more information, see [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address).{% endif %}
+1. Следовать инструкциям, чтобы указать свое настоящее имя, адрес электронной почты и любые комментарии. Вы можете изменить свои данные, выбрать `N`, `C`, или `E`. {% data reusables.gpg.private-email %} {% ifversion fpt or ghec %} Для детальной информации смотреть [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address).{% endif %}
 
    ```shell
    Real Name: OCTOCAT
@@ -44,24 +44,24 @@ If you're using a GPG key that matches your committer identity and your verified
    Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit?
    ```
 
-1. Enter `O` to confirm your selections.
-1. Enter your key's passphrase.
-1. Enter `gpg> save` to save the changes
+1. Ввести `O` для подтверждения вашего выбора.
+1. Ввести парольную фразу вашего ключа.
+1. Ввести `gpg> save` для сохранения изменений
 
    ```shell
    gpg> save
    ```
 
-1. Enter `gpg --armor --export GPG key ID`, substituting in the GPG key ID you'd like to use. In the following example, the GPG key ID is `3AA5C34371567BD2`:
+1. Ввести `gpg --armor --export GPG key ID`, подставить в качестве значения желаемый идентификатор ID ключа GPG. В следующем примере идентификатор ключа GPG это `3AA5C34371567BD2`:
 
    ```shell
    $ gpg --armor --export 3AA5C34371567BD2
    # Prints the GPG key, in ASCII armor format
    ```
 
-1. Upload the GPG key by [adding it to your GitHub account](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account).
+1. Загрузить ключь GPG [добавить его в вашу учётную запись GitHub](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account).
 
-## Further reading
+## Дальнейшее чтение
 
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/checking-for-existing-gpg-keys)
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)

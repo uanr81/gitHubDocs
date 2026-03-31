@@ -1,6 +1,6 @@
 ---
-title: Checking for existing GPG keys
-intro: 'Before you generate a GPG key, you can check to see if you have any existing GPG keys.'
+title: Проверка наличия существующих ключей GPG
+intro: 'Перед созданием ключа GPG вы можете проверить, есть ли у вас уже существующие ключи GPG.'
 redirect_from:
   - /articles/checking-for-existing-gpg-keys
   - /github/authenticating-to-github/checking-for-existing-gpg-keys
@@ -20,24 +20,24 @@ category:
 {% data reusables.gpg.supported-gpg-key-algorithms %}
 
 > [!NOTE]
-> GPG does not come installed by default on macOS or Windows. To install GPG command line tools, see [GnuPG's Download page](https://www.gnupg.org/download/).
+> GPG не устанавливается по умолчанию в macOS или Windows.  Чтобы установить инструменты командной строки GPG, смотреть [страницу загрузок GnuPG](https://www.gnupg.org/download/).
 
 {% data reusables.command_line.open_the_multi_os_terminal %}
 {% data reusables.gpg.list-keys-with-note %}
-1. Check the command output to see if you have a GPG key pair.
-    * If there are no GPG key pairs or you don't want to use any that are available for signing commits and tags, then [generate a new GPG key](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key).
-    * If there's an existing GPG key pair and you want to use it to sign commits and tags, you can display the public key using the following command, substituting in the GPG key ID you'd like to use. In this example, the GPG key ID is `3AA5C34371567BD2`:
+1. Провереть вывод команды, чтобы узнать, есть ли у вас пара ключей GPG.
+    * Если пар ключей GPG нет или вы не хотите использовать какие-либо доступные для подписи коммитов и тегов, то [создайте новый ключ GPG](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key).
+    * Если существует пара ключей GPG и вы хотите использовать ее для подписи коммитов и тегов, вы можете отобразить открытый ключ с помощью следующей команды, подставить идентификатор ключа GPG, который вы хотите использовать.  В этом примере идентификатор ключа GPG равен `3AA5C34371567BD2`:
 
       ```shell
       $ gpg --armor --export 3AA5C34371567BD2
       # Prints the GPG public key, in ASCII armor format
       ```
 
-        Consider exporting your keys with the option `--export-options export-minimal`, which can prevent misreading keys that contain deprecated fields.
+        Рассмотреть возможность экспорта ключей с опцией `--export-options export-minimal`, что может предотвратить неправильное чтение ключей, содержащих устаревшие поля.
 
-      You can then [add your GPG key to your GitHub account](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account).
+      Также возможно [добавить свой ключ GPG в свою учетную запись GitHub](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account).
 
-## Further reading
+## Дальнейшее чтение
 
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)
 * [AUTOTITLE](/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account)

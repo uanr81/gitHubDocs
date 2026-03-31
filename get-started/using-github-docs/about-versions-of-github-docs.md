@@ -1,6 +1,6 @@
 ---
-title: About versions of GitHub Docs
-intro: 'You can read documentation that reflects the {% data variables.product.company_short %} product you''re currently using.'
+title: О версиях документации GitHub
+intro: 'Вы можете ознакомиться с документацией, относящейся к продукту {% data variables.product.company_short %}, который вы используете в данный момент.'
 versions:
   fpt: '*'
   ghes: '*'
@@ -16,49 +16,49 @@ category:
 <!-- Translated by: Alex Obiniakin <uanr81@gmail.com> -->
 
 
-## About versions of {% data variables.product.prodname_docs %}
+## О версиях документации {% data variables.product.prodname_docs %}
 
-{% data variables.product.company_short %} offers different plans for storing and collaborating on code. The plan you use determines which features are available to you. For more information, see [AUTOTITLE](/get-started/learning-about-github/githubs-plans).
+{% data variables.product.company_short %} предлагает различные тарифные планы для хранения кода и совместной работы над ним. Доступные вам функции зависят от выбранного вами плана. Для получения дополнительной информации смотреть [AUTOTITLE](/get-started/learning-about-github/githubs-plans).
 
-This website, {% data variables.product.prodname_docs %}, provides documentation for all of {% data variables.product.company_short %}'s plans. If the content you're reading applies to more than one plan, you can choose the version of the documentation that's relevant to you by selecting the plan you're currently using.
+Этот веб сайт, {% data variables.product.prodname_docs %}, предоставляет документацию для всех тарифных планов {% data variables.product.company_short %}. Если информация, которую вы читаете, относится к нескольким тарифным планам, вы можете выбрать версию документации, которая вам подходит, выбрав текущий используемый вами план.
 
-At the top of a page on {% data variables.product.prodname_docs %}, select the dropdown menu and click a plan. If your browser window is not wide enough to display the full navigation bar, you may need to click {% octicon "kebab-horizontal" aria-label="Open Menu Bar" %} first.
+В верхней части страницы {% data variables.product.prodname_docs %} выберите пункт в выпадающем меню и нажмите на него. Если ширина окна вашего браузера недостаточна для отображения всей панели навигации, возможно, вам потребуется сначала нажать {% octicon "kebab-horizontal" aria-label="Open Menu Bar" %}.
 
 ![Screenshot of the header of {% data variables.product.prodname_docs %}. The "Version" dropdown menu is expanded and highlighted with an orange outline.](/assets/images/help/docs/version-picker.png)
 
 > [!NOTE]
-> You can try changing the version now. You're viewing {% ifversion ghes %}a{% else %}the{% endif %} **{% ifversion fpt %}Free, Pro, & Team{% elsif ghec %}{% data variables.product.prodname_ghe_cloud %}{% elsif ghes %}{% data variables.product.prodname_ghe_server %}{% endif %}** version of this article.
+> Вы можете попробовать изменить версию прямо сейчас. Вы просматриваете {% ifversion ghes %}a{% else %}the{% endif %} **{% ifversion fpt %}Free, Pro, & Team{% elsif ghec %}{% data variables.product.prodname_ghe_cloud %}{% elsif ghes %}{% data variables.product.prodname_ghe_server %}{% endif %}** версию в этой статье.
 
-## Determining which {% data variables.product.company_short %} product you use
+## Определение того, какой продукт {% data variables.product.company_short %} вы используете
 
-You can determine which {% data variables.product.company_short %} plan you're currently using by reviewing the URL in the address bar of your browser and the heading for the {% data variables.product.prodname_dotcom %} website you're on.
+Вы можете определить, какой тарифный план {% data variables.product.company_short %} вы используете в данный момент, проверив URL-адрес в адресной строке вашего браузера и заголовок веб-сайта {% data variables.product.prodname_dotcom %}, на котором вы находитесь.
 
-You may use more than one {% data variables.product.company_short %} plan. For example, you might contribute to open source on {% data variables.product.prodname_dotcom_the_website %} and collaborate on code on your employer's {% data variables.product.prodname_ghe_server %} instance. You may need to view different versions of the same article at different times, depending on the problem you're currently trying to solve.
+Вы можете использовать несколько тарифных планов {% data variables.product.company_short %}. Например, вы можете вносить свой вклад в проекты с открытым исходным кодом на {% data variables.product.prodname_dotcom_the_website %} и совместно работать над кодом на экземпляре {% data variables.product.prodname_ghe_server %} вашего работадателя. В зависимости от задачи, которую вы пытаетесь решить в данный момент, вам может потребоваться просматривать разные версии одной и той же статьи в разное время.
 
-### {% data variables.product.prodname_dotcom_the_website %} plans or {% data variables.product.prodname_ghe_cloud %}
+### {% data variables.product.prodname_dotcom_the_website %} планы или {% data variables.product.prodname_ghe_cloud %}
 
-If you access {% data variables.product.prodname_dotcom %} at https://github.com, you're either using the features of a Free, Pro, or Team plan, or you're using {% data variables.product.prodname_ghe_cloud %}.
+Если вам доступен {% data variables.product.prodname_dotcom %} на https://github.com, используется функциональность Free, Pro, или Team plan, либо {% data variables.product.prodname_ghe_cloud %}.
 
-On {% data variables.product.prodname_dotcom_the_website %}, each account has its own plan. Each personal account has an associated plan that provides access to certain features, and each organization has a different associated plan. If your personal account is a member of an organization on {% data variables.product.prodname_dotcom %}, you may have access to different features when you use resources owned by that organization than when you use resources owned by your personal account. For more information, see [AUTOTITLE](/get-started/learning-about-github/types-of-github-accounts).
+На {% data variables.product.prodname_dotcom_the_website %} у каждой учетной записи свой тарифный план. Каждая личная учетная запись имеет связанный с ней тарифный план, предоставляющий доступ к определенным функциям, а у каждой организации свой собственный тарифный план. Если ваша личная учетная запись является членом организации на {% data variables.product.prodname_dotcom %}, вы можете иметь доступ к различным функциям при использовании ресурсов, принадлежащих этой организации, по сравнению с использованием ресурсов, принадлежащих вашей личной учетной записи. Для получения дополнительной информации смотреть [AUTOTITLE](/get-started/learning-about-github/types-of-github-accounts).
 
-If you don't know whether an organization uses {% data variables.product.prodname_ghe_cloud %}, ask an organization owner. For more information, see [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/viewing-peoples-roles-in-an-organization).
+Если вы не знаете, использует ли организация {% data variables.product.prodname_ghe_cloud %}, обратитесь к владельцу организации. Дополнительную информацию смотреть в разделе [AUTOTITLE](/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/viewing-peoples-roles-in-an-organization).
 
 ### {% data variables.enterprise.data_residency_site %}
 
-If you access {% data variables.product.github %} at a subdomain of {% data variables.enterprise.data_residency_site %}, such as `octocorp.ghe.com`, you're part of an enterprise that uses {% data variables.enterprise.data_residency %}. You should use the "{% data variables.product.prodname_ghe_cloud %}" version of {% data variables.product.prodname_docs %}.
+Если ваш доступ к {% data variables.product.github %} через поддомен {% data variables.enterprise.data_residency_site %}, например `octocorp.ghe.com`, вы являетесь частью предприятия, использующего {% data variables.enterprise.data_residency %} с размещением данных на собственном сервере. Вам следует использовать версию под названием "{% data variables.product.prodname_ghe_cloud %}" документации {% data variables.product.prodname_docs %}.
 
-Because you're using a {% data variables.enterprise.prodname_managed_user %}, certain parts of the documentation may not apply to you. See [AUTOTITLE](/enterprise-cloud@latest/admin/managing-iam/understanding-iam-for-enterprises/abilities-and-restrictions-of-managed-user-accounts).
+Поскольку вы используете {% data variables.enterprise.prodname_managed_user %}, некоторые разделы документации могут к вам не относиться. Смотреть [AUTOTITLE](/enterprise-cloud@latest/admin/managing-iam/understanding-iam-for-enterprises/abilities-and-restrictions-of-managed-user-accounts).
 
-If you see references to "github.com" in the documentation, you may need to substitute these references for your enterprise's subdomain on {% data variables.enterprise.data_residency_site %}. For example, you will make API calls to `https://{% data variables.enterprise.data_residency_api %}`, rather than `https://api.github.com`.
+Если в документации вы видите ссылки на "github.com", возможно, вам потребуется заменить их на поддомен вашей компании на {% data variables.enterprise.data_residency_site %}. Например, вы будете выполнять вызовы API к `https://{% data variables.enterprise.data_residency_api %}`, а не к `https://api.github.com`.
 
 ### {% data variables.product.prodname_ghe_server %}
 
-If you access {% data variables.product.prodname_dotcom %} at a URL **other than** https://github.com, `https://*.github.us`, or `https://*.ghe.com`, you're using {% data variables.product.prodname_ghe_server %}. For example, you may access {% data variables.product.prodname_ghe_server %} at `https://github.YOUR-COMPANY-NAME.com`. Your administrators may choose a URL that doesn't include the word "{% data variables.product.company_short %}."
+Если вы обращаетесь к {% data variables.product.prodname_dotcom %} по URL адресу **отличному от** https://github.com, `https://*.github.us`, или `https://*.ghe.com`, вы используете {% data variables.product.prodname_ghe_server %}. Например, вы можете получить доступ к {% data variables.product.prodname_ghe_server %} по адресу `https://github.YOUR-COMPANY-NAME.com`. Ваши администраторы могут выбрать URL адрес, который не содержит слова "{% data variables.product.company_short %}."
 
-In a wide browser window, the word "Enterprise" immediately follows the {% data variables.product.company_short %} logo on the left side of the header.
+В широкоформатном окне браузера слово "Enterprise" сразу следует за логотипом {% data variables.product.company_short %} в левой части заголовка.
 
 ![Screenshot of the header of any page on {% data variables.product.prodname_dotcom %}. The {% data variables.product.prodname_dotcom %} logo and "Enterprise" are highlighted with an orange outline.](/assets/images/help/docs/header-ghes.png)
 
-You can view the version of {% data variables.product.prodname_ghe_server %} that you're using in the footer of any page.
+В нижней части любой страницы вы можете увидеть версию используемого вами {% data variables.product.prodname_ghe_server %}.
 
 ![Screenshot of the footer of {% data variables.product.prodname_ghe_server %}. "{% data variables.product.prodname_ghe_server %} 3.7.5" is highlighted with an orange outline.](/assets/images/help/docs/ghes-version-in-footer.png)
